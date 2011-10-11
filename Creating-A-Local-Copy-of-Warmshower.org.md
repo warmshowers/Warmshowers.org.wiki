@@ -45,18 +45,18 @@ The correct response displays the phrase **It Works!**
 ### create a database
 
 The GUI _phpMyAdmin_ will create a MySQL database.  To install it:  
-sudo apt-get install phpmyadmin  
+_sudo apt-get install phpmyadmin_  
 
 To enable _phpMyAdmin_ a line of code should be added to the file _apache2.conf_.  Use a text editor like _vi_ to edit this file:  
 _sudo vi /etc/apache2/apache2.conf_  
-Add the following line to the bottom of this file:
+Add the following line to the bottom of this file:  
 _Include /etc/phpmyadmin/apache.conf_  
 
 Type the following address into the browser to bring up _phpMyAdmin_:  
 _http://warmshowers.dev/phpMyAdmin_  
 You will be prompted for a username and password.  Input the username (_root_) and password (_xxxxxxxx_) you made earlier.  
 
-On the page that appears there is a block labeled _MySQL Localhost_ where a database can be created.  Under the _Create new database_ type in the database name (use _warmshowersDB_ for this example) and click on the _Create_ button.  
+On the page that appears there is a block labeled _MySQL Localhost_ where a database can be created.  Under the label _Create new database_ type in the database name (use _warmshowersDB_ for this example) and click on the _Create_ button.  
 
 
 ### configure VirtualHost
