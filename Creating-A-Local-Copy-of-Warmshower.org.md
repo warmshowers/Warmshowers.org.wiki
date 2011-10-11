@@ -50,7 +50,7 @@ _sudo cp /etc/apache2/sites-available/default /etc/apache2/sites-available/warms
 Use a text editor (like _gedit_ or _vi_) to open the file _warmshowers_:  
 _sudo vi /etc/apache2/sites-available/warmshowers_  
 
-Append a block of code similar to the one below to this file:  
+Append a block of code similar to the one below to this file.  Note that it defines the top-level Drupal directory to be /home/warmshowers.  
     \<VirtualHost *:80>  
 	ServerAdmin webmaster@localhost  
 	ServerName warmshowers.dev  
@@ -60,5 +60,9 @@ Append a block of code similar to the one below to this file:
 	# alert, emerg.  
 	LogLevel warn  
 	CustomLog ${APACHE_LOG_DIR}/access.log combined  
-    \</VirtualHost>  
+    \</VirtualHost>
+
+In the file _/etc/hosts_ a single line of code needs to be added:  
+	_127.0.0.1		localhost_  
+
 
