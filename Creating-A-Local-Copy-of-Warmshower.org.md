@@ -40,6 +40,7 @@ Verify that the server is alive by typing into your browser:
 _http://localhost_  
 The correct response displays the phrase **It Works!**
 
+
 ### configure VirtualHost
 
 A VirtualHost is used to configure the web server to respond to queries made to our local copy of the _warmshowers.org_ website.  Arbitrarily choose the name _warmshowers.dev_ (http://warmshowers.dev) for the local copy.  
@@ -62,7 +63,31 @@ Append a block of code similar to the one below to this file.  Note that it defi
 	CustomLog ${APACHE_LOG_DIR}/access.log combined  
     \</VirtualHost>
 
+Copy the _index.html_ file in this directory to _/home/warmshowers_:  
+_sudo mkdir /home/warmshowers_  
+_sudo cp /etc/apache2/sites-available/index.html /home/warmshowers_  
+
+With a plain text editor, edit the _index.html_ file just copied.  Changed the text that is displayed to something like _Warmshowers.dev is Alive_ (this file will be used for verification shortly):  
+_sudo vi /home/warmshowers/index.html_  
+
 In the file _/etc/hosts_ a single line of code needs to be added:  
 	_127.0.0.1		localhost_  
 
+Disable the old configuration file (_/etc/apache2/sites-available/default_):  
+_sudo a2dissite default_  
+
+Reload the server:  
+_sudo /etc/init.d/apache2 reload_  
+
+Enable the new configuration file (_/etc/apache2/sites-available/warmshowers_):  
+_sudo a2ensite warmshowers_   
+
+Restart the server:  
+_sudo /etc/init.d/apache2 restart_
+
+Test the two virtual hosts to verify they are functional by typing two commands into the browser:  
+_http://localhost_  
+The correct response displays the phrase **It Works!** 
+_http://warmshowers.dev_  
+The phrase **Warmshowers.dev is Alive** should appear in the browser  
 
