@@ -10,7 +10,7 @@ The goal is to create a copy of the warmshowers.org website on a PC running Linu
 * import warmshowers.org Drupal files
 * import warmshowers.org database
 * import warmshowers.org data files
-* create User
+* create Warmshowers.dev Administrator
 * enable Google Maps
 * enable email
 
@@ -150,6 +150,27 @@ _sudo chmod -R ug+rw /home/warmshowers/files_
 Note: in the chown command substitute your name for "owner"  
 
 A test will be conducted shortly to verify that the _/files_ directory is configured correctly.  
+
+
+### create Warmshowers.dev Administrator  
+
+The passwords for the users of warmshowers.org were changed when the database was archived.  To gain access in the _administrator_ role (user id 1) the database for _warmshowers.dev_ must be modified.  
+
+Login to MySQL:  
+_mysql -u root -h localhost -p_  
+Enter your password (_xxxxxxxx_) when prompted  
+
+At the _mysql_ prompt type in the name of the database:  
+_use warmshowersDB_  
+
+Assign the administrator account a Username (for this example use "admin") and Password (use "yyyyyyyy"):  
+_update users set name='admin', pass=md5('yyyyyyyy') where uid=1;_  
+
+
+
+
+** Note!  Be sure to get 2 more bullets from "Import the warmshowers.org files" .rtf **
+
 
 
 
