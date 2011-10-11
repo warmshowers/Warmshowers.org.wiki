@@ -44,6 +44,21 @@ The correct response displays the phrase **It Works!**
 
 A VirtualHost is used to configure the web server to respond to queries made to our local copy of the _warmshowers.org_ website.  Arbitrarily choose the name _warmshowers.dev_ (http://warmshowers.dev) for the local copy.  
 
-Copy the "default" configuration file (_/etc/apache2/sites-available/default_) and rename it to _warmshowers_, leaving it in the same directory:  
+Copy the default configuration file and rename it to _warmshowers_, leaving it in the same directory:  
+_sudo cp /etc/apache2/sites-available/default /etc/apache2/sites-available/warmshowers_  
 
+Use a text editor (like _gedit_ or _vi_) to open the file _warmshowers_:  
+_sudo vi /etc/apache2/sites-available/warmshowers_  
+
+Append a block of code similar to the one below to this file:  
+    \<VirtualHost *:80>  
+	ServerAdmin webmaster@localhost  
+	ServerName warmshowers.dev  
+	DocumentRoot /home/warmshowers  
+	ErrorLog ${APACHE_LOG_DIR}/error.log  
+	# Possible values include: debug, info, notice, warn, error, crit,  
+	# alert, emerg.  
+	LogLevel warn  
+	CustomLog ${APACHE_LOG_DIR}/access.log combined  
+    \</VirtualHost>  
 
