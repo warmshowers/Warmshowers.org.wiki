@@ -87,7 +87,7 @@ _sudo /etc/init.d/apache2 restart_
 
 Test the two virtual hosts to verify they are functional by typing two commands into the browser:  
 _http://localhost_  
-The correct response displays the phrase **It Works!** 
+The correct response displays the phrase **It Works!**  
 _http://warmshowers.dev_  
 The phrase **Warmshowers.dev is Alive** should appear in the browser  
 
