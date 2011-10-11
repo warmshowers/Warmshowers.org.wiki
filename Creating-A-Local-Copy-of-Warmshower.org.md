@@ -67,8 +67,10 @@ Copy the _index.html_ file in this directory to _/home/warmshowers_:
 _sudo mkdir /home/warmshowers_  
 _sudo cp /etc/apache2/sites-available/index.html /home/warmshowers_  
 
-With a plain text editor, edit the _index.html_ file just copied.  Changed the text that is displayed to something like _Warmshowers.dev is Alive_ (this file will be used for verification shortly):  
+Note that _index.html_ has the code that displayed the message **It Works!** when _http://warmshowers.dev_ was typed into the browswer.  With a plain text editor, edit the _index.html_ file just copied:   
 _sudo vi /home/warmshowers/index.html_  
+
+Change the text that is displayed to something like _Warmshowers.dev is Alive_ (this file will be used to test our configuration changes shortly).   
 
 In the file _/etc/hosts_ a single line of code needs to be added:  
 	_127.0.0.1		localhost_  
