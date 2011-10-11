@@ -3,15 +3,16 @@ The goal is to create a copy of the warmshowers.org website on my PC.
 ### Summary of Steps to Perform
 
 * install Apache server
-* install a MySQL database
+* install MySQL database
 * install PHP
-* configure a VirtualHost
-* import Drupal files for warmshowers.org
+* configure VirtualHost
+* import warmshowers.org Drupal files
 * import warmshowers.org MySQL database
-* import warmshowers.org files
-* create a User
+* import warmshowers.org data files
+* create User
 * enable Google Maps
 * enable email
+
 
 
 
