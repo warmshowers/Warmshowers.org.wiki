@@ -5,9 +5,10 @@ The goal is to create a copy of the warmshowers.org website on a PC running Linu
 * install Apache server
 * install MySQL database
 * install PHP
+* create a database
 * configure VirtualHost
 * import warmshowers.org Drupal files
-* import warmshowers.org MySQL database
+* import warmshowers.org database
 * import warmshowers.org data files
 * create User
 * enable Google Maps
@@ -39,6 +40,23 @@ _sudo /etc/init.d/apache2 restart_
 Verify that the server is alive by typing into your browser:   
 _http://localhost_  
 The correct response displays the phrase **It Works!**
+
+
+### create a database
+
+The GUI _phpMyAdmin_ will create a MySQL database.  To install it:  
+sudo apt-get install phpmyadmin  
+
+To enable _phpMyAdmin_ a line of code should be added to the file _apache2.conf_.  Use a text editor like _vi_ to edit this file:  
+_sudo vi /etc/apache2/apache2.conf_  
+Add the following line to the bottom of this file:
+_Include /etc/phpmyadmin/apache.conf_  
+
+Type the following address into the browser to bring up _phpMyAdmin_:  
+_http://warmshowers.dev/phpMyAdmin_  
+You will be prompted for a username and password.  Input the username (_root_) and password (_xxxxxxxx_) you made earlier.  
+
+On the page that appears there is a block labeled _MySQL Localhost_ where a database can be created.  Under the _Create new database_ type in the database name (use _warmshowersDB_ for this example) and click on the _Create_ button.  
 
 
 ### configure VirtualHost
@@ -105,7 +123,7 @@ Remove the _index.html_ file that was added to _/home/warmshowers_ earlier to te
 _sudo rm /home/warmshowers/index.html_  
 
 
-### import warmshowers.org MySQL database
+### import warmshowers.org database
 
 A database for warmshowers.org was archived on _Dropbox_ (at https://www.dropbox.com).  Put a copy of these files into the MySQL database created earlier.  
 
@@ -114,6 +132,7 @@ After logging into _Dropbox_ select the _Files_ tab.  Then click on the _warmsho
 The database file needs to be decompressed:  
 _gzip -d ws_sanitized_db_20110705.sql.gz_  
 
-Import the decompressed file into the MySQL database (named _mysql_) created earlier:  
-_mysql -p -u root mysql < ws_sanitized_db_20110705.sql_  
+Import the decompressed file into the MySQL database (named _warmshowersDB_) created earlier:  
+_mysql -p -u root warmshowersDB < ws_sanitized_db_20110705.sql_  
+
 
