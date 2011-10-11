@@ -127,7 +127,7 @@ _sudo rm /home/warmshowers/index.html_
 
 A database for warmshowers.org was archived on _Dropbox_ (at https://www.dropbox.com).  Put a copy of these files into the MySQL database created earlier.  
 
-After logging into _Dropbox_ select the _Files_ tab.  Then click on the _warmshowers_ folder that appears in the list.  Right-click on the file _ws_sanitized_db_20110705.sql.gz_ and choose _Download File_ from the menu that appears.  In the menu that appears choose to _Save_ this file to a destination of your choice (e.g., /home/Downloads).  
+After logging into _Dropbox_ select the _Files_ tab.  Then click on the _warmshowers_ folder that appears in the list.  Right-click on the file _ws_sanitized_db_20110705.sql.gz_ and choose _Download File_ from the menu that appears.  In the next menu choose to _Save_ this file to a destination of your choice (e.g., /home/Downloads).  
 
 The database file needs to be decompressed:  
 _gzip -d ws_sanitized_db_20110705.sql.gz_  
@@ -140,12 +140,17 @@ _mysql -p -u root warmshowersDB < ws_sanitized_db_20110705.sql_
 
 The data files for _warmshowers.org_ were archived on _Dropbox_.  Put a copy of these files into the directory _/home/warmshowers/files_.  
 
-After logging into _Dropbox_ maneuver to the _warmshowers_ folder as before.  Right-click on the file _ws_files.20110705.tgz_ and choose _Download File_ from the menu that appears.  In the menu that appears choose to open the file in **Archive Manager**.  
+After logging into _Dropbox_ maneuver to the _warmshowers_ folder as before.  Right-click on the file _ws_files.20110705.tgz_ and choose _Download File_ from the menu that appears.  In the next menu choose to open the file in **Archive Manager**.  
 
 Use **Archive Manager** to decompress, unpack, and then move the archived files into the _/home/warmshowers/files_ directory.  
 
-The permissions of the _/files_ directory (and its contents) needs to be changed because the Apache server cannot write to them as is.  Change the group to _www-data_ (_www-data_ is the group name of the server) and change the group and user permissions to _read + write_:  
-_sudo chown -R kevin:www-data /home/warmshowers/files_  
+The permissions of the _/files_ directory (and its contents) needs to be changed because the Apache server cannot write to them as is.  Change the group to _www-data_ (_www-data_ is the group name of the server) and change the group and user category permissions to _read + write_:  
+_sudo chown -R owner:www-data /home/warmshowers/files_  
 _sudo chmod -R ug+rw /home/warmshowers/files_  
+Note: in the chown command substitute your name for "owner"  
+
+A test will be conducted shortly to verify that the _/files_ directory is configured correctly.  
+
+
 
 
