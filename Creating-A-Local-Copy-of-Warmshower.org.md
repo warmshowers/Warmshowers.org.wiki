@@ -44,15 +44,15 @@ The correct response displays the phrase **It Works!**
 
 ### create a database
 
-The GUI _phpMyAdmin_ will create a MySQL database.  To install it:  
+The GUI **phpMyAdmin** will create a MySQL database.  To install it:  
 _sudo apt-get install phpmyadmin_  
 
-To enable _phpMyAdmin_ a line of code should be added to the file _apache2.conf_.  Use a text editor like _vi_ to edit this file:  
+To enable **phpMyAdmin** a line of code should be added to the file _apache2.conf_.  Use a text editor like _gedit_ or _vi_ to edit this file:  
 _sudo vi /etc/apache2/apache2.conf_  
 Add the following line to the bottom of this file:  
 _Include /etc/phpmyadmin/apache.conf_  
 
-Type the following address into the browser to bring up _phpMyAdmin_:  
+Type the following address into the browser to bring up **phpMyAdmin**:  
 _http://warmshowers.dev/phpMyAdmin_  
 You will be prompted for a username and password.  Input the username (_root_) and password (_xxxxxxxx_) you made earlier.  
 
@@ -134,5 +134,18 @@ _gzip -d ws_sanitized_db_20110705.sql.gz_
 
 Import the decompressed file into the MySQL database (named _warmshowersDB_) created earlier:  
 _mysql -p -u root warmshowersDB < ws_sanitized_db_20110705.sql_  
+
+
+### import warmshowers.org data files  
+
+The data files for _warmshowers.org_ were archived on _Dropbox_.  Put a copy of these files into the directory _/home/warmshowers/files_.  
+
+After logging into _Dropbox_ maneuver to the _warmshowers_ folder as before.  Right-click on the file _ws_files.20110705.tgz_ and choose _Download File_ from the menu that appears.  In the menu that appears choose to open the file in **Archive Manager**.  
+
+Use **Archive Manager** to decompress, unpack, and then move the archived files into the _/home/warmshowers/files_ directory.  
+
+The permissions of the _/files_ directory (and its contents) needs to be changed because the Apache server cannot write to them as is.  Change the group to _www-data_ (_www-data_ is the group name of the server) and change the group and user permissions to _read + write_:  
+_sudo chown -R kevin:www-data /home/warmshowers/files_  
+_sudo chmod -R ug+rw /home/warmshowers/files_  
 
 
