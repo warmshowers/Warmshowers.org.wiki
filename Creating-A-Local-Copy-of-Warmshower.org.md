@@ -93,3 +93,17 @@ The correct response displays the phrase **It Works!**
 _http://warmshowers.dev_  
 The phrase **Warmshowers.dev is Alive** should appear in the browser  
 
+### import warmshowers.org Drupal files
+
+The Drupal files for warmshowers.org are archived on Github (at _https://github.com/rfay/Warmshowers.org_).  Put a copy of these files in the _/home/warmshowers_ directory.
+
+After logging into Github go to the Warmshowers.org page linked to above.  Click on the _Downloads_ button on this page.  In the popup that appears select the _.tar.gz_ format for the file.  Then choose to open the file in **Archive Manager**.
+
+Use **Archive Manager** to move the archived warmshowers.org files into the _/home/warmshowers_ directory.
+
+Remove the _index.html_ file that was added to _/home/warmshowers_ earlier to test our configuration:
+_sudo rm /home/warmshowers/index.html_ 
+
+
+### import warmshowers.org MySQL database
+
