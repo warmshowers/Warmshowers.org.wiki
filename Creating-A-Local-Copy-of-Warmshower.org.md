@@ -95,15 +95,25 @@ The phrase **Warmshowers.dev is Alive** should appear in the browser
 
 ### import warmshowers.org Drupal files
 
-The Drupal files for warmshowers.org are archived on Github (at _https://github.com/rfay/Warmshowers.org_).  Put a copy of these files in the _/home/warmshowers_ directory.
+The Drupal files for warmshowers.org are archived on Github (at _https://github.com/rfay/Warmshowers.org_).  Put a copy of these files in the _/home/warmshowers_ directory.  
 
-After logging into Github go to the Warmshowers.org page linked to above.  Click on the _Downloads_ button on this page.  In the popup that appears select the _.tar.gz_ format for the file.  Then choose to open the file in **Archive Manager**.
+After logging into Github go to the Warmshowers.org page linked to above.  Click on the _Downloads_ button on this page.  In the popup that appears select the _.tar.gz_ format for the file.  Then choose to open the file in **Archive Manager**.  
 
-Use **Archive Manager** to move the archived warmshowers.org files into the _/home/warmshowers_ directory.
+Use **Archive Manager** to decompress, unpack, and then move the archived warmshowers.org files into the _/home/warmshowers_ directory.  
 
-Remove the _index.html_ file that was added to _/home/warmshowers_ earlier to test our configuration:
-_sudo rm /home/warmshowers/index.html_ 
+Remove the _index.html_ file that was added to _/home/warmshowers_ earlier to test our configuration:  
+_sudo rm /home/warmshowers/index.html_  
 
 
 ### import warmshowers.org MySQL database
+
+A database for warmshowers.org was archived on _Dropbox_ (at https://www.dropbox.com/home/warmshowers#:::54714682).  Put a copy of these files into the MySQL database created earlier.  
+
+After logging into _Dropbox_ select the _Files_ tab.  Then click on the _warmshowers_ folder that appears in the list.  Right-click on the file _ws_sanitized_db_20110705.sql.gz_ and choose _Download File_ from the menu that appears.  In the menu that appears choose to _Save_ this file to a destination of your choice (e.g., /home/Downloads).  
+
+The database file needs to be decompressed:  
+_gzip -d ws_sanitized_db_20110705.sql.gz_  
+
+Import the decompressed file into the MySQL database (named _mysql_) created earlier:  
+_mysql -p -u root mysql < ws_sanitized_db_20110705.sql_  
 
