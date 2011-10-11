@@ -107,7 +107,7 @@ _sudo rm /home/warmshowers/index.html_
 
 ### import warmshowers.org MySQL database
 
-A database for warmshowers.org was archived on _Dropbox_ (at https://www.dropbox.com/home/warmshowers#:::54714682).  Put a copy of these files into the MySQL database created earlier.  
+A database for warmshowers.org was archived on _Dropbox_ (at https://www.dropbox.com).  Put a copy of these files into the MySQL database created earlier.  
 
 After logging into _Dropbox_ select the _Files_ tab.  Then click on the _warmshowers_ folder that appears in the list.  Right-click on the file _ws_sanitized_db_20110705.sql.gz_ and choose _Download File_ from the menu that appears.  In the menu that appears choose to _Save_ this file to a destination of your choice (e.g., /home/Downloads).  
 
