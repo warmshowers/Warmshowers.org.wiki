@@ -40,4 +40,10 @@ Verify that the server is alive by typing into your browser:
 _http://localhost_  
 The correct response displays the phrase **It Works!**
 
+### configure VirtualHost
+
+A VirtualHost is used to configure the web server to respond to queries made to our local copy of the _warmshowers.org_ website.  Arbitrarily choose the name _warmshowers.dev_ (http://warmshowers.dev) for the local copy.  
+
+Copy the "default" configuration file (_/etc/apache2/sites-available/default_) and rename it to _warmshowers_, leaving it in the same directory:  
+
 
