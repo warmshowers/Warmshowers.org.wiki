@@ -32,8 +32,8 @@ _mysql -u root -p_
 At the _mysql>_ prompt create username (root) and password (xxxxxxxx):  
 _set password for 'root'@'localhost' = password('xxxxxxxx');_
 
-Reload and Restart the server:
-_sudo /etc/init.d/apache2 reload_
+Reload and Restart the server:  
+_sudo /etc/init.d/apache2 reload_  
 _sudo /etc/init.d/apache2 restart_
 
 Verify that the server is alive by typing into your browser:   
