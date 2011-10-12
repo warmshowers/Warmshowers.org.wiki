@@ -167,6 +167,8 @@ Assign the administrator account a Username (for this example use "admin") and P
 _update users set name='admin', pass=md5('yyyyyyyy') where uid=1;_  
 
 
+### enable Google Maps
+
 
 
 ** Note!  Be sure to get 2 more bullets from "Import the warmshowers.org files" .rtf **
