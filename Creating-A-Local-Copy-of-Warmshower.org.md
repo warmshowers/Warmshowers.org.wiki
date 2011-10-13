@@ -13,6 +13,8 @@ The goal is to create a copy of the warmshowers.org website on a PC running Linu
 * create Warmshowers.dev Administrator
 * enable Google Maps
 * enable email
+* status report
+
 
 ### install LAMP
 
@@ -183,12 +185,34 @@ Test the functionality of the website map by going to the map page (_/map_) and 
 
 Email must be active to verify that messages are sent from the website at the appropriate time.  Mail should be configured so that messages never actually leave your computer regardless of who they are addressed to.  
 
-A mail server needs to be installed.  ** Postfix** was chosen to meet this need.  
+A mail server needs to be installed and **Postfix** was chosen to meet this need.  
 _sudo apt-get install postfix_  
 When prompted for the _general type of mail configuration_ select the last option listed _Local only_.  
 
 **Mailutils** is a general purpose package for processing email that may be installed:  
 _sudo apt-get install mailutils_  
+
+Next configure email in Drupal.  After logging into the local copy of the _warmshowers.org_ website (http://warmshowers.dev) go to the _SMTP Authentication Support_ page (_/admin/settings/smtp_) and use the following settings:  
+* Turn the module “On”  
+* SMTP server (and backup server) = localhost  
+* SMTP port = 25  
+* Use encrypted protocol = No  
+* SMTP Authentication block:  leave Username and Password blank  
+* Email from address = wsl @warmshowers.dev  
+* Email from name = Warmshowers.dev  
+
+Configure email so that all the messages sent by the website go to my local email account.  Go to the _Reroute Email_ page (_/admin/settings/reroute_email_) and in the _Email address_ field enter your local email address (_kevin@localhost_)  
+Click on the _Save configuration_ button when done.  
+
+Email functionality can be tested by returning to the _SMTP Authentication_  page and sending a message.  In the _Send test email_ box enter your local email address (_kevin@localhost_) and then click on the _Save configuration_ button.  
+Your mailbox can be checked by typing the following command:  
+_mail_  
+In the information that appears verify that there is a new message with the subject _Drupal test e-mail_ that was sent from the website (_Warmshowers.dev_).
+
+
+### status report
+
+As a final configuration check go to the _Status Report_ page (/admin/reports/status).  It should appear similar to the page below:
 
 
 
