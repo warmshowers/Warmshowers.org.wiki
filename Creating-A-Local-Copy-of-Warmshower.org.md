@@ -166,6 +166,12 @@ _use warmshowersDB_
 Assign the administrator account a Username (for this example use "admin") and Password (use "yyyyyyyy"):  
 _update users set name='admin', pass=md5('yyyyyyyy') where uid=1;_  
 
+Test the new username/password combination by trying to login to the _warmshowers.dev_ website.  
+Access the website home page by typing _http://warmshowers.dev_ into the browser.  In the _User login_ block enter the _Username_ of _admin_ and the _Password_ of _yyyyyyyy_.  In the page that appears the first sentence in the _Login status_ block should read _Logged in as admin_.  
+
+To assist in debugging efforts later turn off CSS and Javascript aggregation.  
+While logged into _warmshowers.dev_ go to the _Performance_ page (/admin/settings/performance).  In the _Bandwidth Optimization_ block disable _Optimize CSS files_ and _Optimize JavaScript files_.  Click on the _Save configuration_ button to finish.
+
 
 ### enable Google Maps
 
