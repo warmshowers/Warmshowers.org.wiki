@@ -169,6 +169,15 @@ _update users set name='admin', pass=md5('yyyyyyyy') where uid=1;_
 
 ### enable Google Maps
 
+A new Google Maps API key is required to make the map on __warmshowers.dev_ functional.  
+
+Login to Google and then go to this page: http://code.google.com/apis/maps/signup.html  
+Input the appropriate URL (http://warmshowers.dev) into the required URL field.  Then click on the _Generate API key_ button.  Copy the new key when it appears.
+
+This new key must be input into the _Google Maps API key_ field on the _User Location Settings_ page (_admin/settings/user_location_).  Click on the _Save Configuration_ button to complete the process.  
+
+
+
 
 
 ** Note!  Be sure to get 2 more bullets from "Import the warmshowers.org files" .rtf **
