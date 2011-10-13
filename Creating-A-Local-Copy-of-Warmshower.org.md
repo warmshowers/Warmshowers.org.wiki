@@ -212,7 +212,13 @@ In the information that appears verify that there is a new message with the subj
 
 ### status report
 
-As a final configuration check go to the _Status Report_ page (/admin/reports/status).  It should appear similar to the page below:
+As a final configuration check go to the _Status Report_ page (_/admin/reports/status_).  In the Report all of the fields listed should appear in green with the following exceptions:  
+* Cron maintenance tasks:  this field should specify when Cron was last run  
+* Drupal core update status:  this field should read _No update data available_  
+* IP to Country/Additional data:  this field should read _Not available_  
+* IP to Country/Database data:  this field should read _Out of date_  
+* Performance logging APC (memory size):  this field should read _Disabled_  
+* Upload progress:  this field should read _Not enabled_  
 
 
 
