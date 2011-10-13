@@ -227,9 +227,4 @@ As a final configuration check go to the _Status Report_ page (_/admin/reports/s
 
 
 
-** Note!  Be sure to get 2 more bullets from "Import the warmshowers.org files" .rtf **
-
-
-
-
 
