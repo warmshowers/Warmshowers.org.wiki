@@ -174,8 +174,21 @@ A new Google Maps API key is required to make the map on __warmshowers.dev_ func
 Login to Google and then go to this page: http://code.google.com/apis/maps/signup.html  
 Input the appropriate URL (http://warmshowers.dev) into the required URL field.  Then click on the _Generate API key_ button.  Copy the new key when it appears.
 
-This new key must be input into the _Google Maps API key_ field on the _User Location Settings_ page (_admin/settings/user_location_).  Click on the _Save Configuration_ button to complete the process.  
+This new key must be input into the _Google Maps API key_ field on the _User Location Settings_ page (_/admin/settings/user_location_).  Click on the _Save Configuration_ button to complete the process.  
 
+Test the functionality of the website map by going to the map page (_/map_) and using some of the control features.  
+
+
+### enable email
+
+Email must be active to verify that messages are sent from the website at the appropriate time.  Mail should be configured so that messages never actually leave your computer regardless of who they are addressed to.  
+
+A mail server needs to be installed.  ** Postfix** was chosen to meet this need.  
+_sudo apt-get install postfix_  
+When prompted for the _general type of mail configuration_ select the last option listed _Local only_.  
+
+**Mailutils** is a general purpose package for processing email that may be installed:  
+_sudo apt-get install mailutils_  
 
 
 
