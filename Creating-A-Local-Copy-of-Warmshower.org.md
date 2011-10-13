@@ -1,4 +1,4 @@
-The goal is to create a copy of the warmshowers.org website on a PC running Linux (Ubuntu 11.04)  
+The goal is to create a copy of the warmshowers.org website on a PC running Linux. This procedure is specifically for Ubuntu 11.04, but it should work for nearly all Debian/Ubuntu variants, and the concepts are the same for All Linux and Windows/Mac installations.
 
 ## Summary of Steps to Perform
 
@@ -6,14 +6,14 @@ The goal is to create a copy of the warmshowers.org website on a PC running Linu
 * install MySQL database
 * install PHP
 * create a database
-* configure VirtualHost
-* import warmshowers.org Drupal files
-* import warmshowers.org database
-* import warmshowers.org data files
-* create Warmshowers.dev Administrator
+* configure an Apache VirtualHost
+* download/install the warmshowers.org Drupal code
+* create and import warmshowers.org database
+* download and install the warmshowers.org user-created files
+* create Warmshowers.dev Administrator account
 * enable Google Maps
-* enable email
-* status report
+* enable email (and prevent it accidentally going out)
+* check the status report
 
 
 ### install LAMP
@@ -41,10 +41,15 @@ _sudo /etc/init.d/apache2 restart_
 
 Verify that the server is alive by typing into your browser:   
 _http://localhost_  
-The correct response displays the phrase **It Works!**
+You should get something like **It Works!**
 
 
 ### create a database
+
+You can either use the web-based phpMyAdmin GUI to create a database or do it from the command line. From the command line:
+    echo "create database warmshowersDB;" | mysql -uroot -p<password>
+    
+or follow these instructions for the friendly phpMyAdmin tool:
 
 The GUI **phpMyAdmin** will create a MySQL database.  To install it:  
 _sudo apt-get install phpmyadmin_  
@@ -61,14 +66,14 @@ You will be prompted for a username and password.  Input the username (_root_) a
 On the page that appears there is a block labeled _MySQL Localhost_ where a database can be created.  Under the label _Create new database_ type in the database name (use _warmshowersDB_ for this example) and click on the _Create_ button.  
 
 
-### configure VirtualHost
+### configure an Apache VirtualHost
 
-A VirtualHost is used to configure the web server to respond to queries made to our local copy of the _warmshowers.org_ website.  Arbitrarily choose the name _warmshowers.dev_ (http://warmshowers.dev) for the local copy.  
+A VirtualHost is used to configure the web server to respond to queries made to our local copy of the _warmshowers.org_ website.  We recommend that you use the name _warmshowers.dev_ (http://warmshowers.dev) for the local copy, but it could be hostname that is not a real internet hostname.
 
 Copy the default configuration file and rename it to _warmshowers_, leaving it in the same directory:  
 _sudo cp /etc/apache2/sites-available/default /etc/apache2/sites-available/warmshowers_  
 
-Use a text editor (like _gedit_ or _vi_) to open the file _warmshowers_:  
+Use a text editor (like _gedit_ or _vi_ or _nano_) to open the file _warmshowers_:  
 _sudo vi /etc/apache2/sites-available/warmshowers_  
 
 Append a block of code similar to the one below to this file.  Note that it defines the top-level Drupal directory to be /home/warmshowers.  
@@ -113,21 +118,21 @@ The correct response displays the phrase **It Works!**
 _http://warmshowers.dev_  
 The phrase **Warmshowers.dev is Alive** should appear in the browser  
 
-### import warmshowers.org Drupal files
+### import warmshowers.org Drupal code
 
 The Drupal files for warmshowers.org are archived on Github (at _https://github.com/rfay/Warmshowers.org_).  Put a copy of these files in the _/home/warmshowers_ directory.  
 
-After logging into Github go to the Warmshowers.org page linked to above.  Click on the _Downloads_ button on this page.  In the popup that appears select the _.tar.gz_ format for the file.  Then choose to open the file in **Archive Manager**.  
+After logging into Github go to the Warmshowers.org page linked to above.  Click on the _Downloads_ button on this page.  In the popup that appears select the _.tar.gz_ format for the file.  Then choose to open the file in **Archive Manager**.  (Alternately, you may use git to check out the code; that's how the actual code will be managed in the long term if you end up contributing code changes to the site or update modules, etc.)
 
-Use **Archive Manager** to decompress, unpack, and then move the archived warmshowers.org files into the _/home/warmshowers_ directory.  
+Use **Archive Manager** (or just the tar command on the command line) to decompress, unpack, and then move the archived warmshowers.org files into the _/home/warmshowers_ directory.  
 
 Remove the _index.html_ file that was added to _/home/warmshowers_ earlier to test our configuration:  
 _sudo rm /home/warmshowers/index.html_  
 
 
-### import warmshowers.org database
+### import the sanitized warmshowers.org database
 
-A database for warmshowers.org was archived on _Dropbox_ (at https://www.dropbox.com).  Put a copy of these files into the MySQL database created earlier.  
+A sanitized database dump for warmshowers.org is available to those who need it. The passwords have been changed, etc. This is still a sensitive file and must be treated with respect and not copied beyond your local machine. Load the database dump into the warmshowersDB MySQL database you created above.  
 
 After logging into _Dropbox_ select the _Files_ tab.  Then click on the _warmshowers_ folder that appears in the list.  Right-click on the file _ws_sanitized_db_20110705.sql.gz_ and choose _Download File_ from the menu that appears.  In the next menu choose to _Save_ this file to a destination of your choice (e.g., /home/Downloads).  
 
@@ -138,21 +143,21 @@ Import the decompressed file into the MySQL database (named _warmshowersDB_) cre
 _mysql -p -u root warmshowersDB < ws_sanitized_db_20110705.sql_  
 
 
-### import warmshowers.org data files  
+### import warmshowers.org user-created files  
 
 The data files for _warmshowers.org_ were archived on _Dropbox_.  Put a copy of these files into the directory _/home/warmshowers/files_.  
 
 After logging into _Dropbox_ maneuver to the _warmshowers_ folder as before.  Right-click on the file _ws_files.20110705.tgz_ and choose _Download File_ from the menu that appears.  In the next menu choose to open the file in **Archive Manager**.  
 
-Use **Archive Manager** to decompress, unpack, and then move the archived files into the _/home/warmshowers/files_ directory.  
+Use **Archive Manager** (or using tar) to decompress, unpack, and then move the archived files into the _/home/warmshowers/files_ directory.  
 
 The permissions of the _/files_ directory (and its contents) needs to be changed because the Apache server cannot write to them as is.  Change the group to _www-data_ (_www-data_ is the group name of the server) and change the group and user category permissions to _read + write_:  
-_sudo chown -R owner:www-data /home/warmshowers/files_  
+_sudo chgrp -R \<your_username>:www-data /home/warmshowers/files_  
 _sudo chmod -R ug+rw /home/warmshowers/files_  
-Note: in the chown command substitute your name for "owner"  
+Note: in the chown command substitute your username for "your_username"  
 
 
-### create Warmshowers.dev Administrator  
+### take over the Warmshowers.dev Administrator account
 
 The passwords for the users of warmshowers.org were changed when the database was archived.  To gain access in the _administrator_ role (user id 1) the database for _warmshowers.dev_ must be modified.  
 
@@ -204,6 +209,8 @@ Next configure email in Drupal.  After logging into the local copy of the _warms
 * SMTP Authentication block:  leave Username and Password blank  
 * Email from address = wsl @warmshowers.dev  
 * Email from name = Warmshowers.dev  
+
+Make sure the "Reroute Email" module is enabled at admin/build/modules.
 
 Configure email so that all the messages sent by the website go to my local email account.  Go to the _Reroute Email_ page (_/admin/settings/reroute_email_) and in the _Email address_ field enter your local email address (_kevin@localhost_)  
 Click on the _Save configuration_ button when done.  
