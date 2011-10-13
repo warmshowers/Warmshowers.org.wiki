@@ -151,8 +151,6 @@ _sudo chown -R owner:www-data /home/warmshowers/files_
 _sudo chmod -R ug+rw /home/warmshowers/files_  
 Note: in the chown command substitute your name for "owner"  
 
-A test will be conducted shortly to verify that the _/files_ directory is configured correctly.  
-
 
 ### create Warmshowers.dev Administrator  
 
