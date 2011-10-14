@@ -8,9 +8,9 @@ The goal is to create a copy of the warmshowers.org website on a PC running Linu
 * create a database
 * configure an Apache VirtualHost
 * download/install the warmshowers.org Drupal code
-* run the Drupal Install script
-* create and import warmshowers.org database
+* import the sanitized warmshowers.org database
 * download and install the warmshowers.org user-created files
+* modify the settings.php file 
 * create Warmshowers.dev Administrator account
 * enable Google Maps
 * enable email (and prevent it accidentally going out)
@@ -130,30 +130,6 @@ Use **Archive Manager** (or just the tar command on the command line) to decompr
 Remove the _index.html_ file that was added to _/home/warmshowers_ earlier to test our configuration:  
 _sudo rm /home/warmshowers/index.html_  
 
-### run the Drupal Install script  
-
-Before the Install script can be run the file _settings.php_ must be in place.  
-Copy _/sites/default/default.settings.php_ and save it as _settings.php_:  
-_sudo cp /home/warmshowers/sites/default/default.settings.php /home/warmshowers/sites/default/settings.php_  
-
-One line in the _settings.php_ file needs to be changed.  Using a plain-text editor like _vi_ open the file:  
-_sudo vi /home/warmshowers/sites/default/settings.php_  
-Find the following line in this file:  _$db_url = 'mysql://username:password@localhost/databasename';_  
-Substitute the username/password for MySQL plus the name of the database.  The line should become:  
-_$db_url = 'mysqli://root:xxxxxxxx@localhost/warmshowersDB';_  
-
-Change the permission levels on this file and its directory so the server can write to it:  
-_sudo chmod 666 /home/warmshowers/sites/default/settings.php_  
-_sudo chmod a+w /home/warmshowers/sites/default_  
-
-To invoke the script type _http://warmshowers.dev_ into the browser.  
-You will be led through some configuration screens where you are prompted for inputs such as which language to use.  
-
-After the installation completes it is important to set the permission levels for _settings.php_ and its directory back to their original values:  
-_sudo chmod 755 /home/warmshowers/sites/default/settings.php_  
-_sudo chmod 755 /home/warmshowers/sites/default_  
-
-
 
 ### import the sanitized warmshowers.org database
 
@@ -180,6 +156,21 @@ The permissions of the _/files_ directory (and its contents) needs to be changed
 _sudo chgrp -R \<your_username>:www-data /home/warmshowers/files_  
 _sudo chmod -R ug+rw /home/warmshowers/files_  
 Note: in the chown command substitute your username for "your_username"  
+
+
+### modify the settings.php file  
+
+After the archived warmshowers.org Drupal files user-created files, and database are loaded, the file _settings.php_ must be created and configured to get the local copy functional.  
+To create the file, copy _/sites/default/default.settings.php_ and save it as _settings.php_:  
+_sudo cp /home/warmshowers/sites/default/default.settings.php /home/warmshowers/sites/default/settings.php_  
+
+The variable $db\_url in the _settings.php_ file needs to be changed.  Using a plain-text editor like _vi_ open the file:  
+_sudo vi /home/warmshowers/sites/default/settings.php_  
+Find the following line in this file:  _$db_url = 'mysql://username:password@localhost/databasename';_  
+Substitute the username/password for acessing MySQL plus the name of the database.  The line should become:  
+_$db_url = 'mysqli://root:xxxxxxxx@localhost/warmshowersDB';_  
+
+Typing http://warmshowers.dev into the browser should bring up the familiar _warmshowers.org_ home page.  
 
 
 ### take over the Warmshowers.dev Administrator account
