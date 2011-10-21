@@ -127,6 +127,8 @@ After logging into Github go to the Warmshowers.org page linked to above.  Click
 
 Use **Archive Manager** (or just the tar command on the command line) to decompress, unpack, and then move the archived warmshowers.org files into the _/home/warmshowers_ directory.  
 
+Rename the file _.htaccess.d6_standard_ to _.htaccess_.  This is necessary to get Clean URLs working on the site.
+
 Remove the _index.html_ file that was added to _/home/warmshowers_ earlier to test our configuration:  
 _sudo rm /home/warmshowers/index.html_  
 
