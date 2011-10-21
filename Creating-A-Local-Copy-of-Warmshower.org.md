@@ -226,7 +226,7 @@ Next configure email in Drupal.  After logging into the local copy of the _warms
 * Email from address = wsl @warmshowers.dev  
 * Email from name = Warmshowers.dev  
 
-Make sure the "Reroute Email" module is enabled at admin/build/modules.
+Enable the "Reroute Email" module at /admin/build/modules.
 
 Configure email so that all the messages sent by the website go to my local email account.  Go to the _Reroute Email_ page (_/admin/settings/reroute_email_) and in the _Email address_ field enter your local email address (_kevin@localhost_)  
 Click on the _Save configuration_ button when done.  
