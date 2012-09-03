@@ -1,3 +1,5 @@
+(There is a [quick screencast](https://vimeo.com/48748608) demonstrating translation techniques.)
+
 Each language into which Warmshowers.org is translated has its own URL, like "es.warmshowers.org" for Spanish. That version tries to use as much information as it can to present itself to viewers. 
 
 To make things complicated, there are basically 3 kinds of translation that are handled completely separately.
