@@ -38,3 +38,9 @@ There's really no reason to translate parts of the interface that normal users d
 There's no way that we can translate all user-generated content.
 
 Content that explains to members how the site works like the FAQ is critical to translate, of course.
+
+## Maintaining translations
+
+We hope that all of our translators are willing to keep at this job for the long term. Unfortunately, things change about the site, both in content and interface, and only a trained translator who actually uses the site will be able to keep it working right in their language. We ask you to visit and use the site in your own language regularly and to resolve the issues you find. 
+
+There may be conflicts in style between translators in the same language. For example, a Portuguese translator from Portugal and another from Brazil may use different techniques. If you can, try to do things consistently, but it's more important that the site be maintained than that it be maintained perfectly. So please don't hesitate. On the other hand, if you're aware of another translator working in your language, it's a nice thing to consult with them if you have a question or before you override the technique they're used.
