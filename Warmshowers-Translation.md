@@ -1,0 +1,36 @@
+Each language into which Warmshowers.org is translated has its own URL, like "es.warmshowers.org" for Spanish. That version tries to use as much information as it can to present itself to viewers. 
+
+To make things complicated, there are basically 3 kinds of translation that are handled completely separately.
+
+1. *Content* is articles or pieces of content that have been posted on the site using the site. An example would be http://www.warmshowers.org/the_rules, which has translations into Spanish, French, and Portuguese. If you visit http://es.warmshowers.org/the_rules you'll see it in Spanish; http://fr.warmshowers.org/the_rules you see it in French. We have never tried to maintain *all* the content of Warmshowers in multiple languages. Our goal is just to maintain the key articles that describe the site or provide help for it. 
+2. *Interface* is parts of the site that are provided by the Drupal code that runs the whole thing. So, for example, on the main page, the search facilities on the left are all interface. Menus are essentially interface. 
+3. There are a few other things that fall through the cracks. We have separate menus for each language, so those require special handling. Emails that go out require special handling in odd configuration locations. Essentially, you'll need growing expertise in one-off things to figure these out.
+
+Illustrations of content vs interface: [first](http://dl.dropbox.com/u/7350603/screenshots/warmshowers%20interface%20and%20content.jpg) and [second](http://dl.dropbox.com/u/7350603/screenshots/warmshowers%20interface%20and%20content.jpg).
+
+## How to translate content
+
+To translate content, you visit the content page (for example [the rules](http://www.warmshowers.org/the_rules)  and click the "Translate" tab, which will be available to you if you have translate privileges. 
+
+1. Create a new translation if your language's translation does not exist. Or
+2. Edit your language's translation if it already exists
+3. Create or edit both the title and the body
+4. Make sure to keep the "URL path" the same in each language (configured toward the bottom of the edit screen). 
+
+## How to translate interface
+
+Interface strings are done completely differently. You visit the [Translate Interface](http://www.warmshowers.org/admin/build/translate/search) page and search for the original English language. When you find the exact string that you need to translate, add the correct translation and submit it. (I usually have the search page open in a different tab, and then reload the page I'm translating to see if the change takes effect properly.)
+
+## Dealing with problems
+
+If you could, please make a list of problems you encounter, and then provide the list to the translation team lead after you've worked through a number of things. It's normal that you'll have some problems, and it helps keep the number of emails down if you prepare a list of issues instead of sending an email for each one.
+
+** We may want to start using Github issues for these things; that could really help **
+
+## What to translate and what not to translate
+
+There's really no reason to translate parts of the interface that normal users do not see. We're not trying to make the site administration accessible in multiple languages at this point.
+
+There's no way that we can translate all user-generated content.
+
+Content that explains to members how the site works like the FAQ is critical to translate, of course.
