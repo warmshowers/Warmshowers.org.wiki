@@ -21,6 +21,10 @@ To translate content, you visit the content page (for example [the rules](http:/
 
 Interface strings are done completely differently. You visit the [Translate Interface](http://www.warmshowers.org/admin/build/translate/search) page and search for the original English language. When you find the exact string that you need to translate, add the correct translation and submit it. (I usually have the search page open in a different tab, and then reload the page I'm translating to see if the change takes effect properly.)
 
+## Translating oddities like email messages and variables
+
+There are a few things like email messages that are translated completely differently, and they're in various places in the Drupal administration interface. Please open a github issue to get a translation issue fixed for one of these things.
+
 ## Dealing with problems
 
 If you could, please make a list of problems you encounter, and then provide the list to the translation team lead after you've worked through a number of things. It's normal that you'll have some problems, and it helps keep the number of emails down if you prepare a list of issues instead of sending an email for each one.
