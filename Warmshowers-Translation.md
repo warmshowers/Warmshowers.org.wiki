@@ -71,5 +71,5 @@ It takes some effort to visit all the pages or areas of the site that should be 
 * Profile "set location" page (/user/*uid*/location)
 
 # Specialty areas that must be translated using administrative forms
-* User settings (contains the introduction when creating an account and all the emails), http://<cc>.warmshowers.org/admin/user/settings
+* User settings (contains the introduction when creating an account and all the emails), http://*countrycode*.warmshowers.org/admin/user/settings
 * Contact settings: http://*countrycode*.warmshowers.org/admin/build/contact/settings
