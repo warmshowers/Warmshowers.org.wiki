@@ -63,13 +63,18 @@ It takes some effort to visit all the pages or areas of the site that should be 
   * with more than one recommendation
   * with 1 recommendation
   * with 0 recommendations
-* Create new account form
+* Create new account (registration) form at /user/register
+* New password/lost password page at /user/password
+* Login form at /user/login
 * Errors on "create new account" form. (Try entering less than the required number of words on "about me", etc.)
 * Create recommendation form
 * Generic Contact form (/contact)
 * Member contact form (http://warmshowers.org/user/*uid*/contact)
 * Profile "set location" page (/user/*uid*/location)
+* Make sure to do the entire registration process, usually several times. (The registration process is the absolutely most important thing to have right, because it brings people to the site. So please go through that entire process until it's completely right.)
+* All the pages at http://www.warmshowers.org/translation/status
 
 # Specialty areas that must be translated using administrative forms
 * User settings (contains the introduction when creating an account and all the emails), http://*countrycode*.warmshowers.org/admin/user/settings
 * Contact settings: http://*countrycode*.warmshowers.org/admin/build/contact/settings
+* You should almost always be working with the site in your own language to avoid making big mistakes. If you're accidentally on www.warmshowers.org and you translate something, you might change it for the English language version, for example.
