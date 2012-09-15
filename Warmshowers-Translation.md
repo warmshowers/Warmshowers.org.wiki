@@ -67,9 +67,9 @@ It takes some effort to visit all the pages or areas of the site that should be 
 * Errors on "create new account" form. (Try entering less than the required number of words on "about me", etc.)
 * Create recommendation form
 * Generic Contact form (/contact)
-* Member contact form (http://warmshowers.org/user/1/contact)
-* Profile "set location" page (/user/<xxx>/location)
+* Member contact form (http://warmshowers.org/user/*uid*/contact)
+* Profile "set location" page (/user/*uid*/location)
 
 # Specialty areas that must be translated using administrative forms
 * User settings (contains the introduction when creating an account and all the emails), http://<cc>.warmshowers.org/admin/user/settings
-* Contact settings: http://<cc>.warmshowers.org/admin/build/contact/settings
+* Contact settings: http://*countrycode*.warmshowers.org/admin/build/contact/settings
