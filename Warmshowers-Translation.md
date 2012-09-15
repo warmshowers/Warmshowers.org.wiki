@@ -46,3 +46,30 @@ Content that explains to members how the site works like the FAQ is critical to 
 We hope that all of our translators are willing to keep at this job for the long term. Unfortunately, things change about the site, both in content and interface, and only a trained translator who actually uses the site will be able to keep it working right in their language. We ask you to visit and use the site in your own language regularly and to resolve the issues you find. 
 
 There may be conflicts in style between translators in the same language. For example, a Portuguese translator from Portugal and another from Brazil may use different techniques. If you can, try to do things consistently, but it's more important that the site be maintained than that it be maintained perfectly. So please don't hesitate. On the other hand, if you're aware of another translator working in your language, it's a nice thing to consult with them if you have a question or before you override the technique they're used.
+
+## Tips
+* When creating a new translation of a node, you'll almost always want to use the input format "full html", which provides a nice WYSIWYG editor. In general, all the nodes to translate are in "full html" format.
+* The page http://www.warmshowers.org/translation/status shows the nodes that are marked "important to translate" and shows the last-modified date of each.
+
+
+## Checklist of areas to translate
+
+It takes some effort to visit all the pages or areas of the site that should be translated:
+* Main page (authenticated)
+* Main page (not logged in)
+* Profile pages
+  * marked not available
+  * not marked unavailable
+  * with more than one recommendation
+  * with 1 recommendation
+  * with 0 recommendations
+* Create new account form
+* Errors on "create new account" form. (Try entering less than the required number of words on "about me", etc.)
+* Create recommendation form
+* Generic Contact form (/contact)
+* Member contact form (http://warmshowers.org/user/1/contact)
+* Profile "set location" page (/user/<xxx>/location)
+
+# Specialty areas that must be translated using administrative forms
+* User settings (contains the introduction when creating an account and all the emails), http://<cc>.warmshowers.org/admin/user/settings
+* Contact settings: http://<cc>.warmshowers.org/admin/build/contact/settings
