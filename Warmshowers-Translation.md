@@ -52,6 +52,7 @@ There may be conflicts in style between translators in the same language. For ex
 * When creating a new translation of a node, you'll almost always want to use the input format "full html", which provides a nice WYSIWYG editor. In general, all the nodes to translate are in "full html" format.
 * The page http://www.warmshowers.org/translation/status shows the nodes that are marked "important to translate" and shows the last-modified date of each.
 * Please set the "url path" for the translated node to be the same as the source node. For example, the German translation of http://www.warmshowers.org/donate is http://de.warmshowers.org/donate. By default the path is set automatically to the *wrong thing*. 
+* The not-logged-in front page is cached, as are some blocks (like the search block on the logged-in front page). That means that when you fix the translation, your fix might not show up for 4 hours or so. You can clear the cache if you have privileges to do so, or ask an admin to clear it for you.
 
 
 ## Checklist of areas to translate
