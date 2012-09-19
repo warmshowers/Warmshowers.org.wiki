@@ -82,3 +82,9 @@ It takes some effort to visit all the pages or areas of the site that should be 
 * User settings (contains the introduction when creating an account and all the emails), http://*countrycode*.warmshowers.org/admin/user/settings
 * Contact settings: http://*countrycode*.warmshowers.org/admin/build/contact/settings
 * The title of the "Frequently Asked Questions" page must be put in translated form on http://fr.warmshowers.org/admin/settings/faq
+* Menus have to be created or edited for each language.
+  * To just edit an existing menu, visit http://www.warmshowers.org/admin/build/menu, choose the right menu, and edit, add a link, etc.
+  * To add a menu for a new language
+    * Clone an existing menu as a pattern with the "clone" tab, then change the name as you want, etc.
+    * Update all the links in the menu as necessary
+    * Add new contexts as necessary by copying the related contexts at http://www.warmshowers.org/admin/build/context
