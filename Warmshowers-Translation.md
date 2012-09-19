@@ -53,6 +53,7 @@ There may be conflicts in style between translators in the same language. For ex
 * The page/translation/status page in your language shows the nodes that are marked "important to translate" and shows the last-modified date of each. Visit the site in your language and go to translation/status. For example. http://fr.warmshowers.org/translation/status. If it has a link in the "Translated?" column, it means you already have a translation for that item. But it might need an update, as shown in the "Needs update?" column. 
 * Please set the "url path" for the translated node to be the same as the source node. For example, the German translation of http://www.warmshowers.org/donate is http://de.warmshowers.org/donate. By default the path is set automatically to the *wrong thing*. 
 * The not-logged-in front page is cached, as are some blocks (like the search block on the logged-in front page). That means that when you fix the translation, your fix might not show up for 4 hours or so. You can clear the cache if you have privileges to do so, or ask an admin to clear it for you.
+* You should almost always be working with the site in your own language to avoid making big mistakes. If you're accidentally on www.warmshowers.org and you translate something, you might change it for the English language version, for example.
 
 
 ## Checklist of areas to translate
@@ -77,7 +78,7 @@ It takes some effort to visit all the pages or areas of the site that should be 
 * Make sure to do the entire registration process, usually several times. (The registration process is the absolutely most important thing to have right, because it brings people to the site. So please go through that entire process until it's completely right.)
 * All the pages at http://www.warmshowers.org/translation/status
 
-# Specialty areas that must be translated using administrative forms
+# Specialty areas that must be translated using administrative forms (work on these in site of your own language!)
 * User settings (contains the introduction when creating an account and all the emails), http://*countrycode*.warmshowers.org/admin/user/settings
 * Contact settings: http://*countrycode*.warmshowers.org/admin/build/contact/settings
-* You should almost always be working with the site in your own language to avoid making big mistakes. If you're accidentally on www.warmshowers.org and you translate something, you might change it for the English language version, for example.
+* The title of the "Frequently Asked Questions" page must be put in translated form on http://fr.warmshowers.org/admin/settings/faq
