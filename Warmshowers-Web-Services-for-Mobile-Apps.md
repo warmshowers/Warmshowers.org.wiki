@@ -1,0 +1,111 @@
+Things they have to do:
+
+* Log in
+* Log out
+* Search for users (already completely covered)
+* Obtain user info
+* Contact users (using mail [currently] or privatemsg [soon?])
+* Read recommendations
+* Create recommendations
+* Email contact (if we stay on the same track as current)
+* Privatemsg unread count
+* Create a privatemsg contact message
+* Read privatemsg thread
+* Read privatemsg all
+* Reply to privatemsg
+
+### Log in
+POST /services/rest/user/login
+Accept: application/json
+POST parameters: username, password
+
+Response: JSON with sessid, session_name, and user json object.
+
+This information can then be used to authenticate all following requests by adding the header
+
+Cookie: <session_name>=<sessid>
+
+### Log out
+POST /services/rest/user/logout
+Accept: application/json
+
+Response: 1 (if was logged in) or null (if was not logged in)
+
+### Search for users by location
+`POST /services/rest/hosts/by_location
+Accept: application/json
+Cookie: <session_name>=<sessid>  (obtained from login)`
+
+Post parameters:
+`minlat
+maxlat
+minlon
+maxlon
+centerlat
+centerlon
+limit`
+
+### Get user info
+
+`GET /user/<uid>/json
+Accept: application/json
+Cookie: <session_name>=<sessid>  (obtained from login)`
+
+### Read recommendations for a user
+`GET /user/<uid>/json_recommendations
+Accept: application/json
+Cookie: <session_name>=<sessid>  (obtained from login)`
+
+### Create a recommendation
+(Note: I had to do `drush vset services_node_save_button_trust_referral_resource_create "Submit"` to make this work)
+`POST /services/rest/node
+Accept: application/json
+Cookie: <session_name>=<sessid>  (obtained from login)`
+
+Post parameters:
+`node[type]=trust_referral
+node[field_member_i_trust][0][uid][uid]=<username>  (NOTE not the uid, the username instead)
+node[body]=<body of recommendation>
+node[field_guest_or_host][value]=Guest|Host|Met Traveling|Other
+node[field_hosting_date][0][value][year]=<year>
+node[field_hosting_date][0][value][month]=<numeric month, 1-12>`
+
+### Send a privatemsg (not replying)
+
+`POST /services/rest/message/send
+Accept: application/json
+Cookie: <session_name>=<sessid>  (obtained from login)`
+
+Post parameters:
+`recipients=username(s) [Not UID]
+subject=
+body=`
+
+### Message unreadCount
+`POST /services/rest/message/unreadCount
+Accept: application/json
+Cookie: <session_name>=<sessid>  (obtained from login)`
+
+### Privatemsg get (all)
+`POST /services/rest/message/get
+Accept: application/json
+Cookie: <session_name>=<sessid>  (obtained from login)`
+
+### Privatemsg getThread
+`POST /services/rest/message/getThread
+Accept: application/json
+Cookie: <session_name>=<sessid>  (obtained from login)`
+
+Parameters
+thread_id=
+
+
+### Contact a member by email
+`POST /services/rest/contact/contact
+Accept: application/json
+Cookie: <session_name>=<sessid>  (obtained from login)`
+
+Parameters
+`uid=<uid of member to contact>
+subject=
+message=`
