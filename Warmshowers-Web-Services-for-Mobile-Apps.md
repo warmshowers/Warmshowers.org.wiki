@@ -1,4 +1,4 @@
-Things they have to do:
+Things apps need to do:
 
 * Log in
 * Log out
