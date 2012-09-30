@@ -135,3 +135,5 @@ uid=<uid of member to contact>
 subject=
 message=
 ```
+
+Response: JSON array with status=true OR a 406 error (for invalid user, etc.)
