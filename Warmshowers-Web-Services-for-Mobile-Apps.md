@@ -130,7 +130,8 @@ Cookie: <session_name>=<sessid>  (obtained from login)
 ```
 
 Parameters
-```uid=<uid of member to contact>
+```
+uid=<uid of member to contact>
 subject=
 message=
 ```
