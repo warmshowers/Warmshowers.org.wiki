@@ -6,4 +6,4 @@ The Adventure Cycling routes change from time to time, and they introduce new on
 * When everything is put back together and updated in this same directory structure you can either update it in git or just get it to Randy as a tarball or in dropbox or whatever.
 * The original issue where Kevin did this work is at https://github.com/rfay/Warmshowers.org/issues/24
 * You can get the original files out of the repository, by downloading them one by one, by downloading the [entire repo](https://github.com/rfay/Warmshowers.org/downloads) tarball, or there's a [tarball of the Nov 2011 version](https://github.com/downloads/rfay/Warmshowers.org/ACA_routes_Nov2011.tgz)
-* Related issues: [The original](#24), [Updates of northern tier, 2012](#78)
+* Related issues: [The original](https://github.com/rfay/Warmshowers.org/issues/24), [Updates of northern tier, 2012](https://github.com/rfay/Warmshowers.org/issues/78)
