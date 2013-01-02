@@ -5,12 +5,15 @@ As I (Randy) seem to operate a lot of our procedures without talking with anybod
 * December: Renew our liability insurance.
 * January 1 or so each year: Send out an email to the entire membership explaining the year's events, thanking volunteers, and mentioning donations. Example: http://www.warmshowers.org/happy_new_year_2013. Note that this has to be prepared in advance as it has to be translated into several languages and it's not nice to land rush jobs on top of our kind translators.
 * January 5 or so: Delete members who have not logged in during the previous year. Described in [Warmshowers Member Emails](https://docs.google.com/document/d/1QOKiM1cZ-zTxcvCh9uLrc7XuSMkxYFcyBs8fQo7FHsc/edit).
-* January 15 of each year (or adjusted time): Hold the annual required meeting of the Board of Directors.
+* Before January 15 of each year: Post the balance sheet and income statement for the close of the year. A donation report would be good too.
+* January 15 of each year (or adjusted time): Hold the annual required meeting of the Board of Directors. The meeting should include membership information, financial status, outstanding issues and problems, etc.
 * April 15: File [Nonprofit annual return](http://www.irs.gov/Charities-&-Non-Profits/Annual-Exempt-Organization-Information-Returns) to the IRS
 
 ## Periodically
 
 * Review the various translations to see that they are mostly translated. Do a user registration and see if it all is translated. Encourage the translator to do a full review.
+* Update our accounting system in WaveAccounting.com and prepare reports as needed. The Treasurer should have access to this.
+* Monitor our bank account at Compass Bank. The Treasurer should have access to this.
 
 ## Daily
 ### Mail handling in general:
