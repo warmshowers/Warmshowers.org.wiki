@@ -14,6 +14,8 @@ As I (Randy) seem to operate a lot of our procedures without talking with anybod
 * Review the various translations to see that they are mostly translated. Do a user registration and see if it all is translated. Encourage the translator to do a full review.
 * Update our accounting system in WaveAccounting.com and prepare reports as needed. The Treasurer should have access to this.
 * Monitor our bank account at Compass Bank. The Treasurer should have access to this.
+* Monitor our paypal account. Make sure that money gets moved out of there any time it builds up.
+* Acknowledge donations. Donations are tracked at [warmshowers.donortools.com](http://warmshowers.donortools.com) and they are acknowledged from there. Complete reporting is available as well.
 
 ## Daily
 ### Mail handling in general:
