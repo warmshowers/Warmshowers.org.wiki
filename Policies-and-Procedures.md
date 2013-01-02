@@ -23,6 +23,7 @@ As I (Randy) seem to operate a lot of our procedures without talking with anybod
 * Respond to member help requests within 24 hours.
 * Detect spam or fraudulent member signups within 24 hours and delete the offending account.
 ### Site quality monitoring: Review the forum, comment, and user posting summaries daily and take action as required.
+* When a member makes a specific feature request that has some validity, create or update the github issue related to it (hopefully provide a link to the member as well in the issue). And provide the issue link to the member.
 
 ## Conflict and misbehavior
 We are working toward specific conflict and member misbehavior procedures. Currently the overall strategy is outlined in the [FAQ](http://www.warmshowers.org/faq#t24n19185). When a member is accused of serious misbehavior, we have an obligation to follow up. The team of Alex and Russell are currently in charge of this. The conversation to get to where we are now was held in [the WS forum](http://www.warmshowers.org/content/conflict-resolution-policy-discussion). Difficult interactions are logged and monitored using the [private ticket system](https://github.com/rfay/WarmshowersGovernance/issues?state=open). Members of the leadership council and the conflict team may have access if they request it.
