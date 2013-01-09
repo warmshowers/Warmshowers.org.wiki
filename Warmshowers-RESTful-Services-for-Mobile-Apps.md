@@ -83,7 +83,7 @@ node[field_hosting_date][0][value][year]=<year>
 node[field_hosting_date][0][value][month]=<numeric month, 1-12>
 ```
 
-### Send a privatemsg (not replying)
+### Send a new privatemsg (not replying)
 
 ```
 POST /services/rest/message/send
@@ -93,7 +93,7 @@ Cookie: <session_name>=<sessid>  (obtained from login)`
 
 Post parameters:
 ````
-recipients=username(s) [Not UID]
+recipients=comma-delimited set of username(s) [Not UID]
 subject=
 body=
 ```
