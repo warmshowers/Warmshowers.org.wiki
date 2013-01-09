@@ -64,7 +64,7 @@ Accept: application/json
 Cookie: <session_name>=<sessid>  (obtained from login)
 ```
 
-### Create a recommendation
+### Create feedback
 (Note: I had to do `drush vset services_node_save_button_trust_referral_resource_create "Submit"` to make this work)
 ```
 POST /services/rest/node
@@ -76,6 +76,7 @@ Post parameters:
 ```
 node[type]=trust_referral
 node[field_member_i_trust][0][uid][uid]=<username>  (NOTE not the uid, the username instead)
+node[field_rating][value]=Postive|Neutral|Negative
 node[body]=<body of recommendation>
 node[field_guest_or_host][value]=Guest|Host|Met Traveling|Other
 node[field_hosting_date][0][value][year]=<year>
