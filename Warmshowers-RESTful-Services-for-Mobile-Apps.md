@@ -122,8 +122,19 @@ Cookie: <session_name>=<sessid>  (obtained from login)
 Parameters
 thread_id=
 
+### Privatemsg reply (reply to thread)
+```
+POST /services/rest/privatemsg/reply
+Accept: application/json
+Cookie: <session_name>=<sessid>  (obtained from login)
+```
+Parameters
+thread_id=
+body=
 
-### Contact a member by email
+
+
+### Contact a member by email (deprecated - just sends a PM)
 ```
 POST /services/rest/contact/contact
 Accept: application/json
