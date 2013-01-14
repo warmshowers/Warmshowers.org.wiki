@@ -124,7 +124,7 @@ thread_id=
 
 ### Privatemsg reply (reply to thread)
 ```
-POST /services/rest/privatemsg/reply
+POST /services/rest/message/reply
 Accept: application/json
 Cookie: <session_name>=<sessid>  (obtained from login)
 ```
