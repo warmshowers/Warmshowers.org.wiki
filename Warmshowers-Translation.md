@@ -1,4 +1,11 @@
-(There is a [quick screencast](https://vimeo.com/48748608) demonstrating translation techniques.)
+* [Introduction](#introduction)
+* [How to translate content](#content)
+
+
+
+<a name="introduction"></a>## Introduction
+
+There is a [quick screencast](https://vimeo.com/48748608) demonstrating translation techniques.
 
 Each language into which Warmshowers.org is translated has its own URL, like "es.warmshowers.org" for Spanish. That version tries to use as much information as it can to present itself to viewers. 
 
@@ -10,7 +17,7 @@ To make things complicated, there are basically 3 kinds of translation that are 
 
 Illustrations of content vs interface: [first](http://dl.dropbox.com/u/7350603/screenshots/warmshowers%20interface%20and%20content.jpg) and [second](http://dl.dropbox.com/u/7350603/screenshots/warmshowers%20interface%20and%20content.jpg).
 
-## How to translate content
+<a name="content"></a>## How to translate content
 
 To translate content, you visit the content page (for example [the rules](http://www.warmshowers.org/the_rules)  and click the "Translate" tab, which will be available to you if you have translate privileges. 
 
@@ -80,7 +87,7 @@ It takes some effort to visit all the pages or areas of the site that should be 
 * Make sure to do the entire registration process, usually several times. (The registration process is the absolutely most important thing to have right, because it brings people to the site. So please go through that entire process until it's completely right.)
 * All the pages at http://www.warmshowers.org/translation/status
 
-# Specialty areas that must be translated using administrative forms (work on these in site of your own language!)
+<a name="specialty"></a># Specialty areas that must be translated using administrative forms (work on these in site of your own language!)
 * User settings (contains the introduction when creating an account and all the emails), http://*countrycode*.warmshowers.org/admin/user/settings
 * Contact settings: http://*countrycode*.warmshowers.org/admin/build/contact/settings
 * The title of the "Frequently Asked Questions" page must be put in translated form on http://fr.warmshowers.org/admin/settings/faq
@@ -89,4 +96,5 @@ It takes some effort to visit all the pages or areas of the site that should be 
   * To add the required menus for a new language
     * Clone related existing menus as a pattern with the "clone" tab, then change the name as you want, etc.
     * Update all the links in the menu as necessary
-    * Add new contexts as necessary by copying the related contexts at http://www.warmshowers.org/admin/build/context
+    * Add new contexts as necessary by cloning the related contexts at http://www.warmshowers.org/admin/build/context
+  * The blocks for each of the menus added have to have their title set to `<none>`. For example, at http://www.warmshowers.org/admin/build/block/configure/menu/menu-anon-main-menu-fa.
