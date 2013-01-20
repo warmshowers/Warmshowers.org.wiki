@@ -2,7 +2,12 @@
 * [How to translate content](#wiki-content)
 * [Translating interface](#wiki-interface)
 * [Oddities](#wiki-oddities)
-
+* [Problems](#wiki-problems)
+* [What to translate and what not to translate](#wiki-what_to_translate)
+* [Maintaining a translation](#wiki-maintaining)
+* [Tips](#wiki-tips)
+* [Checklist of areas to translate](#wiki-checklist)
+* [Specialty areas](#wiki-specialty)
 
 
 <a name="introduction"></a>
