@@ -1,9 +1,12 @@
-* [Introduction](#introduction)
-* [How to translate content](#content)
+* [Introduction](#wiki-introduction)
+* [How to translate content](#wiki-content)
+* [Translating interface](#wiki-interface)
+* [Oddities](#wiki-oddities)
 
 
 
-<a name="introduction"></a>## Introduction
+<a name="introduction"></a>
+## Introduction
 
 There is a [quick screencast](https://vimeo.com/48748608) demonstrating translation techniques.
 
@@ -17,7 +20,8 @@ To make things complicated, there are basically 3 kinds of translation that are 
 
 Illustrations of content vs interface: [first](http://dl.dropbox.com/u/7350603/screenshots/warmshowers%20interface%20and%20content.jpg) and [second](http://dl.dropbox.com/u/7350603/screenshots/warmshowers%20interface%20and%20content.jpg).
 
-<a name="content"></a>## How to translate content
+<a name="content"></a>
+## How to translate content
 
 To translate content, you visit the content page (for example [the rules](http://www.warmshowers.org/the_rules)  and click the "Translate" tab, which will be available to you if you have translate privileges. 
 
@@ -26,20 +30,24 @@ To translate content, you visit the content page (for example [the rules](http:/
 3. Create or edit both the title and the body
 4. Make sure to keep the "URL path" the same in each language (configured toward the bottom of the edit screen). You need to open the "URL path settings" and deactivate the button "automatic aliasing". Then, you have to enter the last part of the URL, such as "the_rules" for instance (neither enter the whole address, nor the slash ["/"]).
 
+<a name="interface"></a>
 ## How to translate interface
 
 Interface strings are done completely differently. You visit the [Translate Interface](http://www.warmshowers.org/admin/build/translate/search) page and search for the original English language. When you find the exact string that you need to translate, add the correct translation and submit it. (I usually have the search page open in a different tab, and then reload the page I'm translating to see if the change takes effect properly.)
 
+<a name="oddities"></a>
 ## Translating oddities like email messages and variables
 
 There are a few things like email messages that are translated completely differently, and they're in various places in the Drupal administration interface. Please open a github issue to get a translation issue fixed for one of these things.
 
+<a name="problems"></a>
 ## Dealing with problems
 
 If you could, please make a list of problems you encounter, and then provide the list to the translation team lead after you've worked through a number of things. It's normal that you'll have some problems, and it helps keep the number of emails down if you prepare a list of issues instead of sending an email for each one.
 
 **We may want to start using Github issues for these things; that could really help.**
 
+<a name="what_to_translate"></a>
 ## What to translate and what not to translate
 
 There's really no reason to translate parts of the interface that normal users do not see. We're not trying to make the site administration accessible in multiple languages at this point.
@@ -48,12 +56,14 @@ There's no way that we can translate all user-generated content.
 
 Content that explains to members how the site works like the FAQ is critical to translate, of course.
 
+<a name="maintaining"></a>
 ## Maintaining translations
 
 We hope that all of our translators are willing to keep at this job for the long term. Unfortunately, things change about the site, both in content and interface, and only a trained translator who actually uses the site will be able to keep it working right in their language. We ask you to visit and use the site in your own language regularly and to resolve the issues you find. 
 
 There may be conflicts in style between translators in the same language. For example, a Portuguese translator from Portugal and another from Brazil may use different techniques. If you can, try to do things consistently, but it's more important that the site be maintained than that it be maintained perfectly. So please don't hesitate. On the other hand, if you're aware of another translator working in your language, it's a nice thing to consult with them if you have a question or before you override the technique they're used.
 
+<a name="tips"></a>
 ## Tips
 * Interface translation searches are case sensitive. So when you're searching for a piece of interface, use the exact case. If the English version is "Search by name", don't look for "Search by Name" or "search by name". You also may want to look for smaller strings rather than larger. "Search by", for example.
 * <a name="translate_actual" ></a>Please note that when translating the interface, if there is an *English* translation, that's what appears on the English site. Please translate what's actually on the English site (the *English* translation) if there is one. For example, on the deletion page we have a [warning to users](http://www.warmshowers.org/admin/build/translate/edit/54568), but what's actually displayed is not the default version, it's actually the English version. Please translate the actual displayed version.
@@ -65,6 +75,7 @@ There may be conflicts in style between translators in the same language. For ex
 * You should almost always be working with the site in your own language to avoid making big mistakes. If you're accidentally on www.warmshowers.org and you translate something, you might change it for the English language version, for example.
 
 
+<a name="checklist"></a>
 ## Checklist of areas to translate
 
 It takes some effort to visit all the pages or areas of the site that should be translated:
@@ -87,7 +98,8 @@ It takes some effort to visit all the pages or areas of the site that should be 
 * Make sure to do the entire registration process, usually several times. (The registration process is the absolutely most important thing to have right, because it brings people to the site. So please go through that entire process until it's completely right.)
 * All the pages at http://www.warmshowers.org/translation/status
 
-<a name="specialty"></a># Specialty areas that must be translated using administrative forms (work on these in site of your own language!)
+<a name="specialty"></a>
+## Specialty areas that must be translated using administrative forms (work on these in site of your own language!)
 * User settings (contains the introduction when creating an account and all the emails), http://*countrycode*.warmshowers.org/admin/user/settings
 * Contact settings: http://*countrycode*.warmshowers.org/admin/build/contact/settings
 * The title of the "Frequently Asked Questions" page must be put in translated form on http://fr.warmshowers.org/admin/settings/faq
