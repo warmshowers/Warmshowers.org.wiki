@@ -5,4 +5,20 @@ Somethings there are things that can be done through the database and no other w
 * Assign old feedback nodes to the new user: `update content_type_trust_referral set field_member_i_trust_uid=28315 where field_member_i_trust_uid=4409;`
 * Set the new user to the original join date with user/`<uid>`/admin
 
+### Feedback is associated with rfay instead of the actual user
+
+This is caused by the feedback view, which users the node_revisions table. If user 1 (rfay) updates feedback ( to edit it for some reason) it creates a new node_revisions table with rfay as the editor.
+
+Detect the issue with
+<code>
+select nr.nid,nr.vid,nr.uid noderev_uid, n.uid node_uid,n.type from node_revisions nr, node n where nr.nid=n.nid and nr.vid=n.vid and nr.uid=1 and type="trust_referral" and nr.uid <> n.uid;
+</code>
+
+Fix it with this (note that the nr.uid=1 might have to be changed or omitted)
+<code>
+UPDATE node_revisions nr, node n SET nr.uid = n.uid WHERE n.type="trust_referral" AND nr.vid=n.vid 
+AND n.nid=nr.nid AND nr.uid <> n.uid AND nr.uid=1;
+</code>
+
+
 
