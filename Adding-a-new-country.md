@@ -20,21 +20,9 @@ You can do a similar thing to add the provinces. Example again for Armenia:
 
     insert into user_location_provinces select * from geonames_adm1 where country_code="ZZ"
 
-After doing both of these you may need to delete the cache to cause the new info to show up:
+After doing both of these you will need to delete the cache to cause the new info to show up:
 
-truncate cache;
-
-
-After updating things like this you have to save away the text-file description of the whole thing so that it can be automatically updated. Probably it shouldn't work like this for user_location_countries and provinces, but it does right now:
-
-Edit and check in the change to the user_location_countries.txt file.
-
-    mysqldump -u <user> -p<password> --default-character-set=utf8 roger_wsdrupal user_location_provinces >user_location_provinces.sql
-
-After doing these you have to copy in the user_location_countries.txt file.
-
-And check both in.
-
+Use Admin Menu's Clear Cache- Cache tables.
 
 
 Now for a little discussion of what the various geographic tables are:
@@ -48,5 +36,4 @@ Now for a little discussion of what the various geographic tables are:
  * iso3166 is apparently the current country database used by ip2cc
  * civicrm_country and civicrm_state_province are hopefully not used by anything any more.
 
-Originally in http://dev.randyfay.com:8000/warmshowers/wiki/AddingCountry
 
