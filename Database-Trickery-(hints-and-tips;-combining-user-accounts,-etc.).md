@@ -7,7 +7,7 @@ Somethings there are things that can be done through the database and no other w
 
 ### Feedback is associated with rfay instead of the actual user
 
-This is caused by the feedback view, which users the node_revisions table. If user 1 (rfay) updates feedback ( to edit it for some reason) it creates a new node_revisions table with rfay as the editor.
+This is caused by the feedback view, which users the node_revisions table. If user 1 (rfay) updates feedback ( to edit it for some reason) it creates a new node_revisions table with rfay as the editor. From issue #208: https://github.com/rfay/Warmshowers.org/issues/208
 
 Detect the issue with
 <code>
@@ -19,6 +19,5 @@ Fix it with this (note that the nr.uid=1 might have to be changed or omitted)
 UPDATE node_revisions nr, node n SET nr.uid = n.uid WHERE n.type="trust_referral" AND nr.vid=n.vid 
 AND n.nid=nr.nid AND nr.uid <> n.uid AND nr.uid=1;
 </code>
-
 
 
