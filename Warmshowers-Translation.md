@@ -1,5 +1,5 @@
 * [Introduction](#wiki-introduction)
-* [How to translate content](#wiki-content)
+* [How to translate content](#wiki-translate-content)
 * [Translating interface](#wiki-interface)
 * [Oddities](#wiki-oddities)
 * [Problems](#wiki-problems)
@@ -25,7 +25,7 @@ To make things complicated, there are basically 3 kinds of translation that are 
 
 Illustrations of content vs interface: [first](http://dl.dropbox.com/u/7350603/screenshots/warmshowers%20interface%20and%20content.jpg) and [second](http://dl.dropbox.com/u/7350603/screenshots/warmshowers%20interface%20and%20content.jpg).
 
-<a name="content"></a>
+<a name="translate-content"></a>
 ## How to translate content
 
 To translate content, you visit the content page (for example [the rules](http://www.warmshowers.org/the_rules)  and click the "Translate" tab, which will be available to you if you have translate privileges. 
