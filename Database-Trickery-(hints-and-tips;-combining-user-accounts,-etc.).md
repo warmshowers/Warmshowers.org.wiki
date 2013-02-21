@@ -20,4 +20,7 @@ UPDATE node_revisions nr, node n SET nr.uid = n.uid WHERE n.type="trust_referral
 AND n.nid=nr.nid AND nr.uid <> n.uid AND nr.uid=1;
 </code>
 
-
+### Query big days in user creation
+<code>
+select from_unixtime(created, '%Y-%D-%M') as reg_date, count(*) from users group by reg_date having count(*) > 20 order by count(*) desc limit 20
+</code>
