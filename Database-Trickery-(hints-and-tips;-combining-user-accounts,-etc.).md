@@ -10,18 +10,22 @@ Somethings there are things that can be done through the database and no other w
 This is caused by the feedback view, which users the node_revisions table. If user 1 (rfay) updates feedback ( to edit it for some reason) it creates a new node_revisions table with rfay as the editor. From issue #208: https://github.com/rfay/Warmshowers.org/issues/208
 
 Detect the issue with
-<code>
+```
 select nr.nid,nr.vid,nr.uid noderev_uid, n.uid node_uid,n.type from node_revisions nr, node n where nr.nid=n.nid and nr.vid=n.vid and nr.uid=1 and type="trust_referral" and nr.uid <> n.uid;
-</code>
-
+```
 Fix it with this (note that the nr.uid=1 might have to be changed or omitted)
-<code>
+```
 UPDATE node_revisions nr, node n SET nr.uid = n.uid WHERE n.type="trust_referral" AND nr.vid=n.vid 
 AND n.nid=nr.nid AND nr.uid <> n.uid AND nr.uid=1;
-</code>
-
+```
 ### Query big days in user creation
-<code>
-select from_unixtime(created, '%Y-%D-%M') as reg_date, count(*) from users group by reg_date 
-having count(*) > 20 order by count(*) desc limit 20
-</code>
+
+```
+select from_unixtime(created, '%Y-%m-%d') as reg_date, count(*) from users group by reg_date 
+having count(*) > 20 order by count(*) desc limit 20;
+```
+
+Recent counts:
+```
+select from_unixtime(created, '%Y-%m-%d') as reg_date, count(*) from users group by reg_date desc limit 40;
+```
