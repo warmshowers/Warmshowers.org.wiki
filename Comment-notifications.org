@@ -1,3 +1,4 @@
+** Email Nr 1
 Hi !name,
 
 !commname has commented on: "!node_title":
@@ -9,7 +10,9 @@ You can view and reply to the comment by <a href="!comment_url">clicking here</a
 You can stop receiving emails when someone replies to this post by <a href="!link1">clicking here</a>.
 
 - Warmshowers.org team
-***
+
+** Email Nr 2
+
 
 Hi !name,
 
