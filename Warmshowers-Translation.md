@@ -116,4 +116,4 @@ It takes some effort to visit all the pages or areas of the site that should be 
     * Update all the links in the menu as necessary
     * Add new contexts as necessary by cloning the related contexts at http://www.warmshowers.org/admin/build/context
   * The blocks for each of the menus added have to have their title set to `<none>`. For example, at http://www.warmshowers.org/admin/build/block/configure/menu/menu-anon-main-menu-fa.
-* Comment notifications (for forum articles) need to be translated at http://www.warmshowers.org/admin/settings/comment_notify.
+* Comment notifications (for forum posts) need to be translated at http://www.warmshowers.org/admin/settings/comment_notify.
