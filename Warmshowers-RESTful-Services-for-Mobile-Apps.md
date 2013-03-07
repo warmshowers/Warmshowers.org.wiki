@@ -61,7 +61,7 @@ Cookie: <session_name>=<sessid>  (obtained from login)`
 ```
 
 <a name="json_recommendations" />
-### Read recommendations for a user
+### Read feedback for a user
 ```
 GET /user/<uid>/json_recommendations
 Accept: application/json
@@ -82,7 +82,7 @@ Post parameters:
 node[type]=trust_referral
 node[field_member_i_trust][0][uid][uid]=<username>  (NOTE not the uid, the username instead)
 node[field_rating][value]=Postive|Neutral|Negative
-node[body]=<body of recommendation>
+node[body]=<body of feedback>
 node[field_guest_or_host][value]=Guest|Host|Met Traveling|Other
 node[field_hosting_date][0][value][year]=<year>
 node[field_hosting_date][0][value][month]=<numeric month, 1-12>
@@ -132,7 +132,7 @@ Accept: application/json
 Cookie: <session_name>=<sessid>  (obtained from login)
 ```
 
-<a name="message_getThread" />
+<a name="message_get_thread" />
 ### Privatemsg getThread (a single thread)
 ```
 POST /services/rest/message/getThread
