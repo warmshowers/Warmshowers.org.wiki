@@ -14,11 +14,11 @@ To add a new country, you can add a new entry to user_location_countries with th
 
 If you're in a hurry and you verify what you're doing, you can actually just do this:
 
-    insert into user_location_countries select iso_alpha2,c.name,latitude,longitude from geonames_countryinfo c,geonames g where c.name="YOURCOUNTRY" and c.geonameid=g.geonameid
+    INSERT INTO user_location_countries SELECT iso_alpha2,c.name,latitude,longitude FROM geonames_countryinfo c,geonames g WHERE c.geonameid=g.geonameid AND c.name="YOURCOUNTRY"
 
 You can do a similar thing to add the provinces. Example again for Armenia:
 
-    insert into user_location_provinces select * from geonames_adm1 where country_code="ZZ"
+    INSERT INTO user_location_provinces SELECT * FROM geonames_adm1 WHERE country_code="ZZ"
 
 After doing both of these you will need to delete the cache to cause the new info to show up:
 
@@ -35,5 +35,4 @@ Now for a little discussion of what the various geographic tables are:
  * ip_locator_country is apparently an old db used by the ip2cc module, which looks up incoming IP addresses and geocodes them
  * iso3166 is apparently the current country database used by ip2cc
  * civicrm_country and civicrm_state_province are hopefully not used by anything any more.
-
 
