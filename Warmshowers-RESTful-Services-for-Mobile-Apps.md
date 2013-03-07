@@ -1,8 +1,8 @@
 Things apps need to do:
 
-* <a href="#wiki-">Log in</a>
-* Log out
-* Search for users (already completely covered)
+* <a href="#wiki-login">Log in</a>
+* <a href="#wiki-logout">Log out</a>
+* <a href="#wiki-bylocation">Search for users</a>
 * Obtain user info
 * Contact users (using mail [currently] or privatemsg [soon?])
 * Read recommendations
@@ -15,6 +15,7 @@ Things apps need to do:
 * Read privatemsg all
 * Reply to privatemsg
 
+<a name="login"></a>
 ### Log in
 ```
 POST /services/rest/user/login
@@ -29,6 +30,7 @@ This information can then be used to authenticate all following requests by addi
 ```
 Cookie: <session_name>=<sessid>
 ```
+<a name="logout" />
 ### Log out
 ```
 POST /services/rest/user/logout
@@ -36,7 +38,7 @@ Accept: application/json
 ```
 Response: 1 (if was logged in) or null (if was not logged in)
 
-### Search for users by location
+<a name="bylocation" />### Search for users by location
 ```
 POST /services/rest/hosts/by_location
 Accept: application/json
