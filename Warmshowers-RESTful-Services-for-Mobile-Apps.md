@@ -1,4 +1,4 @@
-Things apps need to do:
+**Note that all clients should use the canonical name of the host, www.warmshowers.org, in the URL. Otherwise the redirect comes back as a 404 error.**
 
 * <a href="#wiki-login">Log in (/services/rest/user/login)</a>
 * <a href="#wiki-logout">Log out (/services/rest/user/logout)</a>
