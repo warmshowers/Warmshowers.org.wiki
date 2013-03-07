@@ -153,5 +153,5 @@ Cookie: <session_name>=<sessid>  (obtained from login)
 
 Parameters
 thread_id=
-status=[0|1] (OPTIONAL, defaults to 0==READ. 1 means UNREAD)
+status=\[0|1\] (OPTIONAL, defaults to 0==READ. 1 means UNREAD)
 
