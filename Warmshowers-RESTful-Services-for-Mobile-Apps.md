@@ -1,6 +1,6 @@
 Things apps need to do:
 
-* Log in
+* <a href="#wiki-">Log in</a>
 * Log out
 * Search for users (already completely covered)
 * Obtain user info
@@ -11,6 +11,7 @@ Things apps need to do:
 * Privatemsg unread count
 * Create a privatemsg contact message
 * Read privatemsg thread
+* <a href="#wiki-markThreadRead">Mark privatemsg thread read (or unread)</a>
 * Read privatemsg all
 * Reply to privatemsg
 
@@ -121,6 +122,18 @@ Cookie: <session_name>=<sessid>  (obtained from login)
 
 Parameters
 thread_id=
+
+### Privatemsg markThreadRead (or optionally unread)
+```
+POST /services/rest/message/markThreadRead
+Accept: application/json
+Cookie: <session_name>=<sessid>  (obtained from login)
+```
+
+Parameters
+thread_id=
+status=[0|1] (OPTIONAL, defaults to 0==READ. 1 means UNREAD)
+
 
 ### Privatemsg reply (reply to thread)
 ```
