@@ -1,19 +1,17 @@
 Things apps need to do:
 
-* <a href="#wiki-login">Log in</a>
-* <a href="#wiki-logout">Log out</a>
-* <a href="#wiki-bylocation">Search for users</a>
-* Obtain user info
-* Contact users (using mail [currently] or privatemsg [soon?])
-* Read recommendations
-* Create recommendations
-* Email contact (if we stay on the same track as current)
-* Privatemsg unread count
-* Create a privatemsg contact message
-* Read privatemsg thread
-* <a href="#wiki-markThreadRead">Mark privatemsg thread read (or unread)</a>
-* Read privatemsg all
-* Reply to privatemsg
+* <a href="#wiki-login">Log in (/services/rest/user/login)</a>
+* <a href="#wiki-logout">Log out (/services/rest/user/logout)</a>
+* <a href="#wiki-bylocation">Search for users (/services/rest/hosts/by_location)</a>
+* <a href="#wiki-userjson">Obtain user info (/user/UID/json)</a>
+* <a href="#wiki-json_recommendations">Read feedback (/user/<uid>/json_recommendations) </a>
+* <a href="#wiki-create_feedback">Create feedback (/services/rest/node) </a>
+* <a href="#wiki-message_send">Send a private message (not replying to existing) (/services/rest/message/send)</a>
+* <a href="#wiki-privatemsg_reply">Reply to privatemsg (/services/rest/message/reply)</a>
+* <a href="#wiki-message_unread">Privatemsg unread count (/services/rest/message/unreadCount) </a>
+* <a href="#wiki-message_get_all">Retrieve all privatemsgs (/services/rest/message/get)</a>
+* <a href="#wiki-message_get_thread">Read privatemsg thread (/services/rest/message/getThread)</a>
+* <a href="#wiki-markThreadRead">Mark privatemsg thread read (or unread) (/services/rest/message/markThreadRead)</a>
 
 <a name="login"></a>
 ### Log in
@@ -38,7 +36,8 @@ Accept: application/json
 ```
 Response: 1 (if was logged in) or null (if was not logged in)
 
-<a name="bylocation" />### Search for users by location
+<a name="bylocation" />
+### Search for users by location
 ```
 POST /services/rest/hosts/by_location
 Accept: application/json
@@ -53,6 +52,7 @@ centerlat
 centerlon
 limit`
 
+<a name="userjson" />
 ### Get user info
 ```
 GET /user/<uid>/json
@@ -60,6 +60,7 @@ Accept: application/json
 Cookie: <session_name>=<sessid>  (obtained from login)`
 ```
 
+<a name="json_recommendations" />
 ### Read recommendations for a user
 ```
 GET /user/<uid>/json_recommendations
@@ -67,6 +68,7 @@ Accept: application/json
 Cookie: <session_name>=<sessid>  (obtained from login)
 ```
 
+<a name="create_feedback" />
 ### Create feedback
 (Note: I had to do `drush vset services_node_save_button_trust_referral_resource_create "Submit"` to make this work)
 ```
@@ -86,6 +88,7 @@ node[field_hosting_date][0][value][year]=<year>
 node[field_hosting_date][0][value][month]=<numeric month, 1-12>
 ```
 
+<a name="message_send" />
 ### Send a new privatemsg (not replying)
 
 ```
@@ -101,42 +104,7 @@ subject=
 body=
 ```
 
-### Message unreadCount
-```
-POST /services/rest/message/unreadCount
-Accept: application/json
-Cookie: <session_name>=<sessid>  (obtained from login)
-```
-
-### Privatemsg get (all)
-```
-POST /services/rest/message/get
-Accept: application/json
-Cookie: <session_name>=<sessid>  (obtained from login)
-```
-
-### Privatemsg getThread
-```
-POST /services/rest/message/getThread
-Accept: application/json
-Cookie: <session_name>=<sessid>  (obtained from login)
-```
-
-Parameters
-thread_id=
-
-### Privatemsg markThreadRead (or optionally unread)
-```
-POST /services/rest/message/markThreadRead
-Accept: application/json
-Cookie: <session_name>=<sessid>  (obtained from login)
-```
-
-Parameters
-thread_id=
-status=[0|1] (OPTIONAL, defaults to 0==READ. 1 means UNREAD)
-
-
+<a name="privatemsg_reply" />
 ### Privatemsg reply (reply to thread)
 ```
 POST /services/rest/message/reply
@@ -148,19 +116,42 @@ thread_id=
 body=
 
 
-
-### Contact a member by email (deprecated - just sends a PM)
+<a name="message_unread" />
+### Message unreadCount
 ```
-POST /services/rest/contact/contact
+POST /services/rest/message/unreadCount
+Accept: application/json
+Cookie: <session_name>=<sessid>  (obtained from login)
+```
+
+<a name="message_get_all" />
+### Privatemsg get (all)
+```
+POST /services/rest/message/get
+Accept: application/json
+Cookie: <session_name>=<sessid>  (obtained from login)
+```
+
+<a name="message_getThread" />
+### Privatemsg getThread (a single thread)
+```
+POST /services/rest/message/getThread
 Accept: application/json
 Cookie: <session_name>=<sessid>  (obtained from login)
 ```
 
 Parameters
+thread_id=
+
+<a name="markThreadRead" />
+### Privatemsg markThreadRead (or optionally unread)
 ```
-uid=<uid of member to contact>
-subject=
-message=
+POST /services/rest/message/markThreadRead
+Accept: application/json
+Cookie: <session_name>=<sessid>  (obtained from login)
 ```
 
-Response: JSON array with status=true OR a 406 error (for invalid user, etc.)
+Parameters
+thread_id=
+status=[0|1] (OPTIONAL, defaults to 0==READ. 1 means UNREAD)
+
