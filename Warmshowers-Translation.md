@@ -39,7 +39,14 @@ To translate content, you visit the content page (for example [the rules](http:/
 <a name="interface"></a>
 ## How to translate interface
 
-Interface strings are done completely differently. You visit the [Translate Interface](http://www.warmshowers.org/admin/build/translate/search) page and search for the original English language. When you find the exact string that you need to translate, add the correct translation and submit it. (I usually have the search page open in a different tab, and then reload the page I'm translating to see if the change takes effect properly.)
+Interface strings are done completely differently. 
+There is a module activated for translators which allows you to translate interface directly on the website. You’ll always find it always at the bottom of the page. Please note following things:
+
+1. <a href="https://docs.google.com/file/d/0BzSj3ekASkFxREZDOGd0UXRINTQ/edit?usp=sharing&pli=1">Here</a> is a screencast that shows you how to use it. Please watch it before you start using it.
+2. You just enter the word or string which you want to translate in the box situated at the bottom at the left and translate it by entering the translation at the right.
+2. It might not always find everything you're searching for. Notice also that what you're searching for might not be an interface string. If it doesn't work, please look for the interface the following way:
+
+You visit the [Translate Interface](http://www.warmshowers.org/admin/build/translate/search) page and search for the original English language. When you find the exact string that you need to translate, add the correct translation and submit it. (I usually have the search page open in a different tab, and then reload the page I'm translating to see if the change takes effect properly.)
 
 <a name="oddities"></a>
 ## Translating oddities like email messages and variables
