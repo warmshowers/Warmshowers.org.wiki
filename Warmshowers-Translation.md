@@ -147,4 +147,4 @@ Here is a list of all translators:
   * Main responsible: <a href=http://www.warmshowers.org/users/abdullah.pekel>Abdullah Pekel</a>
   * <a href=http://www.warmshowers.org/users/heathenpride>Cem Yildiz</a>
 
-A list containing their email adresses can be found <a href=https://docs.google.com/document/d/1yKJCXikjsnx7gWvHZWzWb81am8_TbFZj-nc8ATQRMuU/edit>here</a>
+A list containing their email adresses can be found <a href=https://dl.dropbox.com/u/42850437/TranslatorsMailadresses.pdf>here</a>
