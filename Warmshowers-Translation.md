@@ -131,7 +131,7 @@ Main responsible translators administer and maintain the website.
 Here is a list of all translators:
 
 Spanish: 
-* Main responsible: <a href=www.warmshowers.org/users/bicycloud>Hodei Oreuta</a>
+* Main responsible: <a href=http://www.warmshowers.org/users/bicycloud>Hodei Oreuta</a>
 
 Portuguese:
 * <a href=http://www.warmshowers.org/users/fmuriana>Fabricio Muriana</a>
@@ -148,10 +148,9 @@ Italian:
 
 Farsi:
 * Main responsible: <a href=http://www.warmshowers.org/users/life-0>Amir Eskandari</a>
-*
 
 Turkish:
 * Main responsible: <a href=http://www.warmshowers.org/users/abdullah.pekel>Abdullah Pekel</a>
-* <href=http://www.warmshowers.org/users/heathenpride>Cem Yildiz</a>
+* <a href=http://www.warmshowers.org/users/heathenpride>Cem Yildiz</a>
 
-A list containing their email adresses can be found <a href="https://docs.google.com/document/d/1yKJCXikjsnx7gWvHZWzWb81am8_TbFZj-nc8ATQRMuU/edit>here</a>
+A list containing their email adresses can be found <a href=https://docs.google.com/document/d/1yKJCXikjsnx7gWvHZWzWb81am8_TbFZj-nc8ATQRMuU/edit>here</a>
