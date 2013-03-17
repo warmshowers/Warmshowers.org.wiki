@@ -127,15 +127,31 @@ It takes some effort to visit all the pages or areas of the site that should be 
 
 <a name="translators"></a>
 ## Translators
-Here is a list of the main responsible translators:
+Main responsible translators administer and maintain the website.
+Here is a list of all translators:
 
-* Spanish: <a href=www.warmshowers.org/users/bicycloud>Hodei Oreuta</a>
-* French: <a href=http://www.warmshowers.org/users/olivier-fourdrinoy>Olivier Foudrinoy</a>
-* German: <a href=http://www.warmshowers.org/user/36456>Cyril Wendl</a>
-* Italian: <a href=http://www.warmshowers.org/users/arthex>Diana Grasso</a>
-* Farsi: <a href=http://www.warmshowers.org/users/life-0>Amir Eskandari</a>
-* Turkish: <a href=http://www.warmshowers.org/users/abdullah.pekel>Abdullah Pekel</a>
+Spanish: 
+* Main responsible: <a href=www.warmshowers.org/users/bicycloud>Hodei Oreuta</a>
 
-A list containing their email adresses can be found <a href="
+Portuguese:
+* <a href=http://www.warmshowers.org/users/fmuriana>Fabricio Muriana</a>
 
+French:
+* Main responsible: <a href=http://www.warmshowers.org/users/olivier-fourdrinoy>Olivier Foudrinoy</a>
 
+German:
+* Main responsible: <a href=http://www.warmshowers.org/user/36456>Cyril Wendl</a>
+* <a href=http://www.warmshowers.org/users/gsalbeck>Gunnar Salbeck</a>
+
+Italian:
+* Main responsible: <a href=http://www.warmshowers.org/users/arthex>Diana Grasso</a>
+
+Farsi:
+* Main responsible: <a href=http://www.warmshowers.org/users/life-0>Amir Eskandari</a>
+*
+
+Turkish:
+* Main responsible: <a href=http://www.warmshowers.org/users/abdullah.pekel>Abdullah Pekel</a>
+* <href=http://www.warmshowers.org/users/heathenpride>Cem Yildiz</a>
+
+A list containing their email adresses can be found <a href="https://docs.google.com/document/d/1yKJCXikjsnx7gWvHZWzWb81am8_TbFZj-nc8ATQRMuU/edit>here</a>
