@@ -141,9 +141,9 @@ Here is a list of all translators:
   * <a href=http://www.warmshowers.org/users/gsalbeck>Gunnar Salbeck</a>
 * Italian:
   * Main responsible: <a href=http://www.warmshowers.org/users/arthex>Diana Grasso</a>
-*Farsi:
+* Farsi:
   * Main responsible: <a href=http://www.warmshowers.org/users/life-0>Amir Eskandari</a>
-*Turkish:
+* Turkish:
   * Main responsible: <a href=http://www.warmshowers.org/users/abdullah.pekel>Abdullah Pekel</a>
   * <a href=http://www.warmshowers.org/users/heathenpride>Cem Yildiz</a>
 
