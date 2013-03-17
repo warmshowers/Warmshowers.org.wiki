@@ -124,3 +124,18 @@ It takes some effort to visit all the pages or areas of the site that should be 
     * Add new contexts as necessary by cloning the related contexts at http://www.warmshowers.org/admin/build/context
   * The blocks for each of the menus added have to have their title set to `<none>`. For example, at http://www.warmshowers.org/admin/build/block/configure/menu/menu-anon-main-menu-fa.
 * Comment notifications (for forum posts) need to be translated at http://www.warmshowers.org/admin/settings/comment_notify.
+
+<a name="translators"></a>
+## Translators
+Here is a list of the main responsible translators:
+
+* Spanish: <a href=www.warmshowers.org/users/bicycloud>Hodei Oreuta</a>
+* French: <a href=http://www.warmshowers.org/users/olivier-fourdrinoy>Olivier Foudrinoy</a>
+* German: <a href=http://www.warmshowers.org/user/36456>Cyril Wendl</a>
+* Italian: <a href=http://www.warmshowers.org/users/arthex>Diana Grasso</a>
+* Farsi: <a href=http://www.warmshowers.org/users/life-0>Amir Eskandari</a>
+* Turkish: <a href=http://www.warmshowers.org/users/abdullah.pekel>Abdullah Pekel</a>
+
+A list containing their email adresses can be found <a href="
+
+
