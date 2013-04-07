@@ -8,6 +8,7 @@
 * [Tips](#wiki-tips)
 * [Checklist of areas to translate](#wiki-checklist)
 * [Specialty areas](#wiki-specialty)
+* [Translators](#wiki-translators)
 
 
 <a name="introduction"></a>
@@ -146,5 +147,7 @@ Here is a list of all translators:
 * Turkish:
   * Main responsible: <a href=http://www.warmshowers.org/users/abdullah.pekel>Abdullah Pekel</a>
   * <a href=http://www.warmshowers.org/users/heathenpride>Cem Yildiz</a>
+* Japanese:
+  * Main responsible: <a href=http://www.warmshowers.org/users/ikeken2japancycling.org>Kenichi</a>
 
 A list containing their email adresses can be downloaded <a href=https://dl.dropbox.com/u/42850437/TranslatorsMailadresses.pdf>here</a> (this link accessible through this webpage)
