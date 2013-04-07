@@ -134,7 +134,9 @@ Here is a list of all translators:
 *  Spanish: 
   * Main responsible: <a href=http://www.warmshowers.org/users/bicycloud>Hodei Oreuta</a>
 * Portuguese:
+  * Main responsible: <a href=http://fr.warmshowers.org/users/gnpais>Gonçalo Nuno Pais</a>
   * <a href=http://www.warmshowers.org/users/fmuriana>Fabricio Muriana</a>
+  * <a href=http://fr.warmshowers.org/users/ciclonomade>Eduardo Green</a>
 * French:
   * Main responsible: <a href=http://www.warmshowers.org/users/olivier-fourdrinoy>Olivier Foudrinoy</a>
 * German:
