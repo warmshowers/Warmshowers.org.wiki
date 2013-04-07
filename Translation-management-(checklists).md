@@ -5,11 +5,11 @@
 <a name="new"></a>
 ## New translators
 
-Whenever somebody wants to campaign for a translation of the website, the following should be clarified:
+Whenever somebody wants to campaign for a translation of the website, the following should be explained:
 
 * Longish-term commitment
 * Native speaker
-* Basics outlined at wiki page
+* Basics outlined on wiki page
 * Training via skype 
 
 <a name="training"></a>
