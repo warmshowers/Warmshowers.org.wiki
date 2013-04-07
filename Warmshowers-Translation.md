@@ -16,7 +16,7 @@
 
 There is a [quick screencast](https://vimeo.com/48748608) demonstrating translation techniques.
 
-Each language into which Warmshowers.org is translated has its own URL, like "es.warmshowers.org" for Spanish. That version tries to use as much information as it can to present itself to viewers. 
+Each language into which Warmshowers.org is translated has its own URL, such as "es.warmshowers.org" for Spanish. That version tries to use as much information as it can to present itself to viewers. 
 
 To make things complicated, there are basically 3 kinds of translation that are handled completely separately.
 
@@ -29,29 +29,29 @@ Illustrations of content vs interface: [first](http://dl.dropbox.com/u/7350603/s
 <a name="translate-content"></a>
 ## How to translate content
 
-To translate content, you visit the content page (for example [the rules](http://www.warmshowers.org/the_rules)  and click the "Translate" tab, which will be available to you if you have translate privileges. 
+To translate content, you visit the content page (for example [the rules](http://www.warmshowers.org/the_rules)  and click the "Translate" tab, which will be available to you if you have translator privileges. 
 
 1. Create a new translation if your language's translation does not exist. Or
 2. Edit your language's translation if it already exists
-3. Make sure that the "input format" is set to to "Full html (WYSIWYG)" (which lets you use an easy editor and not see HTML), and set the "URL Path settings' to turn off automatic URL and use the *same path as the original English article used*. For example, if the original article had the path pre_validation_member_warning, we'd want that for the translated article as well.
+3. Make sure that the "input format" is set to to "Full HTML (WYSIWYG)" (which lets you use an easy editor and not see HTML), and set the "URL Path settings' to turn off automatic URL and use the *same path as the original English article used*. For example, if the original article had the path pre_validation_member_warning, we'd want that for the translated article as well.
 3. Create or edit both the title and the body
 4. Make sure to keep the "URL path" the same in each language (configured toward the bottom of the edit screen). You need to open the "URL path settings" and deactivate the button "automatic aliasing". Then, you have to enter the last part of the URL, such as "the_rules" for instance (neither enter the whole address, nor the slash ["/"]).
 
 <a name="interface"></a>
 ## How to translate interface
 
-Interface strings are done completely differently. 
-There is a module activated for translators which allows you to translate interface directly on the website. You’ll always find it always at the bottom of the page. Please note following things:
+Interface strings are done completely differently. There are two ways to do it:
 
 Searching for interface "the easy way":
-
-* <a href="https://docs.google.com/file/d/0BzSj3ekASkFxREZDOGd0UXRINTQ/edit?usp=sharing&pli=1">Here</a> is a screencast that shows you how to use it. Please watch it before you start using it.
-* You just enter the word or string which you want to translate in the box situated at the bottom at the left and translate it by entering the translation at the right.
-* It might not always find everything you're searching for. Notice also that what you're searching for might not be an interface string. If it doesn't work, search for interface the way explained as follows.
+There is a block activated for translators which allows you to translate interface directly on the website. You’ll always find this rectangle saying "translate text" always at the bottom of the page. <a href="https://docs.google.com/file/d/0BzSj3ekASkFxREZDOGd0UXRINTQ/edit?usp=sharing&pli=1">Here</a> is a screencast that shows you how to use it. Please watch it before you start using it. Please note following things:
+* You just enter the word or string which you want to translate in the search box situated at the bottom at the left, translate it by entering the translation at the right and click "save translation".
+* This tool might not find everything you're searching for. If it doesn't work, search for interface the way explained as follows.
 
 Searching for interface "the old way":
 
 You visit the [Translate Interface](http://www.warmshowers.org/admin/build/translate/search) page and search for the original English language. When you find the exact string that you need to translate, add the correct translation and submit it. (I usually have the search page open in a different tab, and then reload the page I'm translating to see if the change takes effect properly.)
+
+Note that in both ways, the search is case sensitive (sensitive to capitalised and small letters
 
 <a name="oddities"></a>
 ## Translating oddities like email messages and variables
@@ -63,7 +63,7 @@ There are a few things like email messages that are translated completely differ
 
 If you could, please make a list of problems you encounter, and then provide the list to the translation team lead after you've worked through a number of things. It's normal that you'll have some problems, and it helps keep the number of emails down if you prepare a list of issues instead of sending an email for each one.
 
-**We may want to start using Github issues for these things; that could really help.**
+**We may want to start using Github issues for these things; that could really help. Please see if your issue has already been posted somewhere.**
 
 <a name="what_to_translate"></a>
 ## What to translate and what not to translate
@@ -83,7 +83,7 @@ There may be conflicts in style between translators in the same language. For ex
 
 <a name="tips"></a>
 ## Tips
-* Interface translation searches are case sensitive. So when you're searching for a piece of interface, use the exact case. If the English version is "Search by name", don't look for "Search by Name" or "search by name". You also may want to look for smaller strings rather than larger. "Search by", for example.
+* Interface translation searches are case sensitive. So when you're searching for a piece of interface, use the exact case. If the English version is "**S**earch by **n**ame", don't look for "**_S_**earch by **N**ame" or "**s**earch by **n**ame". You also may want to look for smaller strings rather than larger. "Search by", for example.
 * <a name="translate_actual" ></a>Please note that when translating the interface, if there is an *English* translation, that's what appears on the English site. Please translate what's actually on the English site (the *English* translation) if there is one. For example, on the deletion page we have a [warning to users](http://www.warmshowers.org/admin/build/translate/edit/54568), but what's actually displayed is not the default version, it's actually the English version. Please translate the actual displayed version.
 * When working the FAQ, each item in the FAQ is a separate article, a separate piece of content. To access each of those pieces. just right-click on the link and then open it in a new tab. Note that the pieces are listed individually on the translation/status page. (http://www.warmshowers.org/translation/status, but use your own language - click the flag representing your own language).
 * When creating a new translation of a node, you'll almost always want to use the input format "full html", which provides a nice WYSIWYG editor. In general, all the nodes to translate are in "full html" format.
@@ -117,7 +117,7 @@ It takes some effort to visit all the pages or areas of the site that should be 
 * All the pages at http://www.warmshowers.org/translation/status
 
 <a name="specialty"></a>
-## Specialty areas that must be translated using administrative forms (work on these in site of your own language!)
+## Specialty areas that must be translated using administrative forms (work on these in site of your own language!). The following things are not accessible to translators and will be sent to them via email.
 * User settings (contains the introduction when creating an account and all the emails), http://*countrycode*.warmshowers.org/admin/user/settings
 * Contact settings: http://*countrycode*.warmshowers.org/admin/build/contact/settings
 * The title of the "Frequently Asked Questions" page must be put in translated form on http://fr.warmshowers.org/admin/settings/faq
