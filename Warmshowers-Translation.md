@@ -150,4 +150,4 @@ Here is a list of all translators:
 * Japanese:
   * Main responsible: <a href=http://www.warmshowers.org/users/ikeken2japancycling.org>Kenichi</a>
 
-A list containing their email adresses can be downloaded <a href=https://dl.dropbox.com/u/42850437/TranslatorsMailadresses.pdf>here</a> (this link accessible through this webpage)
+A list containing their email adresses can be requested <a href=mailto:cyrilwendl@hotmail.com> here </a>
