@@ -1,5 +1,16 @@
+* [New translators](#wiki-new)
 * [Translator training](#wiki-training)
 * [Translator status reminders](#wiki-status)
+
+<a name="new"></a>
+## New translators
+
+Whenever somebody wants to campaign for a translation of the website, the following should be clarified:
+
+* Longish-term commitment
+* Native speaker
+* Basics outlined at wiki page
+* Training via skype 
 
 <a name="training"></a>
 ## Translator training
