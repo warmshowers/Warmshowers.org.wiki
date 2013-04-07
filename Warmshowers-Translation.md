@@ -117,7 +117,8 @@ It takes some effort to visit all the pages or areas of the site that should be 
 * All the pages at http://www.warmshowers.org/translation/status
 
 <a name="specialty"></a>
-## Specialty areas that must be translated using administrative forms (work on these in site of your own language!). The following things are not accessible to translators and will be sent to them via email.
+## Specialty areas that must be translated using administrative forms (work on these in site of your own language!). 
+<p>The following things are not accessible to translators and will be sent to them via email.</p>
 * User settings (contains the introduction when creating an account and all the emails), http://*countrycode*.warmshowers.org/admin/user/settings
 * Contact settings: http://*countrycode*.warmshowers.org/admin/build/contact/settings
 * The title of the "Frequently Asked Questions" page must be put in translated form on http://fr.warmshowers.org/admin/settings/faq
