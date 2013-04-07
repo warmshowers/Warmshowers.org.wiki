@@ -1,6 +1,5 @@
 * [Translator training](#wiki-training)
-
-
+* [Translator status reminders](#wiki-status)
 
 <a name="training"></a>
 ## Translator training
