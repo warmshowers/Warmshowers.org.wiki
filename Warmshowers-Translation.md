@@ -47,7 +47,7 @@ Searching for interface "the easy way":
 
 * <a href="https://docs.google.com/file/d/0BzSj3ekASkFxREZDOGd0UXRINTQ/edit?usp=sharing&pli=1">Here</a> is a screencast that shows you how to use it. Please watch it before you start using it.
 * You just enter the word or string which you want to translate in the box situated at the bottom at the left and translate it by entering the translation at the right.
-* It might not always find everything you're searching for. Notice also that what you're searching for might not be an interface string. If it doesn't work, please look for the interface the way explained as follows.
+* It might not always find everything you're searching for. Notice also that what you're searching for might not be an interface string. If it doesn't work, search for interface the way explained as follows.
 
 Searching for interface "the old way":
 
