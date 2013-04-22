@@ -134,8 +134,7 @@ It takes some effort to visit all the pages or areas of the site that should be 
 
 <a name="translators"></a>
 ## Translators
-Main responsible translators administer and maintain the website.
-Here is a list of all translators:
+Here is a list of all translators with the links to their WS profile:
 
 *  Spanish: 
   * Main responsible: <a href=http://www.warmshowers.org/users/bicycloud>Hodei Oreuta</a>
