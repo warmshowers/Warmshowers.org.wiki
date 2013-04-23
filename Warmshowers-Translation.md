@@ -157,4 +157,4 @@ Here is a list of all translators with a link to their WS profile:
 * Japanese:
   * Main responsible: <a href=http://www.warmshowers.org/users/ikeken2japancycling.org>Kenichi</a>
 
-A list containing their email adresses can be requested <a href=mailto:cyrilwendl@hotmail.com> here.</a>
+Cyril, the translation manager, can be contacted <a href=mailto:cyrilwendl@hotmail.com> here.</a>
