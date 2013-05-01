@@ -28,3 +28,10 @@ Recent counts:
 ```
 select from_unixtime(created, '%Y-%m-%d') as reg_date, count(*) from users group by reg_date desc limit 40;
 ```
+
+### Looking for users with most feedback
+
+This query searches for the members in Nevada with the most feedback.
+```
+select count(*) count, uid, name from content_type_trust_referral tr right join users u on tr.field_member_i_trust_uid = u.uid inner join user_location l on u.uid=l.oid where l.country="us" and l.province="nv" group by u.uid order by count desc limit 20
+```
