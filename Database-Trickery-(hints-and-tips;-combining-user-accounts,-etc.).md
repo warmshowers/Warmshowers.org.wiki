@@ -29,6 +29,11 @@ Recent counts:
 select from_unixtime(created, '%Y-%m-%d') as reg_date, count(*) from users group by reg_date desc limit 40;
 ```
 
+Total counts by week:
+```
+echo "select count(*), year(from_unixtime(created)) year, yearweek(from_unixtime(created)) yearweek 
+from users group by yearweek order by yearweek;" | mysql warmshowers >/tmp/yearweek_report.txt
+```
 ### Looking for users with most feedback
 
 This query searches for the members in Nevada with the most feedback.
