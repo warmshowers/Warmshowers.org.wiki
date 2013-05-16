@@ -55,5 +55,6 @@ If one of the markings is bogus or to be removed, it could be removed with
 But of course you'd want to look at it first:
 
 ```
-select fc.fcid, fc.fid, content_id target_user, fc.uid flagging_user from flag_content fc, users u where fc.content_id = u.uid and fc.fid=4 and u.name="some_flagged_username";
+SELECT fc.fcid, fc.fid, content_id target_user, fc.uid flagging_user FROM flag_content fc, users u 
+WHERE fc.content_id = u.uid AND fc.fid=4 AND u.name="some_flagged_username";
 ```
