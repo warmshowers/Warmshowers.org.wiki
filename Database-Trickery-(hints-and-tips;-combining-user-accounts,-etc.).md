@@ -42,3 +42,18 @@ select count(*) count, uid, name from content_type_trust_referral tr right join 
 tr.field_member_i_trust_uid = u.uid inner join user_location l on u.uid=l.oid where l.country="us" and 
 l.province="nv" group by u.uid order by count desc limit 20
 ```
+
+
+### Fixing members marked unresponsive
+
+There is a [view of members marked unresponsive](http://www.warmshowers.org/admin/user/flagged_unresponsive).
+
+If one of the markings is bogus or to be removed, it could be removed with
+
+`DELETE FROM flag_content fc WHERE fc.uid = (flagging_uid) AND fc.content_id = (target/flagged uid);`
+
+But of course you'd want to look at it first:
+
+```
+select fc.fcid, fc.fid, content_id target_user, fc.uid flagging_user from flag_content fc, users u where fc.content_id = u.uid and fc.fid=4 and u.name="some_flagged_username";
+```
