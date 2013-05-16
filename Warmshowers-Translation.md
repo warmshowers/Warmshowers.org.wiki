@@ -157,5 +157,7 @@ Here is a list of all translators with a link to their WS profile:
   * <a href=http://www.warmshowers.org/users/heathenpride>Cem Yildiz</a>
 * Japanese:
   * Main responsible: <a href=http://www.warmshowers.org/users/ikeken2japancycling.org>Kenichi</a>
+* Serbian (https://rs.warmshowers.org):
+  * Main responsible: <a href=http://www.warmshowers.org/users/starcha>Dušan Starčević</a>
 
 Cyril, the translation manager, can be contacted <a href=mailto:cyrilwendl@hotmail.com> here.</a>
