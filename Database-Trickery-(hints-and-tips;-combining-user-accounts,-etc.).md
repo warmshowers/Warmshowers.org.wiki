@@ -50,7 +50,7 @@ There is a [view of members marked unresponsive](http://www.warmshowers.org/admi
 
 If one of the markings is bogus or to be removed, it could be removed with
 
-`DELETE FROM flag_content fc WHERE fc.uid = (flagging_uid) AND fc.content_id = (target/flagged uid);`
+`DELETE FROM flag_content fc WHERE fc.uid = (flagging_uid) AND AND fc.fid=4 fc.content_id = (target/flagged uid);`
 
 But of course you'd want to look at it first:
 
