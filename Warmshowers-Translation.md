@@ -137,27 +137,18 @@ It takes some effort to visit all the pages or areas of the site that should be 
 ## Translators
 Here is a list of all translators with a link to their WS profile:
 
-*  Spanish: 
-  * Main responsible: <a href=http://www.warmshowers.org/users/bicycloud>Hodei Oreuta</a>
-* Portuguese:
-  * Main responsible: <a href=http://fr.warmshowers.org/users/gnpais>Gonçalo Nuno Pais</a>
-  * <a href=http://www.warmshowers.org/users/fmuriana>Fabricio Muriana</a>
-  * <a href=http://fr.warmshowers.org/users/ciclonomade>Eduardo Green</a>
-* French:
-  * Main responsible: <a href=http://www.warmshowers.org/users/olivier-fourdrinoy>Olivier Foudrinoy</a>
-* German:
-  * Main responsible: <a href=http://www.warmshowers.org/user/36456>Cyril Wendl</a>
-  * <a href=http://www.warmshowers.org/users/gsalbeck>Gunnar Salbeck</a>
-* Italian:
-  * Main responsible: <a href=http://www.warmshowers.org/users/arthex>Diana Grasso</a>
-* Farsi:
-  * Main responsible: <a href=http://www.warmshowers.org/users/life-0>Amir Eskandari</a>
-* Turkish:
-  * Main responsible: <a href=http://www.warmshowers.org/users/abdullah.pekel>Abdullah Pekel</a>
-  * <a href=http://www.warmshowers.org/users/heathenpride>Cem Yildiz</a>
-* Japanese:
-  * Main responsible: <a href=http://www.warmshowers.org/users/ikeken2japancycling.org>Kenichi</a>
-* Serbian (https://rs.warmshowers.org):
-  * Main responsible: <a href=http://www.warmshowers.org/users/starcha>Dušan Starčević</a>
+* Spanish(https://es.warmshowers.org): <a href=http://www.warmshowers.org/users/bicycloud>Hodei Oreuta</a>
+* Portuguese(https://pt.warmshowers.org): <a href=http://fr.warmshowers.org/users/gnpais>Gonçalo Nuno Pais</a>
+  * Assistant: <a href=http://www.warmshowers.org/users/fmuriana>Fabricio Muriana</a>
+  * Assistant:  <a href=http://fr.warmshowers.org/users/ciclonomade>Eduardo Green</a>
+* French(https://fr.warmshowers.org): <a href=http://www.warmshowers.org/users/olivier-fourdrinoy>Olivier Foudrinoy</a>
+* German(https://de.warmshowers.org): <a href=http://www.warmshowers.org/user/36456>Cyril Wendl</a>
+* Italian (https://it.warmshowers.org): <a href=http://www.warmshowers.org/users/arthex>Diana Grasso</a>
+* Persian/Farsi(https://fa.warmshowers.org): <a href=http://www.warmshowers.org/users/life-0>Amir Eskandari</a>
+* Turkish(https://tr.warmshowers.org): <a href=http://www.warmshowers.org/users/abdullah.pekel>Abdullah Pekel</a>
+  * Assistant: <a href=http://www.warmshowers.org/users/heathenpride>Cem Yildiz</a>
+* Japanese(https://ja.warmshowers.org): <a href=http://www.warmshowers.org/users/ikeken2japancycling.org>Kenichi</a>
+* Serbian (https://rs.warmshowers.org): <a href=http://www.warmshowers.org/users/starcha>Dušan Starčević</a>
+* Russian(https://ru.warmshowers.org): <a href=http://www.warmshowers.org/user/45594>Lola Zaytceva</a>
 
 Cyril, the translation manager, can be contacted <a href=mailto:cyrilwendl@hotmail.com> here.</a>
