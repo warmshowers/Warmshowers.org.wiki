@@ -48,6 +48,14 @@ l.province="nv" group by u.uid order by count desc limit 20
 
 There is a [view of members marked unresponsive](http://www.warmshowers.org/admin/user/flagged_unresponsive).
 
+The actual counts are maintained in the flag_count table. To get the unresponsive count:
+
+`select * from flag_counts where fid=4 AND content_id=1165;`
+
+To update the unresponsive count:
+
+`UPDATE flag_counts SET count=0 WHERE fid=4 AND content_id=1165;`
+
 If one of the markings is bogus or to be removed, it could be removed with
 
 `DELETE FROM flag_content fc WHERE fc.uid = (flagging_uid) AND AND fc.fid=4 AND fc.content_id = (target/flagged uid);`
