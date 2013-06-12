@@ -150,5 +150,6 @@ Here is a list of all translators with a link to their WS profile:
 * Japanese ([Link to Japanese website](https://ja.warmshowers.org)): <a href=http://www.warmshowers.org/users/ikeken2japancycling.org>Kenichi</a>
 * Serbian ([Link to Serbian website](https://rs.warmshowers.org)): <a href=http://www.warmshowers.org/users/starcha>Dušan Starčević</a>
 * Russian ([Link to Russian website](https://ru.warmshowers.org)): <a href=http://www.warmshowers.org/user/45594>Lola Zaytceva</a>
-
+* Polish([Link to Polish website](https://pl.warmshowers.org)): <a href=http://www.warmshowers.org/users/agata>Agata Śliwińska</a>
+https://de.warmshowers.org/users/agata
 Cyril, the translation manager, can be contacted <a href=mailto:cyrilwendl@hotmail.com> here.</a>
