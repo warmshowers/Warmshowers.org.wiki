@@ -46,6 +46,7 @@ Searching for interface "the easy way":
 There is a block activated for translators which allows you to translate interface directly on the website. You’ll always find this rectangle saying "translate text" always at the bottom of the page. <a href="https://docs.google.com/file/d/0BzSj3ekASkFxREZDOGd0UXRINTQ/edit?usp=sharing&pli=1">Here</a> is a screencast that shows you how to use it. Please watch it before you start using it. Please note following things:
 * You just enter the word or string which you want to translate in the search box situated at the bottom at the left, translate it by entering the translation at the right and click "save translation".
 * This tool might not find everything you're searching for. If it doesn't work, search for interface the way explained as follows.
+*** Please note: It is VERY important that you ALWAYS work on the website in YOUR LANGUAGE! If you work on the website in English, you'll change the English WS page!! Please always make sure the URL begins with "yourlanguage.warmshowers.org"!**
 
 Searching for interface "the old way":
 
