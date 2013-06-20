@@ -42,13 +42,14 @@ To translate content, you visit the content page (for example [the rules](http:/
 
 Interface strings are done completely differently. There are two ways to do it:
 
-Searching for interface "the easy way":
+**Searching for interface "the easy way":**
+
 There is a block activated for translators which allows you to translate interface directly on the website. You’ll always find this rectangle saying "translate text" always at the bottom of the page. <a href="https://docs.google.com/file/d/0BzSj3ekASkFxREZDOGd0UXRINTQ/edit?usp=sharing&pli=1">Here</a> is a screencast that shows you how to use it. Please watch it before you start using it. Please note following things:
 * You just enter the word or string which you want to translate in the search box situated at the bottom at the left, translate it by entering the translation at the right and click "save translation".
 * This tool might not find everything you're searching for. If it doesn't work, search for interface the way explained as follows.
 * **Please note: It is VERY important that you ALWAYS work on the website in YOUR LANGUAGE! If you work on the website in English, you'll change the English page! Please always make sure the URL begins with "yourlanguage.warmshowers.org" when you're translating interface!**
 
-Searching for interface "the old way":
+**Searching for interface "the old way":**
 
 You visit the [Translate Interface](http://www.warmshowers.org/admin/build/translate/search) page and search for the original English language. When you find the exact string that you need to translate, add the correct translation and submit it. (I usually have the search page open in a different tab, and then reload the page I'm translating to see if the change takes effect properly.)
 
