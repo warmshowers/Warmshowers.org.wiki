@@ -11,9 +11,9 @@ This is caused by the feedback view, which users the node_revisions table. If us
 
 Detect the issue with
 ```
-select nr.nid,nr.vid,nr.uid noderev_uid, n.uid node_uid,n.type from node_revisions nr, node n where nr.nid=n.nid and nr.vid=n.vid and nr.uid=1 and type="trust_referral" and nr.uid <> n.uid;
+select nr.nid,nr.vid,nr.uid noderev_uid, n.uid node_uid,n.type from node_revisions nr, node n where nr.nid=n.nid and nr.vid=n.vid and type="trust_referral" and nr.uid <> n.uid;
 ```
-Fix it with this (note that the nr.uid=1 might have to be changed or omitted)
+Fix it with this (note that the nr.uid=1 might have to be changed or omitted) (For mayabikedude-Mark Martin - the uid will be 18358 instead of 1)
 ```
 UPDATE node_revisions nr, node n SET nr.uid = n.uid WHERE n.type="trust_referral" AND nr.vid=n.vid 
 AND n.nid=nr.nid AND nr.uid <> n.uid AND nr.uid=1;
