@@ -118,6 +118,7 @@ It takes some effort to visit all the pages or areas of the site that should be 
 * Profile "set location" page (/user/*uid*/location)
 * Make sure to do the entire registration process, usually several times. (The registration process is the absolutely most important thing to have right, because it brings people to the site. So please go through that entire process until it's completely right.)
 * All the pages at http://www.warmshowers.org/translation/status
+* The inactive user notification: https://www.warmshowers.org/admin/user/inactive-user
 * The [http://www.warmshowers.org/member_list/us/all](CSV download page) has a header which is critical for privacy reasons. This should be translated in every language.
 
 <a name="specialty"></a>
