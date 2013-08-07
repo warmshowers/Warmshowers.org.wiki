@@ -50,7 +50,7 @@ There is a [view of members marked unresponsive](http://www.warmshowers.org/admi
 
 The actual counts are maintained in the flag_count table. To get the unresponsive count:
 
-`select * from flag_counts where fid=4 AND content_id=1165;`
+`SELECT * FROM flag_counts WHERE fid=4 AND content_id=1165;`
 
 To update the unresponsive count:
 
@@ -65,6 +65,11 @@ But of course you'd want to look at it first:
 ```
 SELECT fc.fcid, fc.fid, content_id target_user, fc.uid flagging_user FROM flag_content fc, users u 
 WHERE fc.content_id = u.uid AND fc.fid=4 AND u.name="some_flagged_username";
+```
+
+If you really have to see who and when marked somebody unresponsive:
+```
+SELECT fcid,fid,content_id AS target_uid, uid AS flagging_id, from_unixtime(timestamp) AS ts FROM flag_content WHERE fid=4 AND content_id=some_uid;
 ```
 
 ### Member counts by country
