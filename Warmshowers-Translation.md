@@ -153,6 +153,7 @@ Here is a list of all translators with a link to their WS profile:
   * Assistant: <a href=http://www.warmshowers.org/users/heathenpride>Cem Yildiz</a>
 * Japanese ([Link to Japanese website](https://ja.warmshowers.org)): <a href=http://www.warmshowers.org/users/ikeken2japancycling.org>Kenichi</a>
 * Serbian ([Link to Serbian website](https://rs.warmshowers.org)): <a href=http://www.warmshowers.org/users/starcha>Dušan Starčević</a>
+* Romanian ([Link to Romanian website] (https://ro.warmshowers.org)): <a href=https://www.warmshowers.org/users/mishy31>Mihai Milik</a>
 * Russian ([Link to Russian website](https://ru.warmshowers.org)): <a href=http://www.warmshowers.org/user/45594>Lola Zaytceva</a>
 * Polish ([Link to Polish website](https://pl.warmshowers.org)): <a href=http://www.warmshowers.org/users/agata>Agata Śliwińska</a>
 
