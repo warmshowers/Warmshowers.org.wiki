@@ -121,9 +121,9 @@ The phrase **Warmshowers.dev is Alive** should appear in the browser
 
 ### import warmshowers.org Drupal code
 
-The Drupal files for warmshowers.org are archived on Github (at _https://github.com/rfay/Warmshowers.org_).  Put a copy of these files in the _/home/warmshowers_ directory.  
+The drupal git repository is on Github (at _https://github.com/rfay/Warmshowers.org_).  Use git to get them.  
 
-After logging into Github go to the Warmshowers.org page linked to above.  Click on the _Downloads_ button on this page.  In the popup that appears select the _.tar.gz_ format for the file.  Then choose to open the file in **Archive Manager**.  (Alternately, you may use git to check out the code; that's how the actual code will be managed in the long term if you end up contributing code changes to the site or update modules, etc.)
+Preferably use git to get the codebase. Alternately, after logging into Github go to the Warmshowers.org page linked to above.  Click on the _Downloads_ button on this page.  In the popup that appears select the _.tar.gz_ format for the file.  Then choose to open the file in **Archive Manager**.  (Alternately, you may use git to check out the code; that's how the actual code will be managed in the long term if you end up contributing code changes to the site or update modules, etc.)
 
 Use **Archive Manager** (or just the tar command on the command line) to decompress, unpack, and then move the archived warmshowers.org files into the _/home/warmshowers_ directory.  
 
