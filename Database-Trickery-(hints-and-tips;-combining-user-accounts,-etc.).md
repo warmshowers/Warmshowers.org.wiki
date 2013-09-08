@@ -76,3 +76,8 @@ SELECT fcid,fid,content_id AS target_uid, uid AS flagging_id, from_unixtime(time
 ```
 echo "SELECT g.continent Continent, l.country Country, g.name, count(*) 'WS Members' from users u, wsuser w, user_location l, geonames_countryinfo g WHERE u.uid = l.oid AND u.uid = w.uid and l.country=g.iso_alpha2 AND u.status  AND ! w.isstale AND ! w.isunreachable group by g.continent, g.name;" | mysql warmshowers >~/tmp/member_counts.txt
 ```
+
+### Member counts by chosen language
+```
+select language,count(*) number from users group by language order by number desc;
+```
