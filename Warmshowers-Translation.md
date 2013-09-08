@@ -141,7 +141,7 @@ It takes some effort to visit all the pages or areas of the site that should be 
 ## Translators
 Here is a list of all translators with a link to their WS profile:
 
-* French ([Link to Chinese website](https://cn.warmshowers.org)): <a href=https://www.warmshowers.org/users/ljlang>Jie Lan </a>
+* Chinese ([Link to Chinese website](https://cn.warmshowers.org)): <a href=https://www.warmshowers.org/users/ljlang>Jie Lan </a>
 * French ([Link to French website](https://fr.warmshowers.org)): <a href=http://www.warmshowers.org/users/olivier-fourdrinoy>Olivier Foudrinoy</a>
 * German ([Link to German website](https://de.warmshowers.org)): <a href=http://www.warmshowers.org/user/36456>Cyril Wendl</a>
 * Italian ([Link to Italian website](https://it.warmshowers.org)): <a href=http://www.warmshowers.org/users/arthex>Diana Grasso</a>
