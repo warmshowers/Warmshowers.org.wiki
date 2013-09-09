@@ -2,11 +2,12 @@ The goal is to create a copy of the warmshowers.org website on a PC running Linu
 
 ## Summary of Steps to Perform
 
-* install Apache server
-* install MySQL database
-* install PHP
-* create a database
+* Install a LAMP package
+   * install Apache server
+   * install MySQL database
+   * install PHP
 * configure an Apache VirtualHost
+* create a database
 * download/install the warmshowers.org Drupal code
 * import the sanitized warmshowers.org database
 * download and install the warmshowers.org user-created files
@@ -43,28 +44,6 @@ _sudo /etc/init.d/apache2 restart_
 Verify that the server is alive by typing into your browser:   
 _http://localhost_  
 You should get something like **It Works!**
-
-
-### create a database
-
-You can either use the web-based phpMyAdmin GUI to create a database or do it from the command line. From the command line:
-    echo "create database warmshowersDB;" | mysql -uroot -p<password>
-    
-or follow these instructions for the friendly phpMyAdmin tool:
-
-The GUI **phpMyAdmin** will create a MySQL database.  To install it:  
-_sudo apt-get install phpmyadmin_  
-
-To enable **phpMyAdmin** a line of code should be added to the file _apache2.conf_.  Use a text editor like _gedit_ or _vi_ to edit this file:  
-_sudo vi /etc/apache2/apache2.conf_  
-Add the following line to the bottom of this file:  
-_Include /etc/phpmyadmin/apache.conf_  
-
-Type the following address into the browser to bring up **phpMyAdmin**:  
-_http://warmshowers.dev/phpMyAdmin_  
-You will be prompted for a username and password.  Input the username (_root_) and password (_xxxxxxxx_) you made earlier.  
-
-On the page that appears there is a block labeled _MySQL Localhost_ where a database can be created.  Under the label _Create new database_ type in the database name (use _warmshowersDB_ for this example) and click on the _Create_ button.  
 
 
 ### configure an Apache VirtualHost
@@ -119,6 +98,11 @@ The correct response displays the phrase **It Works!**
 _http://warmshowers.dev_  
 The phrase **Warmshowers.dev is Alive** should appear in the browser  
 
+In some cases, you will see an error about unrecognized virtual host and a new IP address 127.0.1.1 or similar. If so, add that address in the file /etc/hosts
+127.0.1.1  warmshowers.dev
+
+The virtual host warmshowers.dev works only after that.
+
 ### import warmshowers.org Drupal code
 
 The drupal git repository is on Github (at _https://github.com/rfay/Warmshowers.org_).  Use git to get them.  
@@ -133,6 +117,26 @@ _sudo mv .htaccess.d6_standard .htaccess_
 Remove the _index.html_ file that was added to _/home/warmshowers_ earlier to test our configuration:  
 _sudo rm /home/warmshowers/index.html_  
 
+### create a database
+
+You can either use the web-based phpMyAdmin GUI to create a database or do it from the command line. From the command line:
+    echo "create database warmshowersDB;" | mysql -uroot -p<password>
+    
+or follow these instructions for the friendly phpMyAdmin tool:
+
+The GUI **phpMyAdmin** will create a MySQL database.  To install it:  
+_sudo apt-get install phpmyadmin_  
+
+To enable **phpMyAdmin** a line of code should be added to the file _apache2.conf_.  Use a text editor like _gedit_ or _vi_ to edit this file:  
+_sudo vi /etc/apache2/apache2.conf_  
+Add the following line to the bottom of this file:  
+_Include /etc/phpmyadmin/apache.conf_  
+
+Type the following address into the browser to bring up **phpMyAdmin**:  
+_http://warmshowers.dev/phpMyAdmin_  
+You will be prompted for a username and password.  Input the username (_root_) and password (_xxxxxxxx_) you made earlier.  
+
+On the page that appears there is a block labeled _MySQL Localhost_ where a database can be created.  Under the label _Create new database_ type in the database name (use _warmshowersDB_ for this example) and click on the _Create_ button.  
 
 ### import the sanitized warmshowers.org database
 
@@ -249,7 +253,6 @@ As a final configuration check go to the _Status Report_ page (_/admin/reports/s
 * IP to Country/Database data:  _Out of date_  
 * Performance logging APC (memory size):  _Disabled_  
 * Upload progress:  _Not enabled_  
-
 
 
 
