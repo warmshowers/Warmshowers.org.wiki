@@ -25,7 +25,7 @@ After doing both of these you will need to delete the cache to cause the new inf
 Use Admin Menu's Clear Cache- Cache tables.
 
 
-Now for a little discussion of what the various geographic tables are:
+# What the various geographic tables are:
 
  * user_location is the table where USER geographic info is stored. It must have country and province abbreviations that come from the user_location_countries and user_location_provinces tables. For historical reasons, some of these are not the same as the proper ISO codes.
  * user_location_countries and user_location_provinces are where the drop-downs and such come from on the website.
