@@ -1,4 +1,4 @@
-# Adding a Country and its Provinces to the WS database
+### Adding a Country and its Provinces to the WS database
 
 The WS database does not have a complete list of countries or provinces. This is due to the history of the location databases as well as the preference not to have a pull-down list of 200+ countries, when only less than a hundred are actually likely to be used.
 
@@ -25,7 +25,7 @@ After doing both of these you will need to delete the cache to cause the new inf
 Use Admin Menu's Clear Cache- Cache tables.
 
 
-# What the various geographic tables are:
+### What the various geographic tables are:
 
  * user_location is the table where USER geographic info is stored. It must have country and province abbreviations that come from the user_location_countries and user_location_provinces tables. For historical reasons, some of these are not the same as the proper ISO codes.
  * user_location_countries and user_location_provinces are where the drop-downs and such come from on the website.
