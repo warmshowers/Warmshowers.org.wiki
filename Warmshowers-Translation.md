@@ -120,6 +120,7 @@ It takes some effort to visit all the pages or areas of the site that should be 
 * All the pages at http://www.warmshowers.org/translation/status
 * The inactive user notification: https://www.warmshowers.org/admin/user/inactive-user
 * The [http://www.warmshowers.org/member_list/us/all](CSV download page) has a header which is critical for privacy reasons. This should be translated in every language.
+* The [https://www.warmshowers.org/pester](pester message) is sent manually to members who have not logged in for the previous year, and if they don't respond their account is deleted. It is just plain text with html markup, and the various languages are there for translation.
 
 <a name="specialty"></a>
 ## Specialty areas that must be translated using administrative forms (work on these in site of your own language!). 
