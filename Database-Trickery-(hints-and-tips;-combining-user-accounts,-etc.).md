@@ -81,3 +81,13 @@ echo "SELECT g.continent Continent, l.country Country, g.name, count(*) 'WS Memb
 ```
 select language,count(*) number from users group by language order by number desc;
 ```
+
+### Excluding a message from the responsiveness count
+
+Find the thread_id (the end of the URL when you visit the thread)
+Find the recipient userid
+
+This relies on the magic of 'deleted' being set to '1'.
+```
+UPDATE pm_index pi SET deleted=1 WHERE pi.recipient=<uid> AND pi.thread_id=<thread_id>;
+```
