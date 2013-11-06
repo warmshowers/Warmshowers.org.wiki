@@ -1,3 +1,7 @@
+Mostly this wiki is superseded by [Warmshowers Development Environment Setup](https://github.com/rfay/Warmshowers.org/blob/site/assets/development_docs/ws_development_env.md) which is maintained with the code. The below is still here for historical purposes.
+
+----
+
 The goal is to create a copy of the warmshowers.org website on a PC running Linux. This procedure is specifically for Ubuntu 11.04, but it should work for nearly all Debian/Ubuntu variants, and the concepts are the same for All Linux and Windows/Mac installations.
 
 ## Summary of Steps to Perform
@@ -253,7 +257,6 @@ As a final configuration check go to the _Status Report_ page (_/admin/reports/s
 * IP to Country/Database data:  _Out of date_  
 * Performance logging APC (memory size):  _Disabled_  
 * Upload progress:  _Not enabled_  
-
 
 
 
