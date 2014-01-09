@@ -72,3 +72,13 @@ This relies on the magic of 'deleted' being set to '1'.
 ```
 UPDATE pm_index pi SET deleted=1 WHERE pi.recipient=<uid> AND pi.thread_id=<thread_id>;
 ```
+
+### Private Message Statistics
+
+pm_index is the thread, pm_message the message within the thread
+
+```
+SELECT COUNT(DISTINCT(pi.thread_id)) FROM pm_index pi, pm_message pm 
+WHERE pi.mid=pm.mid AND pm.timestamp > UNIX_TIMESTAMP('2013-01-01') 
+AND pm.timestamp < UNIX_TIMESTAMP('2014-01-01');
+```
