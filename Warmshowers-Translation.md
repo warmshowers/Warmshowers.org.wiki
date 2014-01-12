@@ -174,6 +174,7 @@ Here is a list of the existent translation and a "state of the art" and the main
 * The user mails (in the user settings of WS)
 * An overall impression of interface
 
+Status of translations (last updated on the **12th of January 2014** by Cyril):
 * Chinese ([Link to Chinese website](https://cn.warmshowers.org)): On the way, much content missing
 * French ([Link to French website](https://fr.warmshowers.org)):Up to date (very few pieces of content missing)
 * German ([Link to German website](https://de.warmshowers.org)):Up to date
@@ -188,6 +189,6 @@ Here is a list of the existent translation and a "state of the art" and the main
 * Spanish ([Link to Spanish website](https://es.warmshowers.org)): Up to date (very few pieces of content missing)
 * Turkish ([Link to Turkish website](https://tr.warmshowers.org)): On the way (user mails, menus missing) 
 
-List last updated on the 12th of January 2014 by Cyril.
+
 
 Cyril, the translation manager, can be contacted <a href=mailto:cyrilwendl@hotmail.com> here.</a>
