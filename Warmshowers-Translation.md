@@ -194,7 +194,7 @@ Romanian ([Link to Romanian website] (https://ro.warmshowers.org)):
 
 Russian ([Link to Russian website](https://ru.warmshowers.org)):
 * Status: On the way (user mails, menus missing)
-* Translator: <a href=http://www.warmshowers.org/user/45594>Lola Zaytceva</a>
+* Translator: <a href=https://www.warmshowers.org/users/alexw>Alexander Wyatkin</a>
 
 Serbian ([Link to Serbian website](https://rs.warmshowers.org)):
 * Status: On the way (user mails missing)
