@@ -9,6 +9,7 @@
 * [Checklist of areas to translate](#wiki-checklist)
 * [Specialty areas](#wiki-specialty)
 * [Translators](#wiki-translators)
+* [Translation status](#translation-status)
 
 
 <a name="introduction"></a>
@@ -164,5 +165,29 @@ Here is a list of all translators with a link to their WS profile:
 * Turkish ([Link to Turkish website](https://tr.warmshowers.org)): <a href=http://www.warmshowers.org/users/abdullah.pekel>Abdullah Pekel</a>
   * Assistant: <a href=http://www.warmshowers.org/users/heathenpride>Cem Yildiz</a>
 
+<a name="translation-status"></a>
+## Translation status
+
+Here is a list of the existent translation and a "state of the art" and the main items that remain to be translated, as appreciated by Cyril, the translation manager, mainly based on the following aspects:
+
+* The translation status page of the corresponding language (http://[language].warmshowers.org/translation/status)
+* The user mails (in the user settings of WS)
+* An overall impression of interface
+
+* Chinese ([Link to Chinese website](https://cn.warmshowers.org)): On the way, much content missing
+* French ([Link to French website](https://fr.warmshowers.org)):Up to date (very few pieces of content missing)
+* German ([Link to German website](https://de.warmshowers.org)):Up to date
+* Italian ([Link to Italian website](https://it.warmshowers.org)): Up to date(very few pieces of content missing)
+* Japanese ([Link to Japanese website](https://ja.warmshowers.org)): Almost up to date (some content missing)
+* Persian/Farsi ([Link to Farsi website](https://fa.warmshowers.org)):Up to date (very few pieces of content missing)
+* Polish ([Link to Polish website](https://pl.warmshowers.org)): Up to date
+* Portuguese ([Link to Portuguese website](https://pt.warmshowers.org)): Up to date (very few pieces of content missing)
+* Romanian ([Link to Romanian website] (https://ro.warmshowers.org)): Barely begun
+* Russian ([Link to Russian website](https://ru.warmshowers.org)): On the way (user mails, menus missing)
+* Serbian ([Link to Serbian website](https://rs.warmshowers.org)): On the way (user mails, menus missing)
+* Spanish ([Link to Spanish website](https://es.warmshowers.org)): Up to date (very few pieces of content missing)
+* Turkish ([Link to Turkish website](https://tr.warmshowers.org)): On the way (user mails, menus missing) 
+
+List last updated on the 12th of January 2014 by Cyril.
 
 Cyril, the translation manager, can be contacted <a href=mailto:cyrilwendl@hotmail.com> here.</a>
