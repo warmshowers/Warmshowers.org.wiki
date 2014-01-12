@@ -8,8 +8,8 @@
 * [Tips](#wiki-tips)
 * [Checklist of areas to translate](#wiki-checklist)
 * [Specialty areas](#wiki-specialty)
-* [Translators](#wiki-translators)
-* [Translation status](#translation-status)
+* [Translations](#wiki-translations)
+* [Contact] (#wiki-contact)
 
 
 <a name="introduction"></a>
@@ -143,30 +143,8 @@ It takes some effort to visit all the pages or areas of the site that should be 
   * https://www.warmshowers.org/admin/build/translate/edit/3746
   * https://www.warmshowers.org/admin/user/settings (picture guidelines), requires admin help
 
-
-<a name="translators"></a>
-## Translators
-Here is a list of all translators with a link to their WS profile:
-
-* Chinese ([Link to Chinese website](https://cn.warmshowers.org)): <a href=https://www.warmshowers.org/users/ljlang>Jie Lan </a>
-* French ([Link to French website](https://fr.warmshowers.org)): <a href=http://www.warmshowers.org/users/olivier-fourdrinoy>Olivier Foudrinoy</a>
-* German ([Link to German website](https://de.warmshowers.org)): <a href=http://www.warmshowers.org/user/36456>Cyril Wendl</a>
-* Italian ([Link to Italian website](https://it.warmshowers.org)): <a href=http://www.warmshowers.org/users/arthex>Diana Grasso</a>
-* Japanese ([Link to Japanese website](https://ja.warmshowers.org)): <a href=http://www.warmshowers.org/users/ikeken2japancycling.org>Kenichi</a>
-* Persian/Farsi ([Link to Farsi website](https://fa.warmshowers.org)): <a href=http://www.warmshowers.org/users/life-0>Amir Eskandari</a>
-* Polish ([Link to Polish website](https://pl.warmshowers.org)): <a href=http://www.warmshowers.org/users/agata>Agata Śliwińska</a>
-* Portuguese ([Link to Portuguese website](https://pt.warmshowers.org)): <a href=http://fr.warmshowers.org/users/gnpais>Gonçalo Nuno Pais</a>
-  * Assistant: <a href=http://www.warmshowers.org/users/fmuriana>Fabricio Muriana</a>
-  * Assistant:  <a href=http://fr.warmshowers.org/users/ciclonomade>Eduardo Green</a>
-* Romanian ([Link to Romanian website] (https://ro.warmshowers.org)): <a href=https://www.warmshowers.org/users/mishy31>Mihai Milik</a>
-* Russian ([Link to Russian website](https://ru.warmshowers.org)): <a href=http://www.warmshowers.org/user/45594>Lola Zaytceva</a>
-* Serbian ([Link to Serbian website](https://rs.warmshowers.org)): <a href=http://www.warmshowers.org/users/starcha>Dušan Starčević</a>
-* Spanish ([Link to Spanish website](https://es.warmshowers.org)): <a href=http://www.warmshowers.org/users/bicycloud>Hodei Oreuta</a>
-* Turkish ([Link to Turkish website](https://tr.warmshowers.org)): <a href=http://www.warmshowers.org/users/abdullah.pekel>Abdullah Pekel</a>
-  * Assistant: <a href=http://www.warmshowers.org/users/heathenpride>Cem Yildiz</a>
-
-<a name="translation-status"></a>
-## Translation status
+<a name="translations"></a>
+## Translations
 
 Here is a list of the existent translation and a "state of the art" and the main items that remain to be translated, as appreciated by Cyril, the translation manager, mainly based on the following aspects:
 
@@ -175,20 +153,63 @@ Here is a list of the existent translation and a "state of the art" and the main
 * An overall impression of interface
 
 Status of translations (last updated on the **12th of January 2014** by Cyril):
-* Chinese ([Link to Chinese website](https://cn.warmshowers.org)): On the way, much content missing
-* French ([Link to French website](https://fr.warmshowers.org)):Up to date (very few pieces of content missing)
-* German ([Link to German website](https://de.warmshowers.org)):Up to date
-* Italian ([Link to Italian website](https://it.warmshowers.org)): Up to date(very few pieces of content missing)
-* Japanese ([Link to Japanese website](https://ja.warmshowers.org)): Almost up to date (some content missing)
-* Persian/Farsi ([Link to Farsi website](https://fa.warmshowers.org)):Up to date (very few pieces of content missing)
-* Polish ([Link to Polish website](https://pl.warmshowers.org)): Up to date
-* Portuguese ([Link to Portuguese website](https://pt.warmshowers.org)): Up to date (very few pieces of content missing)
-* Romanian ([Link to Romanian website] (https://ro.warmshowers.org)): Barely begun
-* Russian ([Link to Russian website](https://ru.warmshowers.org)): On the way (user mails, menus missing)
-* Serbian ([Link to Serbian website](https://rs.warmshowers.org)): On the way (user mails, menus missing)
-* Spanish ([Link to Spanish website](https://es.warmshowers.org)): Up to date (very few pieces of content missing)
-* Turkish ([Link to Turkish website](https://tr.warmshowers.org)): On the way (user mails, menus missing) 
 
+Chinese ([Link to Chinese website](https://cn.warmshowers.org))
+* Status: On the way, much content missing
+* Translator:  <a href=https://www.warmshowers.org/users/ljlang>Jie Lan </a>
 
+French ([Link to French website](https://fr.warmshowers.org)):
+* Up to date (very few pieces of content missing)
+* Translator: <a href=http://www.warmshowers.org/users/olivier-fourdrinoy>Olivier Foudrinoy</a>
 
-Cyril, the translation manager, can be contacted <a href=mailto:cyrilwendl@hotmail.com> here.</a>
+German ([Link to German website](https://de.warmshowers.org)):
+* Status: Up to date
+* Translator: <a href=http://www.warmshowers.org/user/36456>Cyril Wendl</a>
+
+Italian ([Link to Italian website](https://it.warmshowers.org)): 
+* Status: Up to date(very few pieces of content missing)
+* Translator: <a href=http://www.warmshowers.org/users/arthex>Diana Grasso</a>
+
+Japanese ([Link to Japanese website](https://ja.warmshowers.org)): 
+* Status: Almost up to date (some content missing)
+* Translator: <a href=http://www.warmshowers.org/users/ikeken2japancycling.org>Kenichi</a>
+
+Persian/Farsi ([Link to Farsi website](https://fa.warmshowers.org)):
+* Status: Up to date (very few pieces of content missing)
+* Translator: <a href=http://www.warmshowers.org/users/life-0>Amir Eskandari</a>
+
+Polish ([Link to Polish website](https://pl.warmshowers.org)): 
+* Status: Up to date
+* Translator:  <a href=http://www.warmshowers.org/users/agata>Agata Śliwińska</a>
+
+Portuguese ([Link to Portuguese website](https://pt.warmshowers.org)): 
+* Status: Up to date (very few pieces of content missing)
+* Translator:  <a href=http://fr.warmshowers.org/users/gnpais>Gonçalo Nuno Pais</a>
+  * Assistant: <a href=http://www.warmshowers.org/users/fmuriana>Fabricio Muriana</a>
+  * Assistant:  <a href=http://fr.warmshowers.org/users/ciclonomade>Eduardo Green</a>
+
+Romanian ([Link to Romanian website] (https://ro.warmshowers.org)): 
+* Status: Barely begun
+* Translator:<a href=https://www.warmshowers.org/users/mishy31>Mihai Milik</a>
+
+Russian ([Link to Russian website](https://ru.warmshowers.org)):
+* Status: On the way (user mails, menus missing)
+* Translator: <a href=http://www.warmshowers.org/user/45594>Lola Zaytceva</a>
+
+Serbian ([Link to Serbian website](https://rs.warmshowers.org)):
+* Status: On the way (user mails missing)
+* Translator: <a href=http://www.warmshowers.org/users/starcha>Dušan Starčević</a>
+
+Spanish ([Link to Spanish website](https://es.warmshowers.org)):
+* Status: Up to date (very few pieces of content missing)
+* Translator:<a href=http://www.warmshowers.org/users/bicycloud>Hodei Oreuta</a>
+
+Turkish ([Link to Turkish website](https://tr.warmshowers.org)): 
+* Status: On the way (user mails, menus missing) 
+* Translator:<a href=http://www.warmshowers.org/users/abdullah.pekel>Abdullah Pekel</a>
+  * Assistant: <a href=http://www.warmshowers.org/users/heathenpride>Cem Yildiz</a> 
+
+<a name="contact"></a>
+## Contact
+
+Cyril, the translation manager, can be contacted <a href=mailto:cyrilwendl@hotmail.com> here </a> for questions, suggestions or other causes concerning translation.
