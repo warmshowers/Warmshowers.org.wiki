@@ -40,3 +40,17 @@ If you log into http://mandrillapp.com you get a dashboard which allows you to s
 On occasion, a user will mark mail as spam. I just visit the [Rejection blacklist](https://mandrillapp.com/settings/rejections) (Gear Icon->Rejection Blacklist) and make sure that anything that is on the rejection list because marked as spam is removed. 
 
 If a user *was* bouncing but the bounce is resolved, you might need to also remove them from the rejection blacklist. This is unusual though. Most bouncers never recover.
+
+
+## Problem Solving, Case Studies
+### 2014-01-15 Notification from Mandrill: [Mandrill Alert] Webhook Failing: https://www.warmshowers.org/services/rest/mandrill_events
+
+* The [Inbound routes](https://mandrillapp.com/inbound/routes?domain=reply.warmshowers.org) page and [view events](https://mandrillapp.com/settings/webhooks/batches?id=3) show the story from Mandrill's side. They're getting a 403 denied from us.
+* I visited the [dblog](https://www.warmshowers.org/admin/reports/dblog) and filtered by "mandrill_incomin" to see what the situation was.
+* I note that [one message is failing signature validation](https://www.warmshowers.org/admin/reports/event/11135770), resulting in a 403 and blocking all other messages. I believe this can only be a bug on Mandrill's side. 
+* Immediately prior to the signature validation watchdog error is a [full transcription of the message](https://www.warmshowers.org/admin/reports/event/11135769).
+* I created and sent an email with the body being nothing but the relevant part of the body copied from the message transcription, the to: being messages@reply.warmshowers.org, and the subject being the mid string (from the email: Routing: mid.365583.39325.JBRemXilquJyjjl/k0PVqL8stmQ=). This will then go through with the same content. I could also have used the message link in the email and pasted the info into the message on the site, explaining who I was and why I was pasting the message.
+* I then clicked the "Give up" button on the [view events page on Mandrill](https://mandrillapp.com/settings/webhooks/batches?id=3) for that message, hoping that the next one doesn't have this problem.
+
+
+
