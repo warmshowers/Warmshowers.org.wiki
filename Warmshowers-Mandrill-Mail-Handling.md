@@ -58,3 +58,20 @@ This type of notification requires immediate action, because all reply email for
 
 Note that this may have been the same problem described in the [body truncation issue](https://github.com/warmshowers/Warmshowers.org/issues/325), #325, which was apparently a problem on our side, although I have no idea why it happens.
 
+### 2014-01-15 MANDRILL FAILED
+
+[MANDRILL FAILED] Means that we weren't able to process the incoming message.
+Today we got one of these. Some pieces:
+```
+Hi theoldestonehouse, you have received a message on Warmshowers.org from Allan in Florida:
+> Routing email: messages+mid.366051.36052.KYpy9cKC/FHkstZ0ugWHYnk4W+w=@reply.warmshowers.org
+> Site link: https://www.warmshowers.org/user/36052/messages/view/364790
+> Sender: https://www.warmshowers.org/user/44652
+```
+
+* The [dblog](https://www.warmshowers.org/admin/reports/dblog) filtered by mandrill_incomin shows right away what happened [event](https://www.warmshowers.org/admin/reports/event/11136264). The message id was invalid, which is often a result of a deleted user.
+* Clicking the user link in the message (user/44652) shows page not found
+* Clicking the message link shows page not found
+* Searching recent messages we see that Allan in Florida deleted his account today.
+
+No further action is required. Had this been an important message we might have either tried to get it to Allan or notified the sender that it could not be delivered.
