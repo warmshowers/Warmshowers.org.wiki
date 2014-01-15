@@ -56,5 +56,5 @@ This type of notification requires immediate action, because all reply email for
 * I then clicked the "Give up" button on the [view events page on Mandrill](https://mandrillapp.com/settings/webhooks/batches?id=3) for that message, hoping that the next one doesn't have this problem.
 * Processing then continued just fine on incoming emails.
 
-
+Note that this may have been the same problem described in the [body truncation issue](https://github.com/warmshowers/Warmshowers.org/issues/325), #325, which was apparently a problem on our side, although I have no idea why it happens.
 
