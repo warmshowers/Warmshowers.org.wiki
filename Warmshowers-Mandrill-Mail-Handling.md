@@ -78,7 +78,7 @@ No further action is required. Had this been an important message we might have 
 
 ### 2014-01-16 Mail never gets to Mandrill because of stupid Windows Phone mail client
 
-Refer to [this email example](evernote:///view/1701897/s15/7aafa2b8-2a0d-4ea3-b0b6-1b6506511351/7aafa2b8-2a0d-4ea3-b0b6-1b6506511351/)
+Refer to [this email example](https://www.evernote.com/shard/s15/sh/7aafa2b8-2a0d-4ea3-b0b6-1b6506511351/d5172268a816c8c7dd385ff987ac4955)
 
 PM email notifications are *from* wsl@warmshowers.org and Reply-To: a special hash with full routing information. Example: messages+mid.966823.54051.b/3cqkb/rggngp/kdfyvkccr9fm=@reply.warmshowers.org. Normal, working mail clients will reply to that address, which is routed to Mandrill and all is well. Then there are some mail clients which fail to respect the reply-to, and then email ends up at wsl@warmshowers.org. For those, we have a gmail filter which forwards the mail to messages@reply.warmshowers.org, where it's routed based on the Subject header. However, there exist mail clients which manage to *both* not reply to the reply-to AND break the subject header. Then we have no routing, and it just lands in the wsl@warmshowers.org mailbox. 
 
