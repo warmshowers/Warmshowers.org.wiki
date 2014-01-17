@@ -75,3 +75,18 @@ Hi theoldestonehouse, you have received a message on Warmshowers.org from Allan 
 * Searching recent messages we see that Allan in Florida deleted his account today.
 
 No further action is required. Had this been an important message we might have either tried to get it to Allan or notified the sender that it could not be delivered.
+
+### 2014-01-16 Mail never gets to Mandrill because of stupid Windows Phone mail client
+
+Refer to [this email example](evernote:///view/1701897/s15/7aafa2b8-2a0d-4ea3-b0b6-1b6506511351/7aafa2b8-2a0d-4ea3-b0b6-1b6506511351/)
+
+PM email notifications are *from* wsl@warmshowers.org and Reply-To: a special hash with full routing information. Example: messages+mid.966823.54051.b/3cqkb/rggngp/kdfyvkccr9fm=@reply.warmshowers.org. Normal, working mail clients will reply to that address, which is routed to Mandrill and all is well. Then there are some mail clients which fail to respect the reply-to, and then email ends up at wsl@warmshowers.org. For those, we have a gmail filter which forwards the mail to messages@reply.warmshowers.org, where it's routed based on the Subject header. However, there exist mail clients which manage to *both* not reply to the reply-to AND break the subject header. Then we have no routing, and it just lands in the wsl@warmshowers.org mailbox. 
+
+The email example referenced above is an example of that. To deliver it, we just have to send a valid message. See [this example fixed message](https://www.evernote.com/shard/s15/sh/72b4e22a-5013-436e-aecd-d87d80dcd78e/1403d1f1ea4e1778f6fbfae46cdf2a2d). Just sending the message with the correct routing subject, a body, and to:messages@reply.warmshowers.org does the job.
+
+It would also be perfectly acceptable to follow the message link in this message, paste the body, and explain that you're an admin delivering a message that was malformed.
+
+### Case Study: Mail client does a reply-all
+Note that there is yet another case where people reply-all to a message, which results in an email coming into wsl@warmshowers.org (but it's also addressed to the full routing address). In this case, the recipient will get two copies - the first delivered by normal mandrill routing, the second as a result of wsl@warmshowers.org email forwarding it to messages@reply.warmshowers.org.
+
+No action is required on this type of problem.
