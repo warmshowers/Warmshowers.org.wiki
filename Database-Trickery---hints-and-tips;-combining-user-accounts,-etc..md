@@ -2,7 +2,7 @@ Somethings there are things that can be done through the database and no other w
 
 ### Member deletes self in order to combine two accounts
 
-* Assign old feedback nodes to the new user: `update content_type_trust_referral set field_member_i_trust_uid=28315 where field_member_i_trust_uid=4409;`
+* Assign old feedback nodes to the new user: `update content_type_trust_referral set field_member_i_trust_uid=new_uid where field_member_i_trust_uid=old_uid;`
 * Set the new user to the original join date with user/`<uid>`/admin
 
 ### Feedback is associated with rfay instead of the actual user
