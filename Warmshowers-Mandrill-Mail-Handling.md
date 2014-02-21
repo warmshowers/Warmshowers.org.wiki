@@ -55,6 +55,7 @@ This type of notification requires immediate action, because all reply email for
 * I used the view/download option on Mandrill's site to save away the message for possible future debugging with them. 
 * I then clicked the "Give up" button on the [view events page on Mandrill](https://mandrillapp.com/settings/webhooks/batches?id=3) for that message, hoping that the next one doesn't have this problem. ![view events](https://www.evernote.com/shard/s15/sh/fca1eeb3-1035-4015-8d82-0e23de389741/2e8f0c26419568c5caa12117e2011511/deep/0/Webhook-Batches-for-https---www.warmshowers.org-services-rest-mandrill_events---Mandrill.png)
 * Processing then continued just fine on incoming emails.
+* I sent the problem email to messages@reply.warmshowers.org by getting the body and mid information from the https://www.warmshowers.org/admin/reports/dblog. See [this example fixed message](https://www.evernote.com/shard/s15/sh/72b4e22a-5013-436e-aecd-d87d80dcd78e/1403d1f1ea4e1778f6fbfae46cdf2a2d). Just sending the message with the correct routing subject, a body, and to:messages@reply.warmshowers.org does the job.
 
 Note that this may have been the same problem described in the [body truncation issue](https://github.com/warmshowers/Warmshowers.org/issues/325), #325, which was apparently a problem on our side, although I have no idea why it happens.
 
