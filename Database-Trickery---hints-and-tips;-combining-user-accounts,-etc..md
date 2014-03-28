@@ -1,8 +1,9 @@
 Somethings there are things that can be done through the database and no other way. These cannot be recommended because they can be a disaster. But here are some recipes.
 
-### Member deletes self in order to combine two accounts
+### Member deletes self in order to combine two accounts (or assign feedback to different user)
 
-* Assign old feedback nodes to the new user: `update content_type_trust_referral set field_member_i_trust_uid=new_uid where field_member_i_trust_uid=old_uid;`
+* Find the old uid and the new uid. Get them right.
+* Assign old feedback nodes to the new user: `UPDATE content_type_trust_referral SET field_member_i_trust_uid=new_uid WHERE field_member_i_trust_uid=old_uid;`
 * Set the new user to the original join date with user/`<uid>`/admin
 
 ### Feedback is associated with rfay instead of the actual user
