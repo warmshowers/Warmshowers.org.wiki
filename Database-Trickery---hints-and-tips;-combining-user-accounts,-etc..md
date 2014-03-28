@@ -4,6 +4,8 @@ Somethings there are things that can be done through the database and no other w
 
 * Find the old uid and the new uid. Get them right.
 * Assign old feedback nodes to the new user: `UPDATE content_type_trust_referral SET field_member_i_trust_uid=new_uid WHERE field_member_i_trust_uid=old_uid;`
+* Assign feedback they created to the new user using admin/content/VBO (find nodes posted by the old user, "Change the author of a post")
+* Consider reassigning comments (`UPDATE comments SET uid=new_uid WHERE uid=old_uid`)
 * Set the new user to the original join date with user/`<uid>`/admin
 
 ### Feedback is associated with rfay instead of the actual user
