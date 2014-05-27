@@ -71,7 +71,10 @@ select language,count(*) number from users group by language order by number des
 Find the thread_id (the end of the URL when you visit the thread)
 Find the recipient userid
 
+You have to find the offending message somehow to use this of course. I used `select *,from_unixtime(timestamp) from pm_index pi, pm_message pm where pm.mid=pi.mid and pi.mid=pi.thread_id and pi.recipient != pm.author and pi.recipient=USER_UID and pi.deleted <> 0` to find a deleted message that hadn't been responded to.
+
 This relies on the magic of 'deleted' being set to '1'.
+
 ```
 UPDATE pm_index pi SET deleted=1 WHERE pi.recipient=<uid> AND pi.thread_id=<thread_id>;
 ```
