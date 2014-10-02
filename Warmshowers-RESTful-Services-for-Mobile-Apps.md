@@ -2,7 +2,8 @@
 
 * <a href="#wiki-login">Log in (/services/rest/user/login)</a>
 * <a href="#wiki-logout">Log out (/services/rest/user/logout)</a>
-* <a href="#wiki-bylocation">Search for users (/services/rest/hosts/by_location)</a>
+* <a href="#wiki-bylocation">Search for users by location (/services/rest/hosts/by_location)</a>
+* <a href="#wiki-bylocation">Search for users by keyword (/services/rest/hosts/by_keyword)</a>
 * <a href="#wiki-userjson">Obtain user info (/user/UID/json)</a>
 * <a href="#wiki-json_recommendations">Read feedback (/user/<uid>/json_recommendations) </a>
 * <a href="#wiki-create_feedback">Create feedback (/services/rest/node) </a>
@@ -50,6 +51,20 @@ minlon
 maxlon
 centerlat
 centerlon
+limit`
+
+<a name="bykeyword" />
+### Search for users by keyword (city/fullname/username/email)
+
+offset and limit parameters allow paging through the results. The results include a total count.
+```
+POST /services/rest/hosts/by_keyword
+Accept: application/json
+Cookie: <session_name>=<sessid>  (obtained from login)`
+```
+Post parameters:
+`keyword
+offset
 limit`
 
 <a name="userjson" />
