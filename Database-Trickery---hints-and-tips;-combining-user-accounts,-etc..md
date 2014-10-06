@@ -51,8 +51,8 @@ l.province="nv" group by u.uid order by count desc limit 20
 SElECT SUM(pi.is_new),COUNT(*),100*SUM(pi.is_new)/COUNT(*) unresponsive 
 FROM pm_index pi, pm_message pm 
 WHERE pm.mid=pi.mid AND pi.mid=pi.thread_id AND pi.recipient <> pm.author 
-AND pm.timestamp > UNIX_TIMESTAMP('2013-08-15') 
-AND pm.timestamp < UNIX_TIMESTAMP('2013-10-28');
+AND pm.timestamp > UNIX_TIMESTAMP('2014-01-01') 
+AND pm.timestamp < UNIX_TIMESTAMP('2015-01-01');
 ```
 
 ### Member counts by country
