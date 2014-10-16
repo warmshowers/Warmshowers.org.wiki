@@ -144,37 +144,24 @@ It takes some effort to visit all the pages or areas of the site that should be 
   * https://www.warmshowers.org/admin/user/settings (picture guidelines), requires admin help
 
 <a name="translations"></a>
-## Translations and Translators
+## Translations
 
 Here is a list of the existent translations and the responsible translators: 
 
 
 1. Chinese ([Link to Chinese website](https://cn.warmshowers.org)) <a href=https://www.warmshowers.org/users/ljlang>Jie Lan </a>
-
-2. French ([Link to French website](https://fr.warmshowers.org)): <a href=http://www.warmshowers.org/users/olivier-fourdrinoy>Olivier Foudrinoy</a>
-
-3. German ([Link to German website](https://de.warmshowers.org)): <a href=http://www.warmshowers.org/user/36456>Cyril Wendl</a>
-
-4. Italian ([Link to Italian website](https://it.warmshowers.org)): <a href=http://www.warmshowers.org/users/arthex>Diana Grasso</a>
-
-5. Japanese ([Link to Japanese website](https://ja.warmshowers.org)): <a href=http://www.warmshowers.org/users/ikeken2japancycling.org>Kenichi</a>
-
-6. Persian/Farsi ([Link to Farsi website](https://fa.warmshowers.org)): <a href=http://www.warmshowers.org/users/life-0>Amir Eskandari</a>
-
-7. Polish ([Link to Polish website](https://pl.warmshowers.org)): <a href=http://www.warmshowers.org/users/agata>Agata Śliwińska</a>
-
-8. Portuguese ([Link to Portuguese website](https://pt.warmshowers.org)): <a href=http://fr.warmshowers.org/users/gnpais>Gonçalo Nuno Pais</a>
-
-9. Romanian ([Link to Romanian website] (https://ro.warmshowers.org)):<a href=https://www.warmshowers.org/users/mishy31>Mihai Milik</a>
-
+2. Czech ([Link to Czech website](https://cz.warmshowers.org)) <a href=https://www.warmshowers.org/users/pirknpurk>Jiří Ropek</a>
+3. French ([Link to French website](https://fr.warmshowers.org)): <a href=http://www.warmshowers.org/users/olivier-fourdrinoy>Olivier Foudrinoy</a>
+4. German ([Link to German website](https://de.warmshowers.org)): <a href=http://www.warmshowers.org/user/36456>Cyril Wendl</a>
+5. Italian ([Link to Italian website](https://it.warmshowers.org)): <a href=http://www.warmshowers.org/users/arthex>Diana Grasso</a>
+6. Japanese ([Link to Japanese website](https://ja.warmshowers.org)): <a href=http://www.warmshowers.org/users/ikeken2japancycling.org>Kenichi</a>
+7. Persian/Farsi ([Link to Farsi website](https://fa.warmshowers.org)): <a href=http://www.warmshowers.org/users/life-0>Amir Eskandari</a>
+8. Polish ([Link to Polish website](https://pl.warmshowers.org)): <a href=http://www.warmshowers.org/users/agata>Agata Śliwińska</a>
+9. Portuguese ([Link to Portuguese website](https://pt.warmshowers.org)): <a href=http://fr.warmshowers.org/users/gnpais>Gonçalo Nuno Pais</a>
 10. Russian ([Link to Russian website](https://ru.warmshowers.org)): <a href=https://www.warmshowers.org/users/alexw>Alexander Wyatkin</a>
-
 11. Serbian ([Link to Serbian website](https://rs.warmshowers.org)): <a href=http://www.warmshowers.org/users/starcha>Dušan Starčević</a>
-
 12. Spanish ([Link to Spanish website](https://es.warmshowers.org)): <a href=http://www.warmshowers.org/users/bicycloud>Hodei Oreuta</a>
-
 13. Swedish ([Link to Swedish website](https://sv.warmshowers.org/)): <a href=https://sv.warmshowers.org/users/fredrikaek>Fredrika Ek</a>
-
 14. Turkish ([Link to Turkish website](https://tr.warmshowers.org)): <a href=http://www.warmshowers.org/users/abdullah.pekel>Abdullah Pekel</a>
 
 <a name="contact"></a>
