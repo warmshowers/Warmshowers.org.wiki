@@ -9,7 +9,7 @@
 * [Checklist of areas to translate](#wiki-checklist)
 * [Specialty areas](#wiki-specialty)
 * [Translations](#wiki-translations)
-* [Translation _verifiers_](#wiki-verifiers)
+* [Translation verification](#wiki-verifiers)
 * [Contact] (#wiki-contact)
 
 
@@ -166,7 +166,7 @@ Here is a list of the existent translations and the responsible translators:
 14. Turkish ([Link to Turkish website](https://tr.warmshowers.org)): <a href=http://www.warmshowers.org/users/abdullah.pekel>Abdullah Pekel</a>
 
 <a name="verifiers"></a>
-## Translation _verifiers_
+## Translation Verification
 
 This section aims at developing a guideline for verification and quality assurance of the existent translations. They are intended both for translators and language verifiers. Verification comprises namely the following areas:
 * Orthography and style
