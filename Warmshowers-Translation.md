@@ -199,7 +199,7 @@ All user emails should be checked regularly, following the following steps:
 * Generate a "password recovery email" (click bottom menu link when not logged in)
 * Delete your account. _Note: this email cannot be translated yet, you will receive it in English_
 
-If you receive all the aforementioned emails apart from the latter in your languages, everything is generally good. Please check the formatting, style, orthography and links for all emails and report any irregularities.
+If you receive all the aforementioned emails apart from the latter in your language, everything is basically good. Please check the formatting, style, orthography and links for all emails and report any irregularities.
 
 **4. Conformity with original, English text**
 
