@@ -9,6 +9,7 @@
 * [Checklist of areas to translate](#wiki-checklist)
 * [Specialty areas](#wiki-specialty)
 * [Translations](#wiki-translations)
+* [Translation _verifiers_](#wiki-verifiers)
 * [Contact] (#wiki-contact)
 
 
@@ -164,7 +165,42 @@ Here is a list of the existent translations and the responsible translators:
 13. Swedish ([Link to Swedish website](https://sv.warmshowers.org/)): <a href=https://sv.warmshowers.org/users/fredrikaek>Fredrika Ek</a>
 14. Turkish ([Link to Turkish website](https://tr.warmshowers.org)): <a href=http://www.warmshowers.org/users/abdullah.pekel>Abdullah Pekel</a>
 
+<a name="verifiers"></a>
+## Translation _verifiers_
+
+This section aims at developing a guideline for verification and quality assurance of the existent translations. They are intended both for translators and language verifiers. Verification comprises namely the following areas:
+* Orthography and style
+* (Broken, missing or wrong) links
+* User emails
+* Conformity with original, English text
+Each of these aspects shall be explained in more detail hereafter.
+### Ortography and style
+Here is a list of pages you can browse through in order to find language-specific mistakes in terms of style and orthography:
+* Single strings of text, scattered over all pages, including "Edit Profile", "View Profile", the messaging pages, reference pages, forums etc;
+* Longer chunks of text, chiefly in the FAQ, blocks on the front page and content linked to in the footer menu (e.g. "Mobile Apps");
+* Everything else ranging from user emails to contact forms.
+
+### Links
+Links can be broken when translators change them. Here are a few categories of link problems, all of which should be reported or fixed, if possible:
+* **Broken links**: links leading to error pages;
+* **Empty links**: links that don't do anything;
+* **Wrong links**: links leading either to other pages than indicated or to the indicated page _in another language_ (mostly English). The latter case is often due to a lacking translation of the linked page.
+For translators only: It is recommended that you check all links everytime you translate anything containing links.
+### User emails
+All user emails should be checked regularly, following the following steps:
+* Create a new account _in your language_ with the user name "[yourusername]_TEST" (so we can detect test accounts), your email address (works also if you're already using it on a different account) and set your account to "not currently available". You should receive the "welcome" email in your language.
+* Generate a "password recovery email" (click bottom menu link when not logged in)
+* Delete your account. _Note: this email cannot be translated yet, you will receive it in English_
+If you receive all the aforementioned emails apart from the latter in your languages, everything is generally good. Please check the formatting, style, orthography and links for all emails and report any irregularities.
+### Conformity with original, English text
+This is perhaps one of the major difficulties for translations, since the original English texts may change, while translations become outdated without translators being alerted, many times. Apart from efforts to keep the site up to date via GitHub, you could occasionally do the following things:
+* Compare pages mentioned in this section to their English counterpart.
+* Translators: check [yourlanguage].warmshowers.org/translation/status and check the "needs update?" column.
+### Further advice
+In order to report your findings in an ordered manner, you may of course simply send a text or Word file or an email to <a href=mailto:cyrilwendl@hotmail.com>Cyril</a>, the translations manager. 
+
+
 <a name="contact"></a>
 ## Contact
 
-Cyril, the translation manager, can be contacted <a href=mailto:cyrilwendl@hotmail.com> here </a> for questions, suggestions or other subjects concerning translation.
+Cyril, the translations manager, can be contacted <a href=mailto:cyrilwendl@hotmail.com> here </a> for questions, suggestions or other subjects concerning translation.
