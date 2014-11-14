@@ -203,7 +203,7 @@ If you receive all the aforementioned emails apart from the latter in your langu
 
 **4. Conformity with original, English text**
 
-This is perhaps one of the major difficulties for translations, since the original English texts may change, while translations become outdated without translators being alerted, many times. Apart from efforts to keep the site up to date via GitHub, you could occasionally do the following things:
+This is perhaps one of the major difficulties for translations, since the original English texts may change, while translations become outdated. Apart from efforts to keep the site up to date via GitHub, you could occasionally do the following things:
 * Compare pages mentioned in this section to their English counterpart.
 * Translators: check [yourlanguage].warmshowers.org/translation/status and check the "needs update?" column.
 
