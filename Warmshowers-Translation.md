@@ -203,7 +203,9 @@ If you receive all the aforementioned emails apart from the latter in your langu
 This is perhaps one of the major difficulties for translations, since the original English texts may change, while translations become outdated without translators being alerted, many times. Apart from efforts to keep the site up to date via GitHub, you could occasionally do the following things:
 * Compare pages mentioned in this section to their English counterpart.
 * Translators: check [yourlanguage].warmshowers.org/translation/status and check the "needs update?" column.
-### Further advice
+
+**Further advice**
+
 In order to report your findings in an ordered manner, you may of course simply send a text or Word file or an email to <a href=mailto:cyrilwendl@hotmail.com>Cyril</a>, the translations manager. 
 
 
