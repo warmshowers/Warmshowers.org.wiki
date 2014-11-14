@@ -206,7 +206,7 @@ This is perhaps one of the major difficulties for translations, since the origin
 
 **Further advice**
 
-In order to report your findings in an ordered manner, you may of course simply send a text or Word file or an email to <a href=mailto:cyrilwendl@hotmail.com>Cyril</a>, the translations manager. 
+In order to report your findings in an ordered manner, you may simply send a text or Word file or an email to <a href=mailto:cyrilwendl@hotmail.com>Cyril</a>, the translations manager or. I (Cyril) propose that one create a Google Spreadsheet to be shared with the translator, so that he or she can check / remove done items and you (verifier) can report further issues to it.
 
 
 <a name="contact"></a>
