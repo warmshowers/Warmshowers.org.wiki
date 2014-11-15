@@ -183,7 +183,7 @@ Here is a list of pages you can browse through in order to find language-specifi
 * Longer chunks of text, chiefly in the FAQ, blocks on the front page and content linked to in the footer menu (e.g. "Mobile Apps");
 * Everything else ranging from user emails to contact forms.
 
-Keep in mind that there might be stylistic and orthographic differences within your language, for instance there might be differences between a Portuguese and a Brazilian or an English and an American translator. The most important thing is the consistence of the translation.
+Keep in mind that there might be stylistic and orthographic differences within your language, for instance there might be differences between a Portuguese and a Brazilian or an English and an American translator.  What matters most is the consistence of the translation.
 
 A few questions you could ask yourself in terms of style are:
 - Is the message clear?
