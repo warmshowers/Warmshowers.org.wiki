@@ -4,7 +4,8 @@
 * <a href="#wiki-logout">Log out (/services/rest/user/logout)</a>
 * <a href="#wiki-bylocation">Search for users by location (/services/rest/hosts/by_location)</a>
 * <a href="#wiki-bykeyword">Search for users by keyword (/services/rest/hosts/by_keyword)</a>
-* <a href="#wiki-userjson">Obtain user info (/user/UID/json)</a>
+* <a href="#wiki-userretrieve">Retrieve user object</a>
+* <a href="#wiki-userjson">Obtain user info (/user/UID/json) (Deprecated)</a>
 * <a href="#wiki-json_recommendations">Read feedback (/user/<uid>/json_recommendations) </a>
 * <a href="#wiki-create_feedback">Create feedback (/services/rest/node) </a>
 * <a href="#wiki-message_send">Send a private message (not replying to existing) (/services/rest/message/send)</a>
@@ -67,8 +68,16 @@ Post parameters:
 offset
 limit`
 
+<a name="userretrieve" />
+### Retrieve user info
+```
+GET /services/rest/user/<UID>
+Accept: application/json
+Cookie: <session_name>=<sessid>  (obtained from login)`
+```
+
 <a name="userjson" />
-### Get user info
+### Get user info (deprecated, 2014-12-11)
 ```
 GET /user/<uid>/json
 Accept: application/json
