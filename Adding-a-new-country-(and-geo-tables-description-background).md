@@ -6,19 +6,20 @@ The two tables that determine the countries and provinces displayed are user_loc
 
 To add a new country, you can add a new entry to user_location_countries with the 2-letter ISO code and the center of the country. You can get this information from the geonames_countryinfo database. Here's an example for Armenia:
 
-
-    select iso_alpha2,c.name,latitude,longitude 
-    from geonames_countryinfo c,geonames g 
-    where c.name="armenia"
-    and c.geonameid=g.geonameid
+```
+select iso_alpha2,c.name,latitude,longitude 
+from geonames_countryinfo c,geonames g 
+where c.name="armenia"
+and c.geonameid=g.geonameid
+```
 
 If you're in a hurry and you verify what you're doing, you can actually just do this:
 
-    INSERT INTO user_location_countries SELECT iso_alpha2,c.name,latitude,longitude FROM geonames_countryinfo c,geonames g WHERE c.geonameid=g.geonameid AND c.name="YOURCOUNTRY"
+`INSERT INTO user_location_countries SELECT iso_alpha2,c.name,latitude,longitude FROM geonames_countryinfo c,geonames g WHERE c.geonameid=g.geonameid AND c.name="YOURCOUNTRY" `
 
 You can do a similar thing to add the provinces. Example again for Armenia:
 
-    INSERT INTO user_location_provinces SELECT * FROM geonames_adm1 WHERE country_code="ZZ"
+`INSERT INTO user_location_provinces SELECT * FROM geonames_adm1 WHERE country_code="ZZ"`
 
 After doing both of these you will need to delete the cache to cause the new info to show up:
 
