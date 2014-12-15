@@ -7,10 +7,7 @@ The two tables that determine the countries and provinces displayed are user_loc
 To add a new country, you can add a new entry to user_location_countries with the 2-letter ISO code and the center of the country. You can get this information from the geonames_countryinfo database. Here's an example for Armenia:
 
 ```
-select iso_alpha2,c.name,latitude,longitude 
-from geonames_countryinfo c,geonames g 
-where c.name="armenia"
-and c.geonameid=g.geonameid
+select iso_alpha2,c.name,latitude,longitude from geonames_countryinfo c,geonames g where c.name="armenia" and c.geonameid=g.geonameid
 ```
 
 If you're in a hurry and you verify what you're doing, you can actually just do this:
