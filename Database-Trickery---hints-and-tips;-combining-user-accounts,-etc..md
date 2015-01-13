@@ -90,3 +90,15 @@ SELECT COUNT(DISTINCT(pi.thread_id)) FROM pm_index pi, pm_message pm
 WHERE pi.mid=pm.mid AND pm.timestamp > UNIX_TIMESTAMP('2013-01-01') 
 AND pm.timestamp < UNIX_TIMESTAMP('2014-01-01');
 ```
+
+### Fix up situation where somebody sends bad message to multiple users
+
+`drush sqlq "select mid from pm_message where mid in (select pm.mid from pm_index pi, pm_message pm where pi.thread_id in (954860,932513) and pi.mid=pm.mid);"`
+
+Turn that into comma-separated list, then delete the pm_message items
+
+`delete from pm_message where mid in (932513, 933236, 954860, 956578, 957041, 957050, 957055, 957056, 957344, 957374, 957376, 957383, 957385);`
+
+Then delete the pm_index threads:
+
+`delete from pm_index where thread_id in (954860,932513);`
