@@ -8,6 +8,12 @@ Somethings there are things that can be done through the database and no other w
 * Consider reassigning comments (`UPDATE comments SET uid=new_uid WHERE uid=old_uid`)
 * Set the new user to the original join date with user/`<uid>`/admin
 
+If the old user was deleted, all their created nodes will be set to anon. I was able to recover one of these by accessing db backup, getting a list of feedback nids they had created, then updating those nodes on the site with the new uid. 
+
+`drush sqlq "select nid from node where uid=39675 and type='trust_referral';" >~/tmp/39675_nids.txt`
+
+`update node set uid=83024 where nid in (22200, 25327, 26998, 28205, 36723, 38165, 41261, 45365, 45658, 46284, 49020, 49578, 52023, 52798, 53333, 53694, 58305, 60235, 63317, 72502, 72504, 73989, 74764, 75668, 78220, 78830, 79881);`
+
 ### Feedback is associated with rfay instead of the actual user
 
 This is caused by the feedback view, which users the node_revisions table. If user 1 (rfay) updates feedback ( to edit it for some reason) it creates a new node_revisions table with rfay as the editor. From issue #208: https://github.com/rfay/Warmshowers.org/issues/208
