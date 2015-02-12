@@ -108,3 +108,9 @@ Turn that into comma-separated list, then delete the pm_message items
 Then delete the pm_index threads:
 
 `delete from pm_index where thread_id in (954860,932513);`
+
+### Import orders to donortools
+
+`SET group_concat_max_len = 2048;
+SELECT "order_id", "amount", "Legacy ID", "username", "email address", "whole name", "city", "state", "country", "comments"  UNION SELECT o.order_id, o.order_total, u.uid, u.name, u.mail, w.fullname, l.city, l.province, l.country,    CONCAT(IFNULL(c.message, ""), " ------ https://warmshowers.org/user/", u.uid, ", ", GROUP_CONCAT(uoac.message)) FROM uc_orders o LEFT JOIN uc_order_comments c on o.order_id = c.order_id, users u, wsuser w, user_location l, uc_order_admin_comments uoac WHERE o.order_status="completed"  AND o.uid=u.uid AND o.uid=w.uid AND o.created >= UNIX_TIMESTAMP('2015-02-07 00:00') AND o.order_id < 475 AND o.uid=l.oid AND o.order_id = uoac.order_id GROUP BY o.order_id INTO OUTFILE '/tmp/orders_donortools.csv' FIELDS TERMINATED BY ',' ENCLOSED BY '"' LINES TERMINATED BY '\n';
+`
