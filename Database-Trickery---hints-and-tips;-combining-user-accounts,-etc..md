@@ -111,22 +111,9 @@ Then delete the pm_index threads:
 
 ### Import orders to donortools
 
-`SET group_concat_max_len = 2048;
-SELECT "order_id", "amount", "Legacy ID", "username", "email address", "whole name", "city", "state", "country", "comments" 
-UNION SELECT o.order_id, o.order_total, u.uid, u.name, u.mail, w.fullname, l.city, l.province, l.country, 
-  CONCAT(IFNULL(c.message, ""), " ------ https://warmshowers.org/user/", u.uid, ", ", GROUP_CONCAT(uoac.message))
-FROM uc_orders o LEFT JOIN uc_order_comments c on o.order_id = c.order_id, users u, wsuser w, user_location l, uc_order_admin_comments uoac
-WHERE o.order_status="completed" 
-AND o.uid=u.uid
-AND o.uid=w.uid
-AND o.created >= UNIX_TIMESTAMP('2015-02-07 00:00')
-AND o.order_id < 475
-AND o.order_total > 0.2
-AND o.uid=l.oid
-AND o.order_id = uoac.order_id
-GROUP BY o.order_id
-INTO OUTFILE '/tmp/orders_donortools.csv'
-FIELDS TERMINATED BY ','
-ENCLOSED BY '"'
-LINES TERMINATED BY '\n';
-`
+`SET group_concat_max_len = 2048; SELECT "order_id", "received on", "amount", "Legacy ID", "username", "email address", "whole name", "city", "state", "country", "memo" UNION SELECT o.order_id, FROM_UNIXTIME(o.created), o.order_total, u.uid, u.name, u.mail, w.fullname, l.city, l.province, l.country, CONCAT(IFNULL(c.message, ""), " ------ https://warmshowers.org/user/", u.uid, ", ", GROUP_CONCAT(uoac.message)) FROM uc_orders o LEFT JOIN uc_order_comments c on o.order_id = c.order_id, users u, wsuser w, user_location l, uc_order_admin_comments uoac WHERE o.order_status="completed" AND o.uid=u.uid AND o.uid=w.uid AND o.created >= UNIX_TIMESTAMP('2015-02-07 00:00')  AND o.order_total > 0.2 AND o.uid=l.oid AND o.order_id = uoac.order_id AND o.order_id in (914, 879, 841, 749, 724, 688, 683, 633, 620, 603, 561, 548) GROUP BY o.order_id INTO OUTFILE '/tmp/orders_donortools.csv' CHARACTER SET utf8 FIELDS TERMINATED BY ',' ENCLOSED BY '"' LINES TERMINATED BY '\n';`
+
+1. Do this query, then bring down to local
+2. Upload to Google Docs as a spreadsheet (preserves UTF-8 and does many things better than Excel)
+3. Save down to local as .xslx
+4. Upload to donortools, matching the columns
