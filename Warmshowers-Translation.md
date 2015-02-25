@@ -9,6 +9,7 @@
 * [Checklist of areas to translate](#wiki-checklist)
 * [Specialty areas](#wiki-specialty)
 * [Translations](#wiki-translations)
+* [Becoming a Translator](#wiki-becomingATranslator)
 * [Translation verification](#wiki-verifiers)
 * [Contact] (#wiki-contact)
 
@@ -163,6 +164,17 @@ Here is a list of the existent translations and the responsible translators:
 11. Serbian ([Link to Serbian website](https://rs.warmshowers.org)): <a href=http://www.warmshowers.org/users/starcha>Dušan Starčević</a>
 12. Spanish ([Link to Spanish website](https://es.warmshowers.org)): <a href=http://www.warmshowers.org/users/bicycloud>Hodei Oreuta</a>
 13. Turkish ([Link to Turkish website](https://tr.warmshowers.org)): <a href=http://www.warmshowers.org/users/abdullah.pekel>Abdullah Pekel</a>
+
+
+
+<a name="becomingATranslator"></a>
+## Becoming a translator
+
+This section is for Warmshowers users who would like to create a new translation of the website and translate it to their mother tongue. There are several requirements for new translators, which are listed hereafter:
+* **Language requirements:** Firstly, the translation language which you'd like to add ought to be your mother tongue. This seems trivial, but it's important that you have a good grasp of your language not only orally but also that you commit few orthographic (spelling) mistakes. Otherwise, the quality of Warmshowers will suffer from it and other users will have to correct you. Secondly, you should speak English very well, which is quite evident.
+* You should like make a rather **long-term commitment**, since translations need regular updates. If translators decide to leave, it can be hard to find successors, and we might have to deactivate a translation, which is a pity, given the large amount of work invested in it.
+* You have to have some **time** at your hands. The initial translation will take you a considerable amount of time - 20 hours is probably a fair guess.  Also, you should be able to invest approximately 2-3 hours per week to _maintain_ the translation, once you've created it.
+* You should be somewhat at ease with some **computer-related tasks**, evidently. You don't have to be an IT engineer, but basic knowledge of HTML is useful. If you don't know this but think you're fine to learn a few tricks, that will do as well.
 
 <a name="verifiers"></a>
 ## Translation Verification
