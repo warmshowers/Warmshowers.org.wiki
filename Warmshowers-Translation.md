@@ -153,7 +153,7 @@ Here is a list of the existent translations and the responsible translators:
 
 1. Chinese ([Link to Chinese website](https://cn.warmshowers.org)) <a href=https://www.warmshowers.org/users/ljlang>Jie Lan </a>
 2. Czech ([Link to Czech website](https://cz.warmshowers.org)) <a href=https://www.warmshowers.org/users/pirknpurk>Jiří Ropek</a>
-3. French ([Link to French website](https://fr.warmshowers.org)): <a href=http://www.warmshowers.org/users/olivier-fourdrinoy>Olivier Foudrinoy</a>
+3. French ([Link to French website](https://fr.warmshowers.org)): <a href=http://www.warmshowers.org/users/clarisse-et-nicolas>Clarisse Iméneuraët </a>
 4. German ([Link to German website](https://de.warmshowers.org)): <a href=http://www.warmshowers.org/user/36456>Cyril Wendl</a>
 5. Italian ([Link to Italian website](https://it.warmshowers.org)): <a href=http://www.warmshowers.org/users/arthex>Diana Grasso</a>
 6. Japanese ([Link to Japanese website](https://ja.warmshowers.org)): <a href=http://www.warmshowers.org/users/ikeken2japancycling.org>Kenichi</a>
