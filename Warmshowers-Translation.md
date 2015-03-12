@@ -187,7 +187,7 @@ This section aims at developing a guideline for verification and quality assuran
 
 Each of these aspects shall be explained in more detail hereafter.
 
-**1. Ortography and style**
+**1. Orthography and style**
 
 Here is a list of pages you can browse through in order to find language-specific mistakes in terms of style and orthography:
 * Single strings of text, scattered over all pages, including "Edit Profile", "View Profile", the messaging pages, reference pages, forums etc;
@@ -210,7 +210,7 @@ Links can be broken when translators change them. Here are a few categories of l
 * **Empty links**: links that don't do anything;
 * **Wrong links**: links leading either to other pages than indicated or to the indicated page _in another language_ (mostly English). The latter case is often due to a lacking translation of the linked page.
 
-For translators only: It is recommended that you check all links everytime you translate anything containing links.
+For translators only: It is recommended that you check all links every time you translate anything containing links.
 
 **3. User emails**
 
