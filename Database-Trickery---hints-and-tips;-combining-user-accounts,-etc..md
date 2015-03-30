@@ -43,7 +43,7 @@ Total counts by week:
 echo "select count(*), year(from_unixtime(created)) year, yearweek(from_unixtime(created)) yearweek 
 from users group by yearweek order by yearweek;" | mysql warmshowers >/tmp/yearweek_report.txt
 ```
-### Looking for users with most feedback
+### Feedback Queries
 
 This query searches for the members in Nevada with the most feedback.
 ```
@@ -51,6 +51,10 @@ select count(*) count, uid, name from content_type_trust_referral tr right join 
 tr.field_member_i_trust_uid = u.uid inner join user_location l on u.uid=l.oid where l.country="us" and 
 l.province="nv" group by u.uid order by count desc limit 20
 ```
+
+Find users with most negative or neutral feedback, just change the selection to "positive" to get positive counts.
+
+`select count(*) count, w.fullname, l.country, CONCAT("https://www.warmshowers.org/user/", field_member_i_trust_uid) url from node n, content_type_trust_referral tr, users u, wsuser w, user_location l where n.nid=tr.nid and n.vid=tr.vid and field_member_i_trust_uid=w.uid and w.uid=l.oid and w.uid=u.uid and field_rating_value in ("neutral", "negative") and u.status and n.uid <> 0 and n.status group by u.uid order by count desc limit 20;`
 
 ### Global responsiveness count
 ```
