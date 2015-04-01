@@ -3,17 +3,17 @@
 
 [Randy](https://www.warmshowers.org/users/rfay), [Chris Russo](https://www.warmshowers.org/users/illmasterc) and [Kosta Harlan](https://www.warmshowers.org/users/kostajh) have full access and control of the server, including ssh, sudo, and access to the vendor’s server control panel.
 
-[Mark Martin](https://www.warmshowers.org/users/mayabikedude) knows most everything about Warmshowers.org, membership, member management, policy, and who to talk to about what.
+[Mark Martin](https://www.warmshowers.org/users/mayabikedude) and [Jack Turner](https://www.warmshowers.org/users/jackturner) know most everything about Warmshowers.org, membership, member management, policy, and who to talk to about what.
 
 [Cyril Wendl](https://www.warmshowers.org/users/cyril.wendl) knows and manages the translators and everything about the translations.
 
 ### Server Hosting
 
-The server is hosted at OVH.com. Chris and Kosta have access to the control panel and could contact OVH for help. Email notifications, though, would go to Randy so you'd have to refresh the control panel pages to get more access.
+The server is hosted at [OVH.com](https://ca.ovh.com/manager/login/). Chris and Kosta have access to the control panel and could contact OVH for help. Email notifications, though, would go to Randy so you'd have to refresh the control panel pages to get more access.
 
 ### DNS and Registrar
 
-DNS is on Randy’s Dreamhost account.
+DNS is controlled on Randy’s Dreamhost account.
 The domain registrar is currently Godaddy. On Randy’s account.
 
 It seems that currently a problem with one of these would be complex. Randy also has both set up with 2-factor authentication.
