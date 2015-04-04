@@ -121,3 +121,6 @@ Then delete the pm_index threads:
 2. Upload to Google Docs as a spreadsheet (preserves UTF-8 and does many things better than Excel)
 3. Save down to local as .xslx
 4. Upload to donortools, matching the columns
+
+
+#TODO: Responsiveness by geographic area
