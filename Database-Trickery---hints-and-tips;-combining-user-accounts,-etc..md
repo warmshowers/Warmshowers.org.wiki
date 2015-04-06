@@ -56,13 +56,20 @@ Find users with most negative or neutral feedback, just change the selection to 
 
 `select count(*) count, w.fullname, l.country, CONCAT("https://www.warmshowers.org/user/", field_member_i_trust_uid) url from node n, content_type_trust_referral tr, users u, wsuser w, user_location l where n.nid=tr.nid and n.vid=tr.vid and field_member_i_trust_uid=w.uid and w.uid=l.oid and w.uid=u.uid and field_rating_value in ("neutral", "negative") and u.status and n.uid <> 0 and n.status group by u.uid order by count desc limit 20;`
 
-### Global responsiveness count
+### Responsiveness queries
+
+Global Responsiveness
 ```
 SElECT SUM(pi.is_new),COUNT(*),100*SUM(pi.is_new)/COUNT(*) unresponsive 
 FROM pm_index pi, pm_message pm 
 WHERE pm.mid=pi.mid AND pi.mid=pi.thread_id AND pi.recipient <> pm.author 
 AND pm.timestamp > UNIX_TIMESTAMP('2014-01-01') 
 AND pm.timestamp < UNIX_TIMESTAMP('2015-01-01');
+```
+
+Responsiveness with location awareness
+```
+SElECT SUM(pi.is_new) Unresponded,COUNT(*) TotalMessages,100*SUM(pi.is_new)/COUNT(*) unresponsive FROM users u, user_location l, pm_index pi, pm_message pm WHERE u.uid = l.oid AND u.uid=pi.recipient AND l.province="ca" AND l.city="Los Angeles" ANd pm.mid=pi.mid AND pi.mid=pi.thread_id AND pm.timestamp > UNIX_TIMESTAMP('2014-04-04');
 ```
 
 ### Member counts by country
