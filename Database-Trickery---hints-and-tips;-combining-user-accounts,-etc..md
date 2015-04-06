@@ -1,4 +1,4 @@
-Somethings there are things that can be done through the database and no other way. These cannot be recommended because they can be a disaster. But here are some recipes.
+Sometimes there are things that can be done through the database and no other way. These cannot be recommended because they can be a disaster. But here are some recipes.
 
 ### Member deletes self in order to combine two accounts (or assign feedback to different user)
 
@@ -68,9 +68,7 @@ AND pm.timestamp < UNIX_TIMESTAMP('2015-01-01');
 ```
 
 Responsiveness with location awareness
-```
-SElECT SUM(pi.is_new) Unresponded,COUNT(*) TotalMessages,100*SUM(pi.is_new)/COUNT(*) unresponsive FROM users u, user_location l, pm_index pi, pm_message pm WHERE u.uid = l.oid AND u.uid=pi.recipient AND l.province="ca" AND l.city="Los Angeles" ANd pm.mid=pi.mid AND pi.mid=pi.thread_id AND pm.timestamp > UNIX_TIMESTAMP('2014-04-04');
-```
+`SElECT SUM(pi.is_new) Unresponded,COUNT(*) TotalMessages,100*SUM(pi.is_new)/COUNT(*) unresponsive FROM users u, user_location l, pm_index pi, pm_message pm WHERE u.uid = l.oid AND u.uid=pi.recipient AND l.province="ca" AND l.city="Los Angeles" ANd pm.mid=pi.mid AND pi.mid=pi.thread_id AND pm.timestamp > UNIX_TIMESTAMP('2014-04-04');`
 
 ### Member counts by country
 (This is now in https://www.warmshowers.org/country_count)
