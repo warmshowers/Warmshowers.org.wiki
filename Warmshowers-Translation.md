@@ -162,7 +162,7 @@ Here is a list of the existent translations and the responsible translators:
 9. Portuguese ([Link to Portuguese website](https://pt.warmshowers.org)): <a href=http://fr.warmshowers.org/users/gnpais>Gonçalo Nuno Pais</a>
 10. Russian ([Link to Russian website](https://ru.warmshowers.org)): <a href=https://www.warmshowers.org/users/alexw>Alexander Wyatkin</a>
 11. Serbian ([Link to Serbian website](https://rs.warmshowers.org)): <a href=http://www.warmshowers.org/users/starcha>Dušan Starčević</a>
-12. Spanish ([Link to Spanish website](https://es.warmshowers.org)): <a href=http://www.warmshowers.org/users/65935>Laura Juliá</a>
+12. Spanish ([Link to Spanish website](https://es.warmshowers.org)): <a href=http://www.warmshowers.org/user/65935>Laura Juliá</a>
 13. Turkish ([Link to Turkish website](https://tr.warmshowers.org)): <a href=http://www.warmshowers.org/users/abdullah.pekel>Abdullah Pekel</a>
 
 
