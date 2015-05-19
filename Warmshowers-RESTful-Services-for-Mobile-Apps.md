@@ -15,6 +15,13 @@
 * <a href="#wiki-message_get_thread">Read privatemsg thread (/services/rest/message/getThread)</a>
 * <a href="#wiki-markThreadRead">Mark privatemsg thread read (or unread) (/services/rest/message/markThreadRead)</a>
 
+<a name="authenticate"></a>
+### Authenticate - work in progress
+Following the upgrade to Drupal 7 all service calls must contain a valid CSRF header - https://www.drupal.org/node/2012982:
+```
+Note that Services clients using session authentication now should supply a special X-CSRF-Token header with a token that can be retrieved from http://example.com/services/session/token. This is needed for writing HTTP methods calls (POST, PUT, DELETE).
+```
+
 <a name="login"></a>
 ### Log in
 ```
