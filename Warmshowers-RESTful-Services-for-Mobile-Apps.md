@@ -40,7 +40,8 @@ Body: KkSi6vREzVqx_M7Hso52z6u_J9rfKspUF7s3kwxYLZc
 ```
 Apps must now check for a service token as above and include it as an X-CSRF-Token header if one exists:
 ```
-Name: X-CSRF-Token, Value: {token_value}
+POST /services/rest/XXXXXXXXXX
+X-CSRF-Token: {token_value}
 ```
 
 
