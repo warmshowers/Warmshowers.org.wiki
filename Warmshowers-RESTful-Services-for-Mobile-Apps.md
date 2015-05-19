@@ -25,6 +25,23 @@ ALL apps should now request a service token from https://warmshowers.org/service
 GET /services/session/token
 Accept: text/plain
 ```
+To provide a smooth upgrade path from D6 to D7 this request has been included in D6 but will return an empty response instead. Example responses included below.
+#### D6
+```
+Status Code: 204 No token required
+Content-Type: text/plain
+Body: NULL
+```
+#### D7
+```
+Status Code: 200 OK
+Content-Type: text/plain
+Body: KkSi6vREzVqx_M7Hso52z6u_J9rfKspUF7s3kwxYLZc
+```
+Apps must now check for a service token as above and include it as an X-CSRF-Token header if one exists:
+```
+Name: X-CSRF-Token, Value: {token_value}
+```
 
 
 <a name="login"></a>
