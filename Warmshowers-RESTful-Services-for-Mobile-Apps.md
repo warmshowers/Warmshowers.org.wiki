@@ -26,13 +26,13 @@ GET /services/session/token
 Accept: text/plain
 ```
 To provide a smooth upgrade path from D6 to D7 this request has been included in D6 but will return an empty response instead. Example responses included below.
-##### D6
+##### D6 - response
 ```
 Status Code: 204 No token required
 Content-Type: text/plain
 Body: NULL
 ```
-##### D7
+##### D7 - response
 ```
 Status Code: 200 OK
 Content-Type: text/plain
