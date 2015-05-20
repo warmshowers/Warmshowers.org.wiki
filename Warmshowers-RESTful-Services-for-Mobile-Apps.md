@@ -1,6 +1,6 @@
 **Note that all clients should use the canonical name of the host, www.warmshowers.org, in the URL and also use https. Otherwise the redirect comes back as a 404 error.**
 
-* <a href="#wiki-authenticate">Authenticate - WIP (/services/session/token)</a>
+* <a href="#wiki-csrf">CSRF - WIP (/services/session/token)</a>
 * <a href="#wiki-login">Log in (/services/rest/user/login)</a>
 * <a href="#wiki-logout">Log out (/services/rest/user/logout)</a>
 * <a href="#wiki-bylocation">Search for users by location (/services/rest/hosts/by_location)</a>
@@ -16,8 +16,8 @@
 * <a href="#wiki-message_get_thread">Read privatemsg thread (/services/rest/message/getThread)</a>
 * <a href="#wiki-markThreadRead">Mark privatemsg thread read (or unread) (/services/rest/message/markThreadRead)</a>
 
-<a name="authenticate"></a>
-### Authenticate - work in progress
+<a name="csrf"></a>
+### CSRF - work in progress
 Following the upgrade to Drupal 7 all service calls must contain a valid CSRF header - https://www.drupal.org/node/2012982:
 > Note that Services clients using session authentication now should supply a special X-CSRF-Token header with a token that can be retrieved from http://example.com/services/session/token. This is needed for writing HTTP methods calls (POST, PUT, DELETE).
 
