@@ -29,6 +29,17 @@ A few people have email clients that don't respect the reply-to header; those em
 
 Then there are just a few people with email clients which don't respect reply-to AND break the subject header in half, losing the routing hash. This happens ever couple of days, and when it does I copy the body into an email, copy the routing hash into the subject, and send the whole thing to messages@reply.warmshowers.org. That just solves it. 
 
+#### Re-sending problem mail
+
+It's easy enough to re-send problem mail; the key is stripping out any garbage of multiple replies, etc:
+
+1. Mail to messages@reply.warmshowers.org
+2. Change the subject to the mid hash you'll find somewhere in the message, like [mid.1157433.88386.8a5NbQ2XJOhQgaJWA+fQg/82tNN=]
+3. Leave in the body *only* the actual message, nothing else. 
+
+It doesn't matter who you send the mail as, it will be interpreted and dumped into the proper message thread.
+
+
 ### Outgoing Mail
 
 Outgoing mail is super easy - The site just gives outgoing mail to postfix locally, which is set up to send all mail to Mandrill using SMTP. 
