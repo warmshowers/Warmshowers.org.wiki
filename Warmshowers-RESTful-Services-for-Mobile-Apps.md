@@ -26,14 +26,8 @@ ALL apps should now request a service token from https://warmshowers.org/service
 GET /services/session/token
 Accept: text/plain
 ```
-To provide a smooth upgrade path from D6 to D7 this request has been included in D6 but will return an empty response instead. Example responses included below.
-##### D6 - response
-```
-Status Code: 204 No token required
-Content-Type: text/plain
-Body: NULL
-```
-##### D7 - response
+To provide a smooth upgrade path from D6 to D7 this request has been included in D6 and responses to both will look the same except that D6 will return a fake token instead. Example response included below.
+##### Response
 ```
 Status Code: 200 OK
 Content-Type: text/plain
