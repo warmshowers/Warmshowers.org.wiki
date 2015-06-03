@@ -204,3 +204,22 @@ Parameters
 thread_id=
 status=\[0|1\] (OPTIONAL, defaults to 0==READ. 1 means UNREAD)
 
+### Drupal 7 Privatemsg Messages API Changes
+
+** experimental, not in effect yet **
+
+Access inbox:
+GET /services/rest/message
+
+Access a single message:
+GET /services/rest/message/MESSAGE_ID
+
+Create a new message thread (if *thread_id* is empty) or reply to a thread (if *thread_id* is provided)
+POST /services/rest/message
+
+with 
+- body
+- recipients (username)
+- subject
+- thread_id
+
