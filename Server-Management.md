@@ -1,7 +1,7 @@
 
 ### Contact Information
 
-[Randy](https://www.warmshowers.org/users/rfay), [Chris Russo](https://www.warmshowers.org/users/illmasterc) and [Kosta Harlan](https://www.warmshowers.org/users/kostajh) have full access and control of the server, including ssh, sudo, and access to the vendor’s server control panel.
+[Randy](https://www.warmshowers.org/users/rfay), [Chris Russo](https://www.warmshowers.org/users/illmasterc), [Andrew Hughes-Onslow](https://www.warmshowers.org/user/61440)  and [Kosta Harlan](https://www.warmshowers.org/users/kostajh) have full access and control of the server, including ssh, sudo, and access to the vendor’s server control panel.
 
 [Mark Martin](https://www.warmshowers.org/users/mayabikedude) and [Jack Turner](https://www.warmshowers.org/users/jackturner) know most everything about Warmshowers.org, membership, member management, policy, and who to talk to about what.
 
