@@ -1,3 +1,3 @@
-This is the home for all information regarding testing of Warmshowers.org.
+This is the home for all information on the manual and automated testing of Warmshowers.org.
 
-At present we only perform manual testing on the site. This will be based on a set of functional criteria written in Gherkin which can be found in the 'tests' folder of this project. Please use the Manual Testing Matrix to ensure that all functional tests are completed.
+At present we only perform manual testing on the site using a set of gherkin features which will later be automated. The features reside in the project root /tests/features/warmshowers. The manual testing matrix which is a checklist based on the features in this location is located here - https://docs.google.com/spreadsheets/d/17ngPrGIK68R_hu5wGuA8RpvT4jswY8jf6_VBljUdZ6w/edit
