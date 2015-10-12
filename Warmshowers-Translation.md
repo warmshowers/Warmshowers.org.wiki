@@ -114,7 +114,7 @@ It takes some effort to visit all the pages or areas of the site that should be 
 * Create new account (registration) form at /user/register
 * New password/lost password page at /user/password
 * Login form at /user/login
-* Errors on "create new account" form. (Try entering less than the required number of words on "about me", etc.)
+* Errors on "create new account"/Edit account form. (Try entering less than the required number of words on "about me", enter an invalid URL for website, invalid email, unmatching emails, unmatching passwords, unset country/province/city, full name etc.)
 * Create feedback form
 * Generic Contact form (/contact)
 * Member contact form (http://warmshowers.org/user/*uid*/contact)
