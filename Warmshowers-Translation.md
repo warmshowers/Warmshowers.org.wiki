@@ -54,7 +54,7 @@ There is a block activated for translators which allows you to translate interfa
 
 **Searching for interface "the old way":**
 
-You visit the [Translate Interface](http://www.warmshowers.org/admin/build/translate/search) page and search for the original English language. When you find the exact string that you need to translate, add the correct translation and submit it. (I usually have the search page open in a different tab, and then reload the page I'm translating to see if the change takes effect properly.)
+You visit the [Translate Interface](http://www.warmshowers.org/admin/config/regional/translate/translate) page and search for the original English language. When you find the exact string that you need to translate, add the correct translation and submit it. (I usually have the search page open in a different tab, and then reload the page I'm translating to see if the change takes effect properly.)
 
 Note that in both ways, the search is case sensitive (sensitive to capitalised and small letters
 
@@ -129,20 +129,20 @@ It takes some effort to visit all the pages or areas of the site that should be 
 <p>The following things are not accessible to translators and will be sent to them via email.</p>
 * User settings (contains the introduction when creating an account and all the emails), http://*countrycode*.warmshowers.org/admin/user/settings
 * *Inactive User Notification* (Deactivated until [#908](https://github.com/warmshowers/Warmshowers.org/issues/908) is resolved) "Body of notification email", http://www.warmshowers.org/admin/user/inactive-user. This is a crucial email.
-* Contact settings: http://*countrycode*.warmshowers.org/admin/build/contact/settings
-* The title of the "Frequently Asked Questions" page must be put in translated form on http://fr.warmshowers.org/admin/settings/faq
+* Contact settings: http://*countrycode*.warmshowers.org/admin/structure/block/manage/block/15/configure
+* The title of the "Frequently Asked Questions" page must be put in translated form on https://www.warmshowers.org/admin/config/content/faq
 * Menus have to be created or edited for each language.
-  * To just edit an existing menu, visit http://www.warmshowers.org/admin/build/menu, choose the right menu, and edit, add a link, etc.
+  * To just edit an existing menu, visit http://www.warmshowers.org/admin/structure/menu, choose the right menu, and edit, add a link, etc.
   * To add the required menus for a new language
     * Clone related existing menus as a pattern with the "clone" tab, then change the name as you want, etc.
     * Update all the links in the menu as necessary
-    * Add new contexts as necessary by cloning the related contexts at http://www.warmshowers.org/admin/build/context
-  * The blocks for each of the menus added have to have their title set to `<none>`. For example, at http://www.warmshowers.org/admin/build/block/configure/menu/menu-anon-main-menu-fa.
+    * Add new contexts as necessary by cloning the related contexts at http://www.warmshowers.org/admin/structure/context
+  * The blocks for each of the menus added have to have their title set to `<none>`. For example, at http://www.warmshowers.org/admin/structure/block/configure/menu/menu-anon-main-menu-fa.
 * Comment notifications (for forum posts) need to be translated at http://www.warmshowers.org/admin/settings/comment_notify.
 * The user picture guidelines really require three different things to be translated,
-  * https://www.warmshowers.org/admin/build/translate/edit/60325
-  * https://www.warmshowers.org/admin/build/translate/edit/3746
-  * https://www.warmshowers.org/admin/user/settings (picture guidelines), requires admin help
+  * https://www.warmshowers.org/admin/config/regional/translate/edit/60325
+  * https://www.warmshowers.org/admin/config/regional/translate/edit/3746
+  * https://www.warmshowers.org/admin/config/people/accounts (picture guidelines), requires admin help
 
 <a name="translations"></a>
 ## Translations
