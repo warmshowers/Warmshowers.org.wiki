@@ -89,7 +89,7 @@ There may be conflicts in style between translators in the same language. For ex
 <a name="tips"></a>
 ## Tips
 * Interface translation searches are case sensitive. So when you're searching for a piece of interface, use the exact case. If the English version is "**S**earch by **n**ame", don't look for "**_S_**earch by **N**ame" or "**s**earch by **n**ame". You also may want to look for smaller strings rather than larger. "Search by", for example.
-* <a name="translate_actual" ></a>Translating interface "the old way": Please note that when translating the interface, if there is an *English* translation, that's what appears on the English site. Please translate what's actually on the English site (the *English* translation) if there is one. For example, on the deletion page we have a [warning to users](http://www.warmshowers.org/admin/build/translate/edit/54568), but what's actually displayed is not the default version, it's actually the English version. Please translate the actual displayed version.
+* <a name="translate_actual" ></a>Translating interface "the old way": Please note that when translating the interface, if there is an *English* translation, that's what appears on the English site. Please translate what's actually on the English site (the *English* translation) if there is one. 
 * Translating interface "the easy (in-built) way": It is VERY important that you *always* work on the website *in your language*. If you work on the website in English, you'll change the English page. Please always make sure the URL begins with "yourlanguage.warmshowers.org" when you're translating interface.
 * When working the FAQ, each item in the FAQ is a separate article, a separate piece of content. To access each of those pieces. just right-click on the link and then open it in a new tab. Note that the pieces are listed individually on the translation/status page. (http://www.warmshowers.org/translation/status, but use your own language - click the flag representing your own language).
 * When creating a new translation of a node, you'll almost always want to use the input format "full html", which provides a nice WYSIWYG editor. In general, all the nodes to translate are in "full html" format.
@@ -216,7 +216,6 @@ For translators only: It is recommended that you check all links every time you 
 All user emails should be checked regularly, following the following steps:
 * Create a new account _in your language_ with the user name "[yourusername]_TEST" (so we can detect test accounts), your email address (works also if you're already using it on a different account) and set your account to "not currently available". You should receive the "welcome" email in your language.
 * Generate a "password recovery email" (click bottom menu link when not logged in)
-* Delete your account. _Note: this email cannot be translated yet, you will receive it in English_
 
 If you receive all the aforementioned emails apart from the latter in your language, everything is basically good. Please check the formatting, style, orthography and links for all emails and report any irregularities.
 
