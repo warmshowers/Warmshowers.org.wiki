@@ -121,7 +121,7 @@ It takes some effort to visit all the pages or areas of the site that should be 
 * Profile "set location" page (/user/*uid*/location)
 * Make sure to do the entire registration process, usually several times. (The registration process is the absolutely most important thing to have right, because it brings people to the site. So please go through that entire process until it's completely right.)
 * All the pages at http://www.warmshowers.org/translation/status
-* (CURRENTLY DEACTIVATED due to #908) The inactive user notification: https://www.warmshowers.org/admin/user/inactive-user
+* (DEACTIVATED until [#908](https://github.com/warmshowers/Warmshowers.org/issues/908) is resolved) The inactive user notification: https://www.warmshowers.org/admin/user/inactive-user
 * The [http://www.warmshowers.org/member_list/us/all](CSV download page) has a header which is critical for privacy reasons. This should be translated in every language.
 * The [https://www.warmshowers.org/pester](pester message) is sent manually to members who have not logged in for the previous year, and if they don't respond their account is deleted. It is just plain text with html markup, and the various languages are there for translation.
 
@@ -129,7 +129,7 @@ It takes some effort to visit all the pages or areas of the site that should be 
 ## Specialty areas that must be translated using administrative forms (work on these in site of your own language!). 
 <p>The following things are not accessible to translators and will be sent to them via email.</p>
 * User settings (contains the introduction when creating an account and all the emails), http://*countrycode*.warmshowers.org/admin/user/settings
-* *Inactive User Notification* (Currently deactivated until #908 is resolved) "Body of notification email", http://www.warmshowers.org/admin/user/inactive-user. This is a crucial email.
+* *Inactive User Notification* (Deactivated until [#908](https://github.com/warmshowers/Warmshowers.org/issues/908) is resolved) "Body of notification email", http://www.warmshowers.org/admin/user/inactive-user. This is a crucial email.
 * Contact settings: http://*countrycode*.warmshowers.org/admin/build/contact/settings
 * The title of the "Frequently Asked Questions" page must be put in translated form on http://fr.warmshowers.org/admin/settings/faq
 * Menus have to be created or edited for each language.
