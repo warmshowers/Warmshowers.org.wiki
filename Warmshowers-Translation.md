@@ -2,6 +2,7 @@
 * [How to translate content](#wiki-translate-content)
 * [Translating interface](#wiki-interface)
 * [Field Labels](#wiki-fields)
+* [Rules](#wiki-rules)
 * [Oddities](#wiki-oddities)
 * [Problems](#wiki-problems)
 * [What to translate and what not to translate](#wiki-what_to_translate)
@@ -65,6 +66,13 @@ Note that in both ways, the search is case sensitive (sensitive to capitalized a
 Drupal has the ability to add custom "fields" to "content types". This impacts translation wherever the member has to create a "node", or piece of content. Currently this only affects them when they create *feedback* and *forum topics*. In both cases, a translation supervisor with advanced privileges has to access the translation to update it.
 
 To translate field labels, visit the "Manage fields" section for the content type (under "Structure -> Content Types"). For example, [for feedback fields](https://www.warmshowers.org/admin/structure/types/manage/trust-referral/fields). Then "edit" the individual field, and click the "Translate" tab in the upper right, and you'll have access to translation for all languages for that field.
+
+<a name="rules"></a>
+## Translating Translatable Rules
+
+Rules is a powerful Drupal concept - without writing PHP code a web developer can take a number of actions based on various conditions. So, for example, we send "You have received feedback" emails when someone receives feedback. 
+
+To translate an email or other message which is implemented in Rules, visit the [Rules admin interface](https://www.warmshowers.org/admin/config/workflow/rules) and choose the correct rule. Then click the "Translate" tab in the upper right. Please note that there may be more than one message that needs to be translated, but all appear on that one page.
 
 <a name="oddities"></a>
 ## Translating oddities like email messages and variables
