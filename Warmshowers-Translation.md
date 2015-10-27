@@ -52,11 +52,18 @@ There is a block activated for translators which allows you to translate interfa
 * This tool might not find everything you're searching for. If it doesn't work, search for interface the way explained as follows.
 * **Please note: It is *very* important that you *always* work on the website in *your language*! If you work on the website in English, you'll change the English page. Please always make sure the URL begins with *"yourlanguage.warmshowers.org"* when you're translating interface.**
 
-**Searching for interface "the old way":**
+**Searching for interface "the old way" (sometimes the best way):**
 
 You visit the [Translate Interface](http://www.warmshowers.org/admin/config/regional/translate/translate) page and search for the original English language. When you find the exact string that you need to translate, add the correct translation and submit it. (I usually have the search page open in a different tab, and then reload the page I'm translating to see if the change takes effect properly.)
 
-Note that in both ways, the search is case sensitive (sensitive to capitalised and small letters
+Note that in both ways, the search is case sensitive (sensitive to capitalized and small letters
+
+<a name="fields"></a>
+## Translating field labels
+
+Drupal has the ability to add custom "fields" to "content types". This impacts translation wherever the member has to create a "node", or piece of content. Currently this only affects them when they create *feedback* and *forum topics*. In both cases, a translation supervisor with advanced privileges has to access the translation to update it.
+
+To translate field labels, visit the "Manage fields" section for the content type (under "Structure -> Content Types"). For example, [for feedback fields](https://www.warmshowers.org/admin/structure/types/manage/trust-referral/fields). Then "edit" the individual field, and click the "Translate" tab in the upper right, and you'll have access to translation for all languages for that field.
 
 <a name="oddities"></a>
 ## Translating oddities like email messages and variables
