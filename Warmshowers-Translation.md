@@ -82,9 +82,7 @@ There are a few things like email messages that are translated completely differ
 <a name="problems"></a>
 ## Dealing with problems
 
-If you could, please make a list of problems you encounter, and then provide the list to the translation team lead after you've worked through a number of things. It's normal that you'll have some problems, and it helps keep the number of emails down if you prepare a list of issues instead of sending an email for each one.
-
-**We may want to start using Github issues for these things; that could really help. Please see if your issue has already been posted somewhere.**
+Please make a list of problems you encounter, and then provide the list to the translation team lead after you've worked through a number of things. It's normal that you'll have some problems, and it helps keep the number of emails down if you prepare a list of issues instead of sending an email for each one.
 
 <a name="what_to_translate"></a>
 ## What to translate and what not to translate
