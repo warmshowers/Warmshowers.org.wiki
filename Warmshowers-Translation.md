@@ -1,6 +1,7 @@
 * [Introduction](#wiki-introduction)
 * [How to translate content](#wiki-translate-content)
 * [Translating interface](#wiki-interface)
+* [Field Labels](#wiki-fields)
 * [Oddities](#wiki-oddities)
 * [Problems](#wiki-problems)
 * [What to translate and what not to translate](#wiki-what_to_translate)
