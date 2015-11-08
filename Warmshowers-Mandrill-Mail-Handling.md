@@ -15,6 +15,17 @@ Note that Nagios monitoring is also set up for incoming mail, and after 2 hours 
 
 Successful incoming email automatically gets transformed into a private message on the site, and that automatically results in a notification to the recipient.
 
+#### Allowing mandrill processing to continue when it is "stuck"
+
+Unfortunately, Mandrill refuses to process additional inbound webhooks if one fails - it just keeps trying and trying that one, blocking all other mail. We have opened tickets and followed them extensively, but they don't see the problem here.
+
+In this case, the solution is to get the misbehaving batch out of the way. To do that, go to https://mandrillapp.com/settings/webhooks/batches?id=3 and 
+
+1. (optional) Click "View batch" on the misbehaving batch and download it, noting the curl recipe provided.
+2. Return to https://mandrillapp.com/settings/webhooks/batches?id=3 and click "Give up" on the misbehaving batch.
+
+In most cases the type of mandrill inbound failure can be diagnosed and worked around. For example, for a "413 Request Entity Too Large", the size of entity allowed in nginx and php5-fpm can be increased. 
+
 #### Mandrill "[MANDRILL FAILED]" incoming
 
 Incoming messages to the Mandrill webhook need to meet a number of criteria. They have to have a valid hash, have to be from a user that has privileges to post a message, and have to have a valid message to reply to. If any of these items fail, a notification is sent to an admin. Most of the time it's just an invitation to Linkedin or something stupid like that ("Ralph Schmage has invited you to check out Dropbox [MANDRILL FAILED]" or "I've lost all my money and I'm stuck in Manilla [MANDRILL FAILED]"). But on occasion a member has mangled an email somehow, and it has to be manually put together and sent on, as with "Mail clients that can't do reply-to etc." below.
