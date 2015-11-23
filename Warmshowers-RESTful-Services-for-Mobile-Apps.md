@@ -1,20 +1,19 @@
 **Note that all clients should use the canonical name of the host, www.warmshowers.org, in the URL and also use https. Otherwise the redirect comes back as a 404 error.**
 
-* <a href="#wiki-csrf">CSRF - WIP (/services/session/token)</a>
-* <a href="#wiki-login">Log in (/services/rest/user/login)</a>
-* <a href="#wiki-logout">Log out (/services/rest/user/logout)</a>
-* <a href="#wiki-bylocation">Search for users by location (/services/rest/hosts/by_location)</a>
-* <a href="#wiki-bykeyword">Search for users by keyword (/services/rest/hosts/by_keyword)</a>
-* <a href="#wiki-userretrieve">Retrieve user object</a>
-* <a href="#wiki-userjson">Obtain user info (/user/UID/json) (Deprecated)</a>
-* <a href="#wiki-json_recommendations">Read feedback (/user/<uid>/json_recommendations) </a>
-* <a href="#wiki-create_feedback">Create feedback (/services/rest/node) </a>
-* <a href="#wiki-message_send">Send a private message (not replying to existing) (/services/rest/message/send)</a>
-* <a href="#wiki-privatemsg_reply">Reply to privatemsg (/services/rest/message/reply)</a>
-* <a href="#wiki-message_unread">Privatemsg unread count (/services/rest/message/unreadCount) </a>
-* <a href="#wiki-message_get_all">Retrieve all privatemsgs (/services/rest/message/get)</a>
-* <a href="#wiki-message_get_thread">Read privatemsg thread (/services/rest/message/getThread)</a>
-* <a href="#wiki-markThreadRead">Mark privatemsg thread read (or unread) (/services/rest/message/markThreadRead)</a>
+* <a href="#wiki-csrf">CSRF: `/services/session/token`</a>
+* <a href="#wiki-login">Log in: `/services/rest/user/login`</a>
+* <a href="#wiki-logout">Log out: `/services/rest/user/logout`</a>
+* <a href="#wiki-bylocation">Search for users by location: `/services/rest/hosts/by_location`</a>
+* <a href="#wiki-bykeyword">Search for users by keyword: `/services/rest/hosts/by_keyword`</a>
+* <a href="#wiki-userretrieve">Retrieve user object: `/services/rest/user/<uid>`</a>
+* <a href="#wiki-json_recommendations">Read feedback: `/user/<uid>/json_recommendations`</a>
+* <a href="#wiki-create_feedback">Create feedback: `/services/rest/node` </a>
+* <a href="#wiki-message_send">Send a private message (not replying to existing): `/services/rest/message/send`</a>
+* <a href="#wiki-privatemsg_reply">Reply to privatemsg: `/services/rest/message/reply`</a>
+* <a href="#wiki-message_unread">Privatemsg unread count: `/services/rest/message/unreadCount`</a>
+* <a href="#wiki-message_get_all">Retrieve all privatemsgs: `/services/rest/message/get`</a>
+* <a href="#wiki-message_get_thread">Read privatemsg thread: `/services/rest/message/getThread`</a>
+* <a href="#wiki-markThreadRead">Mark privatemsg thread read (or unread): `/services/rest/message/markThreadRead`</a>
 
 <a name="csrf"></a>
 ### CSRF Required with Drupal 7 upgrade in Fall, 2015
@@ -222,4 +221,3 @@ with
 - recipients (username)
 - subject
 - thread_id
-
