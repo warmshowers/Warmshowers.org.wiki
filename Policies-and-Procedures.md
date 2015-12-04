@@ -30,5 +30,5 @@ We are working toward specific conflict and member misbehavior procedures. Curre
 
 ## Host Monitoring
 
-Randy and Chris currently receive notification of problems with the server on which Warmshowers runs. WHen a problem is detected, resolve it.
+Randy and Chris currently receive notification of problems with the server on which Warmshowers runs. When a problem is detected, resolve it.
 
