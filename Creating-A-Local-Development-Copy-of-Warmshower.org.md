@@ -1,4 +1,4 @@
-**Mostly this wiki is superseded by [Warmshowers Development Environment Setup](https://github.com/warmshowers/Warmshowers.org/blob/site/resources/development_docs/ws_development_env.md) which is maintained with the code. The below is still here for historical purposes.**
+**Mostly this wiki is superseded by [Warmshowers Development Environment Setup](https://github.com/warmshowers/Warmshowers.org/blob/resources/development_docs/ws_development_env.md) which is maintained with the code. The below is still here for historical purposes.**
 
 ----
 
