@@ -24,3 +24,6 @@ We always need good testers to be the guinea pigs for new features and improveme
 We need a whole range of skills to maintain this wonderful community. If you would like to help but don't think you have the skills mentioned above please see our full [volunteer page](https://www.warmshowers.org/volunteer) or [get in touch](https://www.warmshowers.org/contact) with us directly.
 
 ## Find out more
+To find out more about any of the areas mentioned above please read our getting started guides.
+* [Getting started with local development](https://github.com/warmshowers/Warmshowers.org/wiki/Creating-A-Local-Development-Copy-of-Warmshower.org)
+* [Getting started with testing](https://github.com/warmshowers/Warmshowers.org/wiki/Testing)
