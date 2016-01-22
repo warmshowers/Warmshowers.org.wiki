@@ -1,4 +1,5 @@
-**Mostly this wiki is superseded by [Warmshowers Development Environment Setup](https://github.com/warmshowers/Warmshowers.org/blob/site_d7/resources/development_docs/ws_development_env.md) which is maintained with the code. The below is still here for historical purposes.**
+**This wiki page is slowly being superseded by https://github.com/warmshowers/warmshowers_vagrant
+This page is now just for archival purposes.**
 
 ----
 
