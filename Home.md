@@ -7,7 +7,7 @@ We're run by a small team of dedicated volunteers, we can always use your help. 
 If you find something that doesn't make sense, or you can't find the information you need we'd love for you to update it.
 
 #### Developers & Themers
-For those familiar with Drupal or PHP please read our guide to [getting started with local development](https://github.com/warmshowers/Warmshowers.org/wiki/Creating-A-Local-Development-Copy-of-Warmshower.org).
+For those familiar with Drupal or PHP please read our guide to [getting started with local development](https://github.com/warmshowers/warmshowers_vagrant).
 
 #### Systems Administrators
 For those of you who have a good knowledge of LEMP stacks.
@@ -25,5 +25,5 @@ We need a whole range of skills to maintain this wonderful community. If you wou
 
 ## Find out more
 To find out more about any of the areas mentioned above please read our getting started guides.
-* [Getting started with local development](https://github.com/warmshowers/Warmshowers.org/wiki/Creating-A-Local-Development-Copy-of-Warmshower.org)
+* [Getting started with local development](https://github.com/warmshowers/warmshowers_vagrant)
 * [Getting started with testing](https://github.com/warmshowers/Warmshowers.org/wiki/Testing)
