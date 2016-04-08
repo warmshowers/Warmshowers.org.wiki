@@ -248,7 +248,52 @@ X-CSRF-Token: {token_value}
  
 * **Error Response:**
 
-  * **Code:** `406 NOT ACCEPTABLE : Already logged in as <username>` <br />
+  * **Code:** `401 Unauthorized : Wrong username or password.` <br />
+
+    **Content:**
+
+    ***JSON:***
+    
+    ```javascript
+    [ "Wrong username or password." ]
+    ````
+
+    ```xml
+    <?xml version="1.0" encoding="utf-8"?>
+    <result>Wrong username or password.</result>
+    ```
+
+  * **Code:** ``401 Unauthorized : Missing argument username` <br />
+
+    **Content:**
+
+    ***JSON:***
+    
+    ```javascript
+    [ "Missing required argument username" ]
+    ````
+
+    ```xml
+    <?xml version="1.0" encoding="utf-8"?>
+    <result>Missing required argument username</result>
+    ```
+
+  * **Code:** ``401 Unauthorized : Missing argument password` <br />
+
+    **Content:**
+
+    ***JSON:***
+    
+    ```javascript
+    [ "Missing required argument password" ]
+    ````
+
+    ```xml
+    <?xml version="1.0" encoding="utf-8"?>
+    <result>Missing required argument password</result>
+    ```
+
+  * **Code:** `406 NOT ACCEPTABLE : Already logged in as <username>.` <br />
     
     **Content:**
 
