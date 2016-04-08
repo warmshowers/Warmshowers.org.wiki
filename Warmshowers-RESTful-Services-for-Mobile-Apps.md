@@ -66,9 +66,9 @@ X-CSRF-Token: {token_value}
 
   **Required:**
 
-  `username=`
+  * `username=`
 
-  `password=`
+  * `password=`
 
 * **Success Response:**
 
