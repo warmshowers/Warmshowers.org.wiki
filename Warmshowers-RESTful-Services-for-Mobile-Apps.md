@@ -165,20 +165,74 @@ X-CSRF-Token: {token_value}
  
 * **Error Response:**
 
-  * **Code:** 406 NOT ACCEPTABLE : Already logged in as <username> <br />
+  * **Code:** `406 NOT ACCEPTABLE : Already logged in as <username>` <br />
+    
     **Content:**
 
     ```javascript
     [ "Already logged in as <username>." ]
     ```
 
-<a name="logout" />
-### Log out
-```
-POST /services/rest/user/logout
-Accept: application/json
-```
-Response: 1 (if was logged in) or null (if was not logged in)
+<a name="logout"></a>
+**Logout**
+----
+  Logs the currently logged in user out.
+
+* **URL**
+
+  /services/rest/user/logout
+
+* **Method:**
+
+  `POST`
+
+* **Headers**
+  
+  * `Accept: application/json` (Optional. Otherwise, XML is sent)
+  * `Cookie: <session_name>=<session_id>` (Retrieved <a href="#wiki-login">during login</a>)
+  * `X-CSRF-Token: <token>` (Also retrieved <a href="#wiki-login">during login</a>)
+
+*  **URL Params**
+
+  None
+
+* **Data Params**
+
+  None
+
+* **Success Response:**
+
+  * **Code:** 200 OK<br />
+
+    **Content: (Example)**
+
+    ***JSON:***
+    ```javascript
+    [ true ]
+    ```
+
+    ***XML:***
+    ```xml
+    <?xml version="1.0" encoding="utf-8"?>
+    <result>1</result>
+    ```
+ 
+* **Error Response:**
+
+  * **Code:** `406 NOT ACCEPTABLE : User is not logged in.` <br />
+
+    **Content:**
+
+    ***JSON:***
+    ```javascript
+    [ "User is not logged in." ]
+    ```
+
+    ***XML:***
+    ```xml
+    <?xml version="1.0" encoding="utf-8"?>
+    <result>User is not logged in.</result>
+    ```
 
 <a name="bylocation" />
 ### Search for users by location
