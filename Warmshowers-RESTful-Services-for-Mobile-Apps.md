@@ -40,20 +40,138 @@ X-CSRF-Token: {token_value}
 
 
 <a name="login"></a>
-### Log in
-```
-POST /services/rest/user/login
-Accept: application/json
-POST parameters: username, password
-```
+**Login**
+----
+  Logs a specified user in and retrieves its profile data on a successful (first) login via this client.
 
-Response: JSON with sessid, session_name, and user json object.
+* **URL**
 
-This information can then be used to authenticate all following requests by adding the header
+  /services/rest/user/login
 
-```
-Cookie: <session_name>=<sessid>
-```
+* **Method:**
+
+  `POST`
+
+* **Headers**
+  
+  * `Accept: application/json` (Optional. Otherwise, XML is sent)  
+
+*  **URL Params**
+
+  None
+
+* **Data Params**
+
+  *to be sent as `x-www-form-urlencoded`*
+
+  **Required:**
+
+  `username=`
+
+  `password=`
+
+* **Success Response:**
+
+  * **Code:** 200 OK<br />
+
+    Response: JSON with sessid, session_name, token, and user object.
+
+    This information can then be used to authenticate all following requests by adding the following headers:
+
+    ```
+    X-CSRF-Token: <token>
+    Cookie:       <session_name>=<sessid>
+    ```
+
+    **Content: (Example)**
+
+    ```javascript
+    {
+      "sessid": "",
+      "session_name": "",
+      "token": "",
+      "user": {
+        "uid": "",
+        "name": "",
+        "theme": "",
+        "signature_format": "",
+        "created": "",       // Unix timestamp as a String
+        "access": "",        // Unix timestamp as a String
+        "login": 1460103119, // Unix timestamp as an Integer
+        "status": "",
+        "timezone": "",
+        "language": "",
+        "picture": {
+          "fid": "",
+          "uid": "",
+          "filename": "",
+          "uri": "",
+          "filemime": "",
+          "filesize": "",
+          "status": "",
+          "timestamp": "",
+          "url": ""
+        },
+        "fullname": "",
+        "notcurrentlyavailable": "",
+        "fax_number": "",
+        "mobilephone": "",
+        "workphone": "",
+        "homephone": "",
+        "preferred_notice": "",
+        "maxcyclists": "",
+        "storage": "",
+        "motel": "",
+        "campground": "",
+        "bikeshop": "",
+        "comments": "",
+        "shower": "",
+        "kitchenuse": "",
+        "lawnspace": "",
+        "sag": "",
+        "bed": "",
+        "laundry": "",
+        "food": "",
+        "languagesspoken": "",
+        "URL": "",
+        "becomeavailable": "",
+        "set_unavailable_timestamp": "",
+        "set_available_timestamp": "",
+        "last_unavailability_pester": "",
+        "hide_donation_status": "",
+        "email_opt_out": "",
+        "street": "",
+        "additional": "",
+        "city": "",
+        "province": "",
+        "postal_code": "",
+        "country": "",
+        "latitude": "",
+        "longitude": "",
+        "source": "",
+        "comment_notify_settings": {
+          "uid": "",
+          "node_notify": "",
+          "comment_notify": ""
+        },
+        "privatemsg_disabled": false,
+        "profile_image_mobile_profile_photo_std": "",
+        "profile_image_profile_picture": "",
+        "profile_image_mobile_photo_456": "",
+        "profile_image_map_infoWindow": ""
+      }
+    }
+    ```
+ 
+* **Error Response:**
+
+  * **Code:** 406 NOT ACCEPTABLE : Already logged in as <username> <br />
+    **Content:**
+
+    ```javascript
+    [ "Already logged in as <username>." ]
+    ```
+
 <a name="logout" />
 ### Log out
 ```
