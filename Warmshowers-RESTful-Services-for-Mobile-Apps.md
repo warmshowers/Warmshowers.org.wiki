@@ -265,7 +265,7 @@ X-CSRF-Token: {token_value}
     <result>Wrong username or password.</result>
     ```
 
-  * **Code:** ``401 Unauthorized : Missing argument username` <br />
+  * **Code:** `401 Unauthorized : Missing argument username` <br />
 
     **Content:**
 
@@ -282,7 +282,7 @@ X-CSRF-Token: {token_value}
     <result>Missing required argument username</result>
     ```
 
-  * **Code:** ``401 Unauthorized : Missing argument password` <br />
+  * **Code:** `401 Unauthorized : Missing argument password` <br />
 
     **Content:**
 
@@ -361,6 +361,21 @@ X-CSRF-Token: {token_value}
     ```
  
 * **Error Response:**
+
+  * **Code:** `401 Unauthorized : CSRF validation failed` <br />
+
+    **Content:**
+
+    ***JSON:***
+    ```javascript
+    [ "CSRF validation failed" ]
+    ```
+
+    ***XML:***
+    ```xml
+    <?xml version="1.0" encoding="utf-8"?>
+    <result>CSRF validation failed</result>
+    ```
 
   * **Code:** `406 NOT ACCEPTABLE : User is not logged in.` <br />
 
