@@ -258,6 +258,8 @@ X-CSRF-Token: {token_value}
     [ "Wrong username or password." ]
     ````
 
+    ***XML:***
+
     ```xml
     <?xml version="1.0" encoding="utf-8"?>
     <result>Wrong username or password.</result>
@@ -273,6 +275,8 @@ X-CSRF-Token: {token_value}
     [ "Missing required argument username" ]
     ````
 
+    ***XML:***
+
     ```xml
     <?xml version="1.0" encoding="utf-8"?>
     <result>Missing required argument username</result>
@@ -287,6 +291,8 @@ X-CSRF-Token: {token_value}
     ```javascript
     [ "Missing required argument password" ]
     ````
+
+    ***XML:***
 
     ```xml
     <?xml version="1.0" encoding="utf-8"?>
