@@ -72,7 +72,7 @@ X-CSRF-Token: {token_value}
 
 * **Success Response:**
 
-  * **Code:** 200 OK<br />
+  * **Code:** `200 OK`<br />
 
     Response: JSON with sessid, session_name, token, and user object.
 
@@ -84,6 +84,8 @@ X-CSRF-Token: {token_value}
     ```
 
     **Content: (Example)**
+
+    ***JSON:***
 
     ```javascript
     {
@@ -162,6 +164,87 @@ X-CSRF-Token: {token_value}
       }
     }
     ```
+
+    ***XML:***
+
+    ```xml
+    <?xml version="1.0" encoding="utf-8"?>
+    <result>
+        <sessid></sessid>
+        <session_name></session_name>
+        <token></token>
+        <user>
+            <uid></uid>
+            <name></name>
+            <theme></theme>
+            <signature_format></signature_format>
+            <created></created>
+            <access></access>
+            <login></login>
+            <status></status>
+            <timezone></timezone>
+            <language></language>
+            <picture>
+                <fid></fid>
+                <uid></uid>
+                <filename></filename>
+                <uri></uri>
+                <filemime></filemime>
+                <filesize></filesize>
+                <status></status>
+                <timestamp></timestamp>
+                <url></url>
+            </picture>
+            <fullname></fullname>
+            <notcurrentlyavailable></notcurrentlyavailable>
+            <fax_number></fax_number>
+            <mobilephone></mobilephone>
+            <workphone></workphone>
+            <homephone></homephone>
+            <preferred_notice></preferred_notice>
+            <maxcyclists></maxcyclists>
+            <storage></storage>
+            <motel></motel>
+            <campground></campground>
+            <bikeshop></bikeshop>
+            <comments></comments>
+            <shower></shower>
+            <kitchenuse></kitchenuse>
+            <lawnspace></lawnspace>
+            <sag></sag>
+            <bed></bed>
+            <laundry></laundry>
+            <food></food>
+            <languagesspoken></languagesspoken>
+            <URL></URL>
+            <becomeavailable></becomeavailable>
+            <set_unavailable_timestamp></set_unavailable_timestamp>
+            <set_available_timestamp></set_available_timestamp>
+            <last_unavailability_pester></last_unavailability_pester>
+            <hide_donation_status></hide_donation_status>
+            <email_opt_out></email_opt_out>
+            <street></street>
+            <additional></additional>
+            <city></city>
+            <province></province>
+            <postal_code></postal_code>
+            <country></country>
+            <latitude></latitude>
+            <longitude></longitude>
+            <source></source>
+            <comment_notify_settings>
+                <uid></uid>
+                <node_notify></node_notify>
+                <comment_notify></comment_notify>
+            </comment_notify_settings>
+            <privatemsg_disabled></privatemsg_disabled>
+            <profile_image_mobile_profile_photo_std></profile_image_mobile_profile_photo_std>
+            <profile_image_profile_picture></profile_image_profile_picture>
+            <profile_image_mobile_photo_456></profile_image_mobile_photo_456>
+            <profile_image_map_infoWindow></profile_image_map_infoWindow>
+        </user>
+    </result>
+    ```
  
 * **Error Response:**
 
@@ -169,8 +252,17 @@ X-CSRF-Token: {token_value}
     
     **Content:**
 
+    ***JSON:***
+
     ```javascript
     [ "Already logged in as <username>." ]
+    ```
+
+    ***XML:***
+
+    ```xml
+    <?xml version="1.0" encoding="utf-8"?>
+    <result>Already logged in as <username>.</result>
     ```
 
 <a name="logout"></a>
@@ -188,8 +280,8 @@ X-CSRF-Token: {token_value}
 
 * **Headers**
   
-  * `Accept: application/json` (Optional. Otherwise, XML is sent)
-  * `Cookie: <session_name>=<session_id>` (Retrieved <a href="#wiki-login">during login</a>)
+  * `Accept:       application/json` (Optional. Otherwise, XML is sent)
+  * `Cookie:       <session_name>=<session_id>` (Retrieved <a href="#wiki-login">during login</a>)
   * `X-CSRF-Token: <token>` (Also retrieved <a href="#wiki-login">during login</a>)
 
 *  **URL Params**
