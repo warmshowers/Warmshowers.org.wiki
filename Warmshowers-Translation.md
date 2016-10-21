@@ -171,7 +171,7 @@ Here is a list of the existent translations and the responsible translators:
 * Italian ([Link to Italian website](https://it.warmshowers.org)): [Diana Grasso](https://www.warmshowers.org/users/arthex)
 * Japanese ([Link to Japanese website](https://ja.warmshowers.org)): [Kenichi](https://www.warmshowers.org/users/ikeken2japancycling.org)
 * Persian/Farsi ([Link to Farsi website](https://fa.warmshowers.org)): [Farid Hajiaqazade](https://www.warmshowers.org/user/69723)
-* Polish ([Link to Polish website](https://pl.warmshowers.org)): Vacant (<a href=mailto:cyrilwendl@hotmail.com>contact Cyril </a> if you wish to continue the Polish translation)
+* Polish ([Link to Polish website](https://pl.warmshowers.org)): Vacant (<a href=mailto:cyrilwendl@gmail.com>contact Cyril </a> if you wish to continue the Polish translation)
 * Portuguese ([Link to Portuguese website](https://pt.warmshowers.org)): [Gonçalo Nuno Pais](https://www.warmshowers.org/users/gnpais)
 * Russian ([Link to Russian website](https://ru.warmshowers.org)): [Alexander Wyatkin](https://www.warmshowers.org/users/alexw)
 * Romanian ([Link to Romanian website](https://ro.warmshowers.org)): [Stefan Gheorghe](https://www.warmshowers.org/user/61303)
@@ -242,10 +242,10 @@ This is perhaps one of the major difficulties for translations, since the origin
 
 **Further advice**
 
-In order to report your findings in an ordered manner, you may simply send a text or Word file or an email to <a href=mailto:cyrilwendl@hotmail.com>Cyril</a>, the translations manager or. I (Cyril) propose that one create a Google Spreadsheet to be shared with the translator, so that he or she can check / remove done items and you (verifier) can report further issues to it.
+In order to report your findings in an ordered manner, you may simply send a text or Word file or an email to <a href=mailto:cyrilwendl@gmail.com>Cyril</a>, the translations manager or. I (Cyril) propose that one create a Google Spreadsheet to be shared with the translator, so that he or she can check / remove done items and you (verifier) can report further issues to it.
 
 
 <a name="contact"></a>
 ## Contact
 
-Cyril, the translations manager, can be contacted <a href=mailto:cyrilwendl@hotmail.com> here </a> for questions, suggestions or other subjects concerning translation.
+Cyril, the translations manager, can be contacted <a href=mailto:cyrilwendl@gmail.com> here </a> for questions, suggestions or other subjects concerning translation.
