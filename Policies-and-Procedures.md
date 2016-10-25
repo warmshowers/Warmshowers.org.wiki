@@ -1,7 +1,7 @@
-As I (Randy) seem to operate a lot of our procedures without talking with anybody about them... it's probably time to start writing down what we do.
+As I (Randy) seem to operate a lot of our procedures without talking with anybody about them... it's probably time to start writing down what we do (document updated by Cyril).
 
 ## Specific Dates
-* October, November, and December: Send an email to members who haven't logged in during the current year explaining that their account will be deleted in early January of the following year if they don't log in. The emails sent and the technique for sending them are described in [Warmshowers Member Emails](https://docs.google.com/document/d/1QOKiM1cZ-zTxcvCh9uLrc7XuSMkxYFcyBs8fQo7FHsc/edit) google doc.
+* October, November, and December: Send an email to members who haven't logged in during the current year explaining that their account will be deleted in early January of the following year if they don't log in. The emails sent and the technique for sending them are described in [Warmshowers Member Emails](https://docs.google.com/document/d/1NE9CWuEn7ueSFCMaZJkmvpbwuUitF8gCCJyFk_z_qRQ/edit) google doc.
 * December: Renew our liability insurance.
 * January 1 or so each year: Send out an email to the entire membership explaining the year's events, thanking volunteers, and mentioning donations. Example: http://www.warmshowers.org/happy_new_year_2013. Note that this has to be prepared in advance as it has to be translated into several languages and it's not nice to land rush jobs on top of our kind translators.
 * January 5 or so: Delete members who have not logged in during the previous year. Described in [Warmshowers Member Emails](https://docs.google.com/document/d/1QOKiM1cZ-zTxcvCh9uLrc7XuSMkxYFcyBs8fQo7FHsc/edit).
