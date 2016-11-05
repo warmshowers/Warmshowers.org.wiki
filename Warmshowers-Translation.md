@@ -42,7 +42,8 @@ To translate content, you visit the content page (for example [the rules](http:/
 3. Create or edit both the title and the body
 4. Make sure to keep the "URL path" the same in each language (configured toward the bottom of the edit screen). You need to open the "URL path settings" and deactivate the button "automatic aliasing". Then, you have to enter the last part of the URL, such as "the_rules" for instance (neither enter the whole address, nor the slash ["/"]).
 
-There is a [screencast explaining URL settings](https://youtu.be/jy2ezCb9osE).
+There is a screencast explaining URL settings:
+`<iframe width="560" height="315" src="https://www.youtube.com/embed/jy2ezCb9osE" frameborder="0" allowfullscreen></iframe>`.
 
 <a name="interface"></a>
 ## How to translate interface
