@@ -138,7 +138,7 @@ It takes some effort to visit all the pages or areas of the site that should be 
 * Make sure to do the entire registration process, usually several times. (The registration process is the absolutely most important thing to have right, because it brings people to the site. So please go through that entire process until it's completely right.)
 * All the pages at http://www.warmshowers.org/translation/status
 * (DEACTIVATED until [#908](https://github.com/warmshowers/Warmshowers.org/issues/908) is resolved) The inactive user notification: https://www.warmshowers.org/admin/user/inactive-user
-* The (pester message)[https://www.warmshowers.org/pester] is sent manually to members who have not logged in for the previous year, and if they don't respond their account is deleted. It is just plain text with html markup, and the various languages are there for translation.
+* The [pester message](https://www.warmshowers.org/pester) is sent manually to members who have not logged in for the previous year, and if they don't respond their account is deleted. It is just plain text with html markup, and the various languages are there for translation.
 
 <a name="specialty"></a>
 ## Specialty areas that must be translated using administrative forms (work on these in site of your own language!). 
