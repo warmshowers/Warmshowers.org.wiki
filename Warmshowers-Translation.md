@@ -173,6 +173,7 @@ Here is a list of the existent translations and the responsible translators:
 * Persian/Farsi ([Link to Farsi website](https://fa.warmshowers.org)): [Farid Hajiaqazade](https://www.warmshowers.org/user/69723)
 * Polish ([Link to Polish website](https://pl.warmshowers.org)): Vacant (<a href=mailto:cyrilwendl@gmail.com>contact Cyril </a> if you wish to continue the Polish translation)
 * Portuguese ([Link to Portuguese website](https://pt.warmshowers.org)): [Gonçalo Nuno Pais](https://www.warmshowers.org/users/gnpais)
+* Portuguese of Brazil ([Link to Brazilian Portuguese website](https://br.warmshowers.org)): [Francis de Mattos](https://www.warmshowers.org/users/overbond)
 * Russian ([Link to Russian website](https://ru.warmshowers.org)): [Alexander Wyatkin](https://www.warmshowers.org/users/alexw)
 * Romanian ([Link to Romanian website](https://ro.warmshowers.org)): [Stefan Gheorghe](https://www.warmshowers.org/user/61303)
 * Serbian ([Link to Serbian website](https://rs.warmshowers.org)): [Dušan Starčević](https://www.warmshowers.org/users/starcha)
