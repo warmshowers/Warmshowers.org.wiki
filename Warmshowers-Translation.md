@@ -13,7 +13,7 @@
 * [Translations](#wiki-translations)
 * [Becoming a Translator](#wiki-becomingATranslator)
 * [Translation verification](#wiki-verifiers)
-* [Contact] (#wiki-contact)
+* [Contact](#wiki-contact)
 
 
 <a name="introduction"></a>
