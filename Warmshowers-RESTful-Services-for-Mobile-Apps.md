@@ -397,7 +397,7 @@ X-CSRF-Token: {token_value}
 ```
 POST /services/rest/hosts/by_location
 Accept: application/json
-Cookie: <session_name>=<sessid>  (obtained from login)`
+Cookie: <session_name>=<sessid>  (obtained from login)
 ```
 Post parameters:
 `minlat
@@ -415,7 +415,7 @@ offset and limit parameters allow paging through the results. The results includ
 ```
 POST /services/rest/hosts/by_keyword
 Accept: application/json
-Cookie: <session_name>=<sessid>  (obtained from login)`
+Cookie: <session_name>=<sessid>  (obtained from login)
 ```
 Post parameters:
 `keyword
@@ -427,7 +427,7 @@ limit`
 ```
 GET /services/rest/user/<UID>
 Accept: application/json
-Cookie: <session_name>=<sessid>  (obtained from login)`
+Cookie: <session_name>=<sessid>  (obtained from login)
 ```
 
 <a name="userjson"></a>
@@ -435,7 +435,7 @@ Cookie: <session_name>=<sessid>  (obtained from login)`
 ```
 GET /user/<uid>/json
 Accept: application/json
-Cookie: <session_name>=<sessid>  (obtained from login)`
+Cookie: <session_name>=<sessid>  (obtained from login)
 ```
 
 <a name="json_recommendations"></a>
@@ -452,7 +452,7 @@ Cookie: <session_name>=<sessid>  (obtained from login)
 ```
 POST /services/rest/node
 Accept: application/json
-Cookie: <session_name>=<sessid>  (obtained from login)`
+Cookie: <session_name>=<sessid>  (obtained from login)
 ```
 
 Post parameters:
@@ -472,11 +472,11 @@ node[field_hosting_date][0][value][month]=<numeric month, 1-12>
 ```
 POST /services/rest/message/send
 Accept: application/json
-Cookie: <session_name>=<sessid>  (obtained from login)`
+Cookie: <session_name>=<sessid>  (obtained from login)
 ```
 
 Post parameters:
-````
+```
 recipients=comma-delimited set of username(s) [Not UID]
 subject=
 body=
