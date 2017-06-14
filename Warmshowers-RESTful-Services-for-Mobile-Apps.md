@@ -392,8 +392,8 @@ X-CSRF-Token: {token_value}
     <result>User is not logged in.</result>
     ```
 
-<a name="bylocation" />
-### Search for users by location
+<a name="bylocation"></a>
+**Search for users by location**
 ```
 POST /services/rest/hosts/by_location
 Accept: application/json
@@ -408,7 +408,7 @@ centerlat
 centerlon
 limit`
 
-<a name="bykeyword" />
+<a name="bykeyword"></a>
 ### Search for users by keyword (city/fullname/username/email)
 
 offset and limit parameters allow paging through the results. The results include a total count.
@@ -422,7 +422,7 @@ Post parameters:
 offset
 limit`
 
-<a name="userretrieve" />
+<a name="userretrieve"></a>
 ### Retrieve user info
 ```
 GET /services/rest/user/<UID>
@@ -430,7 +430,7 @@ Accept: application/json
 Cookie: <session_name>=<sessid>  (obtained from login)`
 ```
 
-<a name="userjson" />
+<a name="userjson"></a>
 ### Get user info (deprecated, 2014-12-11)
 ```
 GET /user/<uid>/json
@@ -438,7 +438,7 @@ Accept: application/json
 Cookie: <session_name>=<sessid>  (obtained from login)`
 ```
 
-<a name="json_recommendations" />
+<a name="json_recommendations"></a>
 ### Read feedback for a user
 ```
 GET /user/<uid>/json_recommendations
@@ -446,7 +446,7 @@ Accept: application/json
 Cookie: <session_name>=<sessid>  (obtained from login)
 ```
 
-<a name="create_feedback" />
+<a name="create_feedback"></a>
 ### Create feedback
 (Note: I had to do `drush vset services_node_save_button_trust_referral_resource_create "Submit"` to make this work)
 ```
@@ -466,7 +466,7 @@ node[field_hosting_date][0][value][year]=<year>
 node[field_hosting_date][0][value][month]=<numeric month, 1-12>
 ```
 
-<a name="message_send" />
+<a name="message_send"></a>
 ### Send a new privatemsg (not replying)
 
 ```
@@ -482,7 +482,7 @@ subject=
 body=
 ```
 
-<a name="privatemsg_reply" />
+<a name="privatemsg_reply"></a>
 ### Privatemsg reply (reply to thread)
 ```
 POST /services/rest/message/reply
@@ -494,7 +494,7 @@ thread_id=
 body=
 
 
-<a name="message_unread" />
+<a name="message_unread"></a>
 ### Message unreadCount
 ```
 POST /services/rest/message/unreadCount
@@ -502,7 +502,7 @@ Accept: application/json
 Cookie: <session_name>=<sessid>  (obtained from login)
 ```
 
-<a name="message_get_all" />
+<a name="message_get_all"></a>
 ### Privatemsg get (all)
 ```
 POST /services/rest/message/get
@@ -510,7 +510,7 @@ Accept: application/json
 Cookie: <session_name>=<sessid>  (obtained from login)
 ```
 
-<a name="message_get_thread" />
+<a name="message_get_thread"></a>
 ### Privatemsg getThread (a single thread)
 ```
 POST /services/rest/message/getThread
@@ -521,7 +521,7 @@ Cookie: <session_name>=<sessid>  (obtained from login)
 Parameters
 thread_id=
 
-<a name="markThreadRead" />
+<a name="markThreadRead"></a>
 ### Privatemsg markThreadRead (or optionally unread)
 ```
 POST /services/rest/message/markThreadRead
