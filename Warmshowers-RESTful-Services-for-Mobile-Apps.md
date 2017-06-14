@@ -393,7 +393,7 @@ X-CSRF-Token: {token_value}
     ```
 
 <a name="bylocation"></a>
-**Search for users by location**
+### Search for users by location
 ```
 POST /services/rest/hosts/by_location
 Accept: application/json
