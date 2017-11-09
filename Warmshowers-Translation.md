@@ -169,7 +169,7 @@ Here is a list of the existent translations and the responsible translators:
 Translation        | Translator           | Translation Verification
 ------------- |:-------------:| -----
 [Chinese](https://cn.warmshowers.org) | [Jie Lan](https://www.warmshowers.org/users/ljlang) | ❌
-[Czech](https://cz.warmshowers.org) | [Jiří Ropek](https://www.warmshowers.org/users/pirknpurk) | ✅ [Michal Bryxí] (https://www.warmshowers.org/user/132854)
+[Czech](https://cz.warmshowers.org) | [Jiří Ropek](https://www.warmshowers.org/users/pirknpurk) | ✅ [Michal Bryxí](https://www.warmshowers.org/user/132854)
 [French](https://fr.warmshowers.org) | [Clarisse Iméneuraët](http://www.warmshowers.org/users/clarisse-et-nicolas) | ✅ [Olivier Fourdrinoy](https://www.warmshowers.org/user/26814)
 [German](https://de.warmshowers.org)|[Cyril Wendl](https://www.warmshowers.org/user/36456) | ✅  [Herbert Wegscheider](https://www.warmshowers.org/users/herbat)
 [Italian](https://it.warmshowers.org)|[Diana Grasso](https://www.warmshowers.org/users/arthex) | ❌
