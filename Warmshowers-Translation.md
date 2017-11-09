@@ -182,7 +182,7 @@ Translation | Translator | Translation Verification
 [Romanian](https://ro.warmshowers.org)| ✅ [Stefan Gheorghe](https://www.warmshowers.org/user/61303)|❌
 [Serbian](https://rs.warmshowers.org) | ✅ [Dušan Starčević](https://www.warmshowers.org/users/starcha)|❌
 [Spanish](https://es.warmshowers.org) | ✅ [Laura Juliá](https://www.warmshowers.org/user/65935)|❌
-[Turkish](https://tr.warmshowers.org) | ✅ [Abdullah Pekel](http://www.warmshowers.org/users/abdullah.pekel) | ✅ [Buğra Canata] (https://www.warmshowers.org/user/117265)
+[Turkish](https://tr.warmshowers.org) | ✅ [Abdullah Pekel](http://www.warmshowers.org/users/abdullah.pekel) | ✅ [Buğra Canata](https://www.warmshowers.org/user/117265)
 
 ❌ = Open positions  (contact <a href=mailto:cyrilwendl@gmail.com>Cyril </a> if you wish to continue the Polish translation or volunteer as a translation verifier)
 
