@@ -166,23 +166,23 @@ It takes some effort to visit all the pages or areas of the site that should be 
 Here is a list of the existent translations and the responsible translators: 
 
 
-Translation        | Translator           | Translation Verification
-------------- |:-------------:| -----
-[Chinese](https://cn.warmshowers.org) | [Jie Lan](https://www.warmshowers.org/users/ljlang) | ❌
-[Czech](https://cz.warmshowers.org) | [Jiří Ropek](https://www.warmshowers.org/users/pirknpurk) | ✅ [Michal Bryxí](https://www.warmshowers.org/user/132854)
-[French](https://fr.warmshowers.org) | [Clarisse Iméneuraët](http://www.warmshowers.org/users/clarisse-et-nicolas) | ✅ [Olivier Fourdrinoy](https://www.warmshowers.org/user/26814)
-[German](https://de.warmshowers.org)|[Cyril Wendl](https://www.warmshowers.org/user/36456) | ✅  [Herbert Wegscheider](https://www.warmshowers.org/users/herbat)
-[Italian](https://it.warmshowers.org)|[Diana Grasso](https://www.warmshowers.org/users/arthex) | ❌
-[Japanese](https://ja.warmshowers.org)| [Kenichi](https://www.warmshowers.org/users/ikeken2japancycling.org)| ❌
-[Farsi](https://fa.warmshowers.org)|[Farid Hajiaqazade](https://www.warmshowers.org/user/69723) | ❌
+Translation | Translator | Translation Verification
+--- |----| ---
+[Chinese](https://cn.warmshowers.org) | ✅[Jie Lan](https://www.warmshowers.org/users/ljlang) | ❌
+[Czech](https://cz.warmshowers.org) |✅ [Jiří Ropek](https://www.warmshowers.org/users/pirknpurk) | ✅ [Michal Bryxí](https://www.warmshowers.org/user/132854)
+[French](https://fr.warmshowers.org) | ✅[Clarisse Iméneuraët](http://www.warmshowers.org/users/clarisse-et-nicolas) | ✅ [Olivier Fourdrinoy](https://www.warmshowers.org/user/26814)
+[German](https://de.warmshowers.org)| ✅[Cyril Wendl](https://www.warmshowers.org/user/36456) | ✅  [Herbert Wegscheider](https://www.warmshowers.org/users/herbat)
+[Italian](https://it.warmshowers.org)| ✅[Diana Grasso](https://www.warmshowers.org/users/arthex) | ❌
+[Japanese](https://ja.warmshowers.org)| ✅ [Kenichi](https://www.warmshowers.org/users/ikeken2japancycling.org)| ❌
+[Farsi](https://fa.warmshowers.org)| ✅[Farid Hajiaqazade](https://www.warmshowers.org/user/69723) | ❌
 [Polish](https://pl.warmshowers.org) | ❌ | ❌
-[Portuguese](https://pt.warmshowers.org) |[Gonçalo Nuno Pais](https://www.warmshowers.org/users/gnpais)| ❌
+[Portuguese](https://pt.warmshowers.org) | ✅[Gonçalo Nuno Pais](https://www.warmshowers.org/users/gnpais)| ❌
 [Brazilian Portuguese](https://br.warmshowers.org)|[Francis de Mattos](https://www.warmshowers.org/users/overbond)|❌
-[Russian](https://ru.warmshowers.org) |[Alexander Wyatkin](https://www.warmshowers.org/users/alexw)|❌
-[Romanian](https://ro.warmshowers.org)|[Stefan Gheorghe](https://www.warmshowers.org/user/61303)|❌
-[Serbian](https://rs.warmshowers.org) | [Dušan Starčević](https://www.warmshowers.org/users/starcha)|❌
-[Spanish](https://es.warmshowers.org) | [Laura Juliá](https://www.warmshowers.org/user/65935)|❌
-[Turkish](https://tr.warmshowers.org) | [Abdullah Pekel](http://www.warmshowers.org/users/abdullah.pekel) |❌
+[Russian](https://ru.warmshowers.org) | ✅[Alexander Wyatkin](https://www.warmshowers.org/users/alexw)|❌
+[Romanian](https://ro.warmshowers.org)| ✅[Stefan Gheorghe](https://www.warmshowers.org/user/61303)|❌
+[Serbian](https://rs.warmshowers.org) | ✅[Dušan Starčević](https://www.warmshowers.org/users/starcha)|❌
+[Spanish](https://es.warmshowers.org) | ✅[Laura Juliá](https://www.warmshowers.org/user/65935)|❌
+[Turkish](https://tr.warmshowers.org) | ✅[Abdullah Pekel](http://www.warmshowers.org/users/abdullah.pekel) |❌
 
 ❌ = Open positions  (contact <a href=mailto:cyrilwendl@gmail.com>Cyril </a> if you wish to continue the Polish translation or volunteer as a translation verifier)
 
