@@ -168,7 +168,7 @@ Here is a list of the existent translations and the responsible translators:
 
 Translation        | Translator           | Translation Verification
 ------------- |:-------------:| -----
-Chinese ([Link to Chinese website](https://cn.warmshowers.org)) | [Jie Lan](https://www.warmshowers.org/users/ljlang) | ❌
+[Chinese](https://cn.warmshowers.org) | [Jie Lan](https://www.warmshowers.org/users/ljlang) | ❌
 [Czech](https://cz.warmshowers.org) | [Jiří Ropek](https://www.warmshowers.org/users/pirknpurk) | ✅
 [French](https://fr.warmshowers.org) | [Clarisse Iméneuraët](http://www.warmshowers.org/users/clarisse-et-nicolas) | ❌
 [German](https://de.warmshowers.org)|[Cyril Wendl](https://www.warmshowers.org/user/36456) | ❌
