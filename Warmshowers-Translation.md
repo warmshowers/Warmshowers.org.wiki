@@ -166,23 +166,24 @@ It takes some effort to visit all the pages or areas of the site that should be 
 Here is a list of the existent translations and the responsible translators: 
 
 
-* Chinese ([Link to Chinese website](https://cn.warmshowers.org)) [Jie Lan](https://www.warmshowers.org/users/ljlang)
-* Czech ([Link to Czech website](https://cz.warmshowers.org)) [Jiří Ropek](https://www.warmshowers.org/users/pirknpurk)
-* French ([Link to French website](https://fr.warmshowers.org)): [Clarisse Iméneuraët](http://www.warmshowers.org/users/clarisse-et-nicolas)
-* German ([Link to German website](https://de.warmshowers.org)): [Cyril Wendl](https://www.warmshowers.org/user/36456)
-* Italian ([Link to Italian website](https://it.warmshowers.org)): [Diana Grasso](https://www.warmshowers.org/users/arthex)
-* Japanese ([Link to Japanese website](https://ja.warmshowers.org)): [Kenichi](https://www.warmshowers.org/users/ikeken2japancycling.org)
-* Persian/Farsi ([Link to Farsi website](https://fa.warmshowers.org)): [Farid Hajiaqazade](https://www.warmshowers.org/user/69723)
-* Polish ([Link to Polish website](https://pl.warmshowers.org)): Vacant (<a href=mailto:cyrilwendl@gmail.com>contact Cyril </a> if you wish to continue the Polish translation)
-* Portuguese ([Link to Portuguese website](https://pt.warmshowers.org)): [Gonçalo Nuno Pais](https://www.warmshowers.org/users/gnpais)
-* Portuguese of Brazil ([Link to Brazilian Portuguese website](https://br.warmshowers.org)): [Francis de Mattos](https://www.warmshowers.org/users/overbond)
-* Russian ([Link to Russian website](https://ru.warmshowers.org)): [Alexander Wyatkin](https://www.warmshowers.org/users/alexw)
-* Romanian ([Link to Romanian website](https://ro.warmshowers.org)): [Stefan Gheorghe](https://www.warmshowers.org/user/61303)
-* Serbian ([Link to Serbian website](https://rs.warmshowers.org)): [Dušan Starčević](https://www.warmshowers.org/users/starcha)
-* Spanish ([Link to Spanish website](https://es.warmshowers.org)): [Laura Juliá](https://www.warmshowers.org/user/65935)
-* Turkish ([Link to Turkish website](https://tr.warmshowers.org)): [Abdullah Pekel](http://www.warmshowers.org/users/abdullah.pekel)
-
-
+Translation        | Translator           | Translation Verification
+------------- |:-------------:| -----
+Chinese ([Link to Chinese website](https://cn.warmshowers.org)) | [Jie Lan](https://www.warmshowers.org/users/ljlang) | ❌
+[Czech](https://cz.warmshowers.org) | [Jiří Ropek](https://www.warmshowers.org/users/pirknpurk) | ✅
+[French](https://fr.warmshowers.org) | [Clarisse Iméneuraët](http://www.warmshowers.org/users/clarisse-et-nicolas) | ❌
+[German](https://de.warmshowers.org)|[Cyril Wendl](https://www.warmshowers.org/user/36456) | ❌
+[Italian](https://it.warmshowers.org)|[Diana Grasso](https://www.warmshowers.org/users/arthex) | ❌
+[Japanese](https://ja.warmshowers.org)| [Kenichi](https://www.warmshowers.org/users/ikeken2japancycling.org)| ❌
+[Farsi](https://fa.warmshowers.org)|[Farid Hajiaqazade](https://www.warmshowers.org/user/69723) | ❌
+[Polish](https://pl.warmshowers.org) | ❌ |❌
+[Portuguese](https://pt.warmshowers.org) |[Gonçalo Nuno Pais](https://www.warmshowers.org/users/gnpais)| ❌
+[Brazilian Portuguese](https://br.warmshowers.org)|[Francis de Mattos](https://www.warmshowers.org/users/overbond)|❌
+[Russian](https://ru.warmshowers.org) |[Alexander Wyatkin](https://www.warmshowers.org/users/alexw)|❌
+[Romanian](https://ro.warmshowers.org)|[Stefan Gheorghe](https://www.warmshowers.org/user/61303)|❌
+[Serbian](https://rs.warmshowers.org) | [Dušan Starčević](https://www.warmshowers.org/users/starcha)|❌
+[Spanish](https://es.warmshowers.org) | [Laura Juliá](https://www.warmshowers.org/user/65935)|❌
+[Turkish](https://tr.warmshowers.org) | [Abdullah Pekel](http://www.warmshowers.org/users/abdullah.pekel) |❌
+❌ = Open positions  (contact <a href=mailto:cyrilwendl@gmail.com>Cyril </a> if you wish to continue the Polish translation or volunteer as a translation verifier)
 
 <a name="becomingATranslator"></a>
 ## Becoming a translator
