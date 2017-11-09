@@ -169,13 +169,13 @@ Here is a list of the existent translations and the responsible translators:
 Translation        | Translator           | Translation Verification
 ------------- |:-------------:| -----
 [Chinese](https://cn.warmshowers.org) | [Jie Lan](https://www.warmshowers.org/users/ljlang) | ❌
-[Czech](https://cz.warmshowers.org) | [Jiří Ropek](https://www.warmshowers.org/users/pirknpurk) | ✅
-[French](https://fr.warmshowers.org) | [Clarisse Iméneuraët](http://www.warmshowers.org/users/clarisse-et-nicolas) | ❌
-[German](https://de.warmshowers.org)|[Cyril Wendl](https://www.warmshowers.org/user/36456) | ❌
+[Czech](https://cz.warmshowers.org) | [Jiří Ropek](https://www.warmshowers.org/users/pirknpurk) | ✅ [Michal Bryxí] (https://www.warmshowers.org/user/132854)
+[French](https://fr.warmshowers.org) | [Clarisse Iméneuraët](http://www.warmshowers.org/users/clarisse-et-nicolas) | ✅ [Olivier Fourdrinoy](https://www.warmshowers.org/user/26814)
+[German](https://de.warmshowers.org)|[Cyril Wendl](https://www.warmshowers.org/user/36456) | ✅  [Herbert Wegscheider](https://www.warmshowers.org/users/herbat)
 [Italian](https://it.warmshowers.org)|[Diana Grasso](https://www.warmshowers.org/users/arthex) | ❌
 [Japanese](https://ja.warmshowers.org)| [Kenichi](https://www.warmshowers.org/users/ikeken2japancycling.org)| ❌
 [Farsi](https://fa.warmshowers.org)|[Farid Hajiaqazade](https://www.warmshowers.org/user/69723) | ❌
-[Polish](https://pl.warmshowers.org) | ❌ |❌
+[Polish](https://pl.warmshowers.org) | ❌ | ❌
 [Portuguese](https://pt.warmshowers.org) |[Gonçalo Nuno Pais](https://www.warmshowers.org/users/gnpais)| ❌
 [Brazilian Portuguese](https://br.warmshowers.org)|[Francis de Mattos](https://www.warmshowers.org/users/overbond)|❌
 [Russian](https://ru.warmshowers.org) |[Alexander Wyatkin](https://www.warmshowers.org/users/alexw)|❌
