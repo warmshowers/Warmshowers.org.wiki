@@ -177,7 +177,7 @@ Translation | Translator | Translation Verification
 [Farsi](https://fa.warmshowers.org)| ✅ [Farid Hajiaqazade](https://www.warmshowers.org/user/69723) | ❌
 [Polish](https://pl.warmshowers.org) | ❌ | ❌
 [Portuguese](https://pt.warmshowers.org) | ✅ [Gonçalo Nuno Pais](https://www.warmshowers.org/users/gnpais)| ✅ [António Carlos Gonçalves](https://www.warmshowers.org/user/71704)
-[Brazilian Portuguese](https://br.warmshowers.org)| ✅ [Francis de Mattos](https://www.warmshowers.org/users/overbond)|❌
+[Brazilian Portuguese](https://br.warmshowers.org)| ✅ [Francis de Mattos](https://www.warmshowers.org/users/overbond)| ✅ [Jaqueline Gonçalves](https://www.warmshowers.org/user/112083)
 [Russian](https://ru.warmshowers.org) | ✅ [Alexander Wyatkin](https://www.warmshowers.org/users/alexw)|❌
 [Romanian](https://ro.warmshowers.org)| ✅ [Stefan Gheorghe](https://www.warmshowers.org/user/61303)|❌
 [Serbian](https://rs.warmshowers.org) | ✅ [Dušan Starčević](https://www.warmshowers.org/users/starcha)|❌
