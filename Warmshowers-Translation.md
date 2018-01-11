@@ -173,7 +173,7 @@ Translation | Translator | Translation Verification
 [French](https://fr.warmshowers.org) | ❓ [Clarisse Iméneuraët](http://www.warmshowers.org/users/clarisse-et-nicolas) | ❓ [Olivier Fourdrinoy](https://www.warmshowers.org/user/26814)
 [German](https://de.warmshowers.org)| ✅ [Cyril Wendl](https://www.warmshowers.org/user/36456) | ✅ [Herbert Wegscheider](https://www.warmshowers.org/users/herbat)
 [Italian](https://it.warmshowers.org)| ❓ [Diana Grasso](https://www.warmshowers.org/users/arthex) | ✅ [Michele Salmaso](https://www.warmshowers.org/user/150836)
-[Japanese](https://ja.warmshowers.org)| ❓ [Kenichi](https://www.warmshowers.org/users/ikeken2japancycling.org)| ❌
+[Japanese](https://ja.warmshowers.org)| ✅ [Kenichi](https://www.warmshowers.org/users/ikeken2japancycling.org)| ❌
 [Farsi](https://fa.warmshowers.org)| ✅ [Farid Hajiaqazade](https://www.warmshowers.org/user/69723) | ❓ [Ali Javadi](https://www.warmshowers.org/users/cem1378)
 [Polish](https://pl.warmshowers.org) | ❌ | ❌
 [Portuguese](https://pt.warmshowers.org) | ❓ [Gonçalo Nuno Pais](https://www.warmshowers.org/users/gnpais)| ❓ [António Carlos Gonçalves](https://www.warmshowers.org/user/71704)
